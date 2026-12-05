@@ -1,0 +1,45 @@
+{
+ "id": "elvia",
+ "name": "Elvia strømbruddskart",
+ "url": "https://www.elvia.no/strombruddskart/",
+ "category": "strom",
+ "ok": true,
+ "stale": false,
+ "fetched_at": "2026-12-05T13:39:57+00:00",
+ "last_success_at": "2026-12-05T13:39:57+00:00",
+ "error": "",
+ "license": "Udokumentert ArcGIS-tjeneste, ingen vilkår funnet",
+ "data": {
+  "outages": [
+   {
+    "customers": 19,
+    "planned": false,
+    "type": "Unplanned",
+    "status": "deenergized",
+    "description": "Unplanned",
+    "detected_at": "2026-12-05T09:44:20+00:00",
+    "start": "2026-12-05T09:44:20+00:00",
+    "end": "2026-12-05T13:20:20+00:00",
+    "postcode": "0688",
+    "place": "Oslo",
+    "substation": "2066"
+   }
+  ],
+  "count": 1,
+  "unplanned_count": 1,
+  "customers_unplanned": 19,
+  "customers_planned": 0
+ },
+ "signals": [
+  {
+   "category": "strom",
+   "level": 0,
+   "text": "19 kunder berørt av 1 mindre strømbrudd",
+   "source": "elvia",
+   "url": "https://www.elvia.no/strombruddskart/",
+   "since": null,
+   "value": 19,
+   "level_name": "green"
+  }
+ ]
+}
