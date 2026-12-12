@@ -1,0 +1,738 @@
+{
+ "id": "entur",
+ "name": "Entur avvik (SIRI SX)",
+ "url": "https://developer.entur.org/",
+ "category": "transport",
+ "ok": true,
+ "stale": false,
+ "fetched_at": "2026-12-12T08:50:43+00:00",
+ "last_success_at": "2026-12-12T08:50:43+00:00",
+ "error": "",
+ "license": "NLOD (Entur)",
+ "data": {
+  "situations": [
+   {
+    "dataset": "RUT",
+    "id": "RUT:SituationNumber:2026-78894-3",
+    "severity": "normal",
+    "report_type": "incident",
+    "progress": "open",
+    "start": "2026-12-15T21:00:00+01:00",
+    "end": "2026-12-16T06:00:00+01:00",
+    "summary": "Linje 270 stopper ikke mellom Høvik kirke og Lilløyveien",
+    "description": "Dette skyldes veiarbeid langs ruta.",
+    "lines": [
+     "RUT:Line:270"
+    ]
+   },
+   {
+    "dataset": "RUT",
+    "id": "RUT:SituationNumber:2026-77105-1",
+    "severity": "normal",
+    "report_type": "incident",
+    "progress": "open",
+    "start": "2026-11-24T16:24:00+01:00",
+    "end": "2027-01-29T23:59:00+01:00",
+    "summary": "Omkjøring på linje 410",
+    "description": "Stopper ikke på holdeplass: Gamle Eltonveg, Gutugropa, Hagamoen, Haugerud, Korslund, Låvegghellinga og Slemdal.",
+    "lines": [
+     "RUT:Line:410"
+    ]
+   },
+   {
+    "dataset": "RUT",
+    "id": "RUT:SituationNumber:2026-77138-2",
+    "severity": "normal",
+    "report_type": "incident",
+    "progress": "open",
+    "start": "2026-07-06T09:00:00+02:00",
+    "end": "2028-04-30T23:59:00+02:00",
+    "summary": "Holdeplass Stabekk stasjon i retning mot Bekkestua er flyttet ca. 50 meter bakover",
+    "description": "Dette skyldes anleggsarbeid i området.",
+    "lines": [
+     "RUT:Line:150"
+    ]
+   },
+   {
+    "dataset": "RUT",
+    "id": "RUT:SituationNumber:2026-77135-1",
+    "severity": "normal",
+    "report_type": "incident",
+    "progress": "open",
+    "start": "2026-11-24T17:00:09+01:00",
+    "end": "2026-12-31T23:59:00+01:00",
+    "summary": "Holdeplass Kolbotn torg er flyttet",
+    "description": "Linje 83 stopper på midlertidig holdeplass i Ingierveien. Gjelder i retning Oslo og Svartskog.",
+    "lines": [
+     "RUT:Line:83"
+    ]
+   },
+   {
+    "dataset": "RUT",
+    "id": "RUT:SituationNumber:2026-77115-1",
+    "severity": "normal",
+    "report_type": "general",
+    "progress": "open",
+    "start": "2026-11-24T16:43:00+01:00",
+    "end": "2027-04-30T00:00:00+02:00",
+    "summary": "Holdeplassene Tinghuset, Stortorvet, Lakkegata skole og Ekebergparken egner seg ikke for rullestolbrukere.",
+    "description": "Benytt andre holdeplasser for av- og påstigning. Gjelder i begge retninger.",
+    "lines": [
+     "RUT:Line:17"
+    ]
+   },
+   {
+    "dataset": "RUT",
+    "id": "RUT:SituationNumber:2026-77138-1",
+    "severity": "normal",
+    "report_type": "incident",
+    "progress": "open",
+    "start": "2026-07-06T09:00:00+02:00",
+    "end": "2028-04-30T23:59:00+02:00",
+    "summary": "Holdeplass Stabekk stasjon i retning mot Bekkestua er flyttet ca. 50 meter bakover.",
+    "description": "Dette skyldes anleggsarbeid i området.",
+    "lines": [
+     "RUT:Line:145"
+    ]
+   },
+   {
+    "dataset": "RUT",
+    "id": "RUT:SituationNumber:2026-78894-2",
+    "severity": "normal",
+    "report_type": "incident",
+    "progress": "open",
+    "start": "2026-12-15T21:00:00+01:00",
+    "end": "2026-12-16T06:00:00+01:00",
+    "summary": "Linje 250 stopper ikke på Oksenøyveien",
+    "description": "Dette skyldes veiarbeid langs ruta.",
+    "lines": [
+     "RUT:Line:250"
+    ]
+   },
+   {
+    "dataset": "RUT",
+    "id": "RUT:SituationNumber:2026-78894-1",
+    "severity": "normal",
+    "report_type": "incident",
+    "progress": "open",
+    "start": "2026-12-15T21:00:00+01:00",
+    "end": "2026-12-16T06:00:00+01:00",
+    "summary": "Linje 160 stopper ikke mellom Høvik kirke og Lysaker stasjon",
+    "description": "Dette skyldes veiarbeid langs ruta.",
+    "lines": [
+     "RUT:Line:160"
+    ]
+   },
+   {
+    "dataset": "RUT",
+    "id": "RUT:SituationNumber:2026-77108-1",
+    "severity": "normal",
+    "report_type": "incident",
+    "progress": "open",
+    "start": "2026-10-12T00:00:00+02:00",
+    "end": "2027-01-29T23:59:00+01:00",
+    "summary": "Omkjøring på linje 3837",
+    "description": "Følgende holdeplasser på linje 3837 til og fra Eltonåsen skole blir iveratatt med minibuss/ taxi: Brotno, Døhlen, Finstad sameie, Finstad skole Gutugropa, Hagamoen, Haugerud, Korslund og Låvegghellinga.",
+    "lines": [
+     "RUT:Line:3837"
+    ]
+   },
+   {
+    "dataset": "RUT",
+    "id": "RUT:SituationNumber:2026-77147-3",
+    "severity": "normal",
+    "report_type": "incident",
+    "progress": "open",
+    "start": "2026-04-15T18:50:00+02:00",
+    "end": "2027-01-29T23:59:00+01:00",
+    "summary": "Holdeplass CC vest retning Simensbråten/Voksen skog er flyttet 50 meter bakover",
+    "description": "Dette skyldes buss for trikk på Lilleakerbanen.",
+    "lines": [
+     "RUT:Line:9842"
+    ]
+   },
+   {
+    "dataset": "RUT",
+    "id": "RUT:SituationNumber:2026-77084-1",
+    "severity": "normal",
+    "report_type": "incident",
+    "progress": "open",
+    "start": "2026-08-17T03:00:00+02:00",
+    "end": "2027-01-05T23:59:00+01:00",
+    "summary": "Buss 21 har omkjøring mellom Bislett og Observatoriegata i retning mot Tjuvholmen",
+    "description": "Bussene kjører Pilestredet og Parkveien. Bussene stopper på holdeplass Welhavens gate og midlertidig holdeplass Riddervolds gate i Parkveien. På Solli stopper bussene på plattform B.",
+    "lines": [
+     "RUT:Line:21"
+    ]
+   },
+   {
+    "dataset": "RUT",
+    "id": "RUT:SituationNumber:2026-77855-1",
+    "severity": "normal",
+    "report_type": "general",
+    "progress": "open",
+    "start": "2026-12-01T16:39:33+01:00",
+    "end": "2027-01-03T23:59:00+01:00",
+    "summary": "Ruteendring linje 460",
+    "description": "Linje 460 får ny endeholdeplass fra 04.01.2027. Ny endeholdeplass er Bjertnesgrenda. Herbergåsen vil ikke lenger betjenes av linje 460 fra denne datoen.",
+    "lines": [
+     "RUT:Line:460"
+    ]
+   },
+   {
+    "dataset": "RUT",
+    "id": "RUT:SituationNumber:SM-64e0a40c44c2476e99fc45f52d3933a6",
+    "severity": "normal",
+    "report_type": "incident",
+    "progress": "open",
+    "start": "2026-12-13T00:06:00+01:00",
+    "end": "2026-12-13T01:15:00+01:00",
+    "summary": "Avgangen stopper ikke fra Bliksrud til Oslo bussterminal",
+    "description": "Avgangen fra Hellerudhaugen kl. 00:06 i retning Oslo bussterminal stopper ikke fra og med Bliksrud kl. 00:24 til og med Oslo bussterminal kl. 01:15. Dette skyldes en feil på transportmiddelet.",
+    "lines": []
+   },
+   {
+    "dataset": "RUT",
+    "id": "RUT:SituationNumber:2026-78895-2",
+    "severity": "normal",
+    "report_type": "incident",
+    "progress": "open",
+    "start": "2026-12-16T21:00:00+01:00",
+    "end": "2026-12-17T06:00:00+01:00",
+    "summary": "Linje 250 stopper ikke på Oksenøyveien",
+    "description": "Dette skyldes veiarbeid langs ruta.",
+    "lines": [
+     "RUT:Line:250"
+    ]
+   },
+   {
+    "dataset": "RUT",
+    "id": "RUT:SituationNumber:2026-78855-2",
+    "severity": "normal",
+    "report_type": "incident",
+    "progress": "open",
+    "start": "2026-12-10T22:00:00+01:00",
+    "end": "2026-12-11T06:00:00+01:00",
+    "summary": "Buss 505 stopper ikke på Svartskogtoppen i retning mot Drøbak",
+    "description": "Dette skyldes veiarbeid som fører til at bussen har omkjøring via Gamle Mossevei mellom Fiskevollen og Tusenfryd.",
+    "lines": [
+     "RUT:Line:505"
+    ]
+   },
+   {
+    "dataset": "RUT",
+    "id": "RUT:SituationNumber:2026-77122-1",
+    "severity": "normal",
+    "report_type": "general",
+    "progress": "open",
+    "start": "2026-10-24T05:00:00+02:00",
+    "end": "2027-03-31T23:59:00+02:00",
+    "summary": "Toaletter på Nakkholmen stengt for vinteren",
+    "description": "Toalettene på Nakkholmen er nå stengt ned for vinteren og vil holdes permanent stengt frem til april. Passasjerer som planlegger et besøk på øya bør derfor være oppmerksomme på at det ikke er tilgjengelige toalettfasiliteter der i denne perioden.",
+    "lines": []
+   },
+   {
+    "dataset": "RUT",
+    "id": "RUT:SituationNumber:2026-77919-1",
+    "severity": "normal",
+    "report_type": "incident",
+    "progress": "open",
+    "start": "2026-12-05T08:00:00+01:00",
+    "end": "2026-12-05T17:00:00+01:00",
+    "summary": "Holdeplass Kongsgården i retning mot Huk er flyttet 150 meter frem",
+    "description": "Dette skyldes julemarked på Folkemuseet.",
+    "lines": [
+     "RUT:Line:30"
+    ]
+   },
+   {
+    "dataset": "RUT",
+    "id": "RUT:SituationNumber:2026-78646-4",
+    "severity": "normal",
+    "report_type": "incident",
+    "progress": "open",
+    "start": "2026-12-09T20:00:00+01:00",
+    "end": "2026-12-24T06:00:00+01:00",
+    "summary": "Fløysbonn holdeplass mot Oslo er flyttet 40 meter tilbake",
+    "description": "Grunnet ombygging av Fløysbonn bussholdeplass må holdeplassen flyttes ca 40 meter tilbake.",
+    "lines": [
+     "RUT:Line:3983"
+    ]
+   },
+   {
+    "dataset": "RUT",
+    "id": "RUT:SituationNumber:2026-78855-1",
+    "severity": "normal",
+    "report_type": "incident",
+    "progress": "open",
+    "start": "2026-12-10T22:00:00+01:00",
+    "end": "2026-12-11T06:00:00+01:00",
+    "summary": "Buss 500N stopper ikke på Svartskogtoppen i retning mot Drøbak",
+    "description": "Dette skyldes veiarbeid som fører til at bussen har omkjøring via Gamle Mossevei mellom Fiskevollen og Tusenfryd.",
+    "lines": [
+     "RUT:Line:3500"
+    ]
+   },
+   {
+    "dataset": "RUT",
+    "id": "RUT:SituationNumber:2026-78895-1",
+    "severity": "normal",
+    "report_type": "incident",
+    "progress": "open",
+    "start": "2026-12-16T21:00:00+01:00",
+    "end": "2026-12-17T06:00:00+01:00",
+    "summary": "Linje 160 stopper ikke mellom Høvik kirke og Lysaker stasjon",
+    "description": "Dette skyldes veiarbeid langs ruta.",
+    "lines": [
+     "RUT:Line:160"
+    ]
+   },
+   {
+    "dataset": "RUT",
+    "id": "RUT:SituationNumber:2026-78896-2",
+    "severity": "normal",
+    "report_type": "incident",
+    "progress": "open",
+    "start": "2026-12-17T21:00:00+01:00",
+    "end": "2026-12-18T06:00:00+01:00",
+    "summary": "Linje 250 stopper ikke på Oksenøyveien og fra Slemmestad til Nationaltheatret",
+    "description": "Dette skyldes veiarbeid langs ruta.",
+    "lines": [
+     "RUT:Line:250"
+    ]
+   },
+   {
+    "dataset": "RUT",
+    "id": "RUT:SituationNumber:2026-78646-3",
+    "severity": "normal",
+    "report_type": "incident",
+    "progress": "open",
+    "start": "2026-12-09T20:00:00+01:00",
+    "end": "2026-12-24T06:00:00+01:00",
+    "summary": "Fløysbonn holdeplass mot Oslo er flyttet 40 meter tilbake",
+    "description": "Grunnet ombygging av Fløysbonn bussholdeplass må holdeplassen flyttes ca 40 meter tilbake.",
+    "lines": [
+     "RUT:Line:83"
+    ]
+   },
+   {
+    "dataset": "RUT",
+    "id": "RUT:SituationNumber:2026-78893-1",
+    "severity": "normal",
+    "report_type": "incident",
+    "progress": "open",
+    "start": "2026-12-14T21:00:00+01:00",
+    "end": "2026-12-15T06:00:00+01:00",
+    "summary": "Linje 160 stopper ikke mellom Høvik kirke og Lysaker stasjon",
+    "description": "Dette skyldes veiarbeid langs ruta.",
+    "lines": [
+     "RUT:Line:160"
+    ]
+   },
+   {
+    "dataset": "RUT",
+    "id": "RUT:SituationNumber:2026-77123-2",
+    "severity": "normal",
+    "report_type": "incident",
+    "progress": "open",
+    "start": "2026-03-10T00:00:00+01:00",
+    "end": "2026-12-31T23:59:00+01:00",
+    "summary": "Linje 455 har omkjøring",
+    "description": "Holdeplass Sandnesvegen flyttes midlertidig ut i Eidsvegen. Gangavstand ca. 100 meter. Holdeplass Auli senter i retning mot Årnes flyttes til motsatt side av veien utenfor Kiwi (Samme holdeplass som bussene benytter i retning mot Rånåsfoss).",
+    "lines": [
+     "RUT:Line:455"
+    ]
+   },
+   {
+    "dataset": "RUT",
+    "id": "RUT:SituationNumber:2026-78646-2",
+    "severity": "normal",
+    "report_type": "incident",
+    "progress": "open",
+    "start": "2026-12-09T20:00:00+01:00",
+    "end": "2026-12-24T06:00:00+01:00",
+    "summary": "Fløysbonn holdeplass mot Oslo er flyttet 40 meter tilbake",
+    "description": "Grunnet ombygging av Fløysbonn bussholdeplass må holdeplassen flyttes ca 40 meter tilbake.",
+    "lines": [
+     "RUT:Line:3981"
+    ]
+   },
+   {
+    "dataset": "RUT",
+    "id": "RUT:SituationNumber:2026-77135-5",
+    "severity": "normal",
+    "report_type": "incident",
+    "progress": "open",
+    "start": "2026-11-24T17:00:09+01:00",
+    "end": "2026-12-31T23:59:00+01:00",
+    "summary": "Holdeplass Kolbotn torg er flyttet",
+    "description": "Linje 87 stopper på midlertidig holdeplass i Ingierveien.",
+    "lines": [
+     "RUT:Line:87"
+    ]
+   },
+   {
+    "dataset": "RUT",
+    "id": "RUT:SituationNumber:2026-78896-1",
+    "severity": "normal",
+    "report_type": "incident",
+    "progress": "open",
+    "start": "2026-12-17T21:00:00+01:00",
+    "end": "2026-12-18T06:00:00+01:00",
+    "summary": "Linje 160 stopper ikke mellom Høvik kirke og Lysaker stasjon",
+    "description": "Dette skyldes veiarbeid langs ruta.",
+    "lines": [
+     "RUT:Line:160"
+    ]
+   },
+   {
+    "dataset": "RUT",
+    "id": "RUT:SituationNumber:2026-78646-5",
+    "severity": "normal",
+    "report_type": "incident",
+    "progress": "open",
+    "start": "2026-12-09T20:00:00+01:00",
+    "end": "2026-12-24T06:00:00+01:00",
+    "summary": "Fløysbonn holdeplass mot Oslo er flyttet 40 meter tilbake",
+    "description": "Grunnet ombygging av Fløysbonn bussholdeplass må holdeplassen flyttes ca 40 meter tilbake.",
+    "lines": [
+     "RUT:Line:84"
+    ]
+   },
+   {
+    "dataset": "RUT",
+    "id": "RUT:SituationNumber:2026-78895-3",
+    "severity": "normal",
+    "report_type": "incident",
+    "progress": "open",
+    "start": "2026-12-16T21:00:00+01:00",
+    "end": "2026-12-17T06:00:00+01:00",
+    "summary": "Linje 270 stopper ikke mellom Høvik kirke og Lilløyveien",
+    "description": "Dette skyldes veiarbeid langs ruta.",
+    "lines": [
+     "RUT:Line:270"
+    ]
+   },
+   {
+    "dataset": "RUT",
+    "id": "RUT:SituationNumber:2026-77135-4",
+    "severity": "normal",
+    "report_type": "incident",
+    "progress": "open",
+    "start": "2026-11-24T17:00:09+01:00",
+    "end": "2026-12-31T23:59:00+01:00",
+    "summary": "Holdeplass Kolbotn torg er flyttet",
+    "description": "Linje 585 stopper på midlertidig holdeplass i Ingierveien. Gjelder i retning Oslo og Svartskog.",
+    "lines": [
+     "RUT:Line:585"
+    ]
+   },
+   {
+    "dataset": "RUT",
+    "id": "RUT:SituationNumber:2026-77088-1",
+    "severity": "normal",
+    "report_type": "general",
+    "progress": "open",
+    "start": "2026-10-02T04:00:00+02:00",
+    "end": "2026-12-31T23:59:00+01:00",
+    "summary": "Tøyen: Linje 5 retning sentrum: Benytt fremre del av toget ved avstigning",
+    "description": "Dette skyldes bygging av ny inngang.",
+    "lines": [
+     "RUT:Line:5"
+    ]
+   },
+   {
+    "dataset": "RUT",
+    "id": "RUT:SituationNumber:2026-77123-1",
+    "severity": "normal",
+    "report_type": "incident",
+    "progress": "open",
+    "start": "2026-03-10T00:00:00+01:00",
+    "end": "2026-12-31T23:59:00+01:00",
+    "summary": "Linje 453 har omkjøring",
+    "description": "Holdeplass Sandnesvegen flyttes midlertidig ut i Eidsvegen. Gangavstand ca. 100 meter. Holdeplass Auli senter i retning mot Årnes flyttes til motsatt side av veien utenfor Kiwi (Samme holdeplass som bussene benytter i retning mot Rånåsfoss).",
+    "lines": [
+     "RUT:Line:453"
+    ]
+   },
+   {
+    "dataset": "RUT",
+    "id": "RUT:SituationNumber:2026-78646-1",
+    "severity": "normal",
+    "report_type": "incident",
+    "progress": "open",
+    "start": "2026-12-09T20:00:00+01:00",
+    "end": "2026-12-24T06:00:00+01:00",
+    "summary": "Fløysbonn holdeplass mot Oslo er flyttet 40 meter tilbake",
+    "description": "Grunnet ombygging av Fløysbonn bussholdeplass må holdeplassen flyttes ca 40 meter tilbake.",
+    "lines": [
+     "RUT:Line:81"
+    ]
+   },
+   {
+    "dataset": "RUT",
+    "id": "RUT:SituationNumber:2026-77127-3",
+    "severity": "normal",
+    "report_type": "incident",
+    "progress": "open",
+    "start": "2026-06-29T04:00:00+02:00",
+    "end": "2027-07-12T02:00:00+02:00",
+    "summary": "Holdeplass Haslevangen i retning mot Oslo sentrum er midlertidig lagt ned.",
+    "description": "Dette skyldes et større byggearbeid i området. Nærmeste holdeplass er Hasle.",
+    "lines": [
+     "RUT:Line:60"
+    ]
+   },
+   {
+    "dataset": "RUT",
+    "id": "RUT:SituationNumber:2026-78646-6",
+    "severity": "normal",
+    "report_type": "incident",
+    "progress": "open",
+    "start": "2026-12-09T20:00:00+01:00",
+    "end": "2026-12-24T06:00:00+01:00",
+    "summary": "Fløysbonn holdeplass mot Oslo er flyttet 40 meter tilbake",
+    "description": "Grunnet ombygging av Fløysbonn bussholdeplass må holdeplassen flyttes ca 40 meter tilbake.",
+    "lines": [
+     "RUT:Line:580"
+    ]
+   },
+   {
+    "dataset": "RUT",
+    "id": "RUT:SituationNumber:2026-77147-2",
+    "severity": "normal",
+    "report_type": "incident",
+    "progress": "open",
+    "start": "2026-04-15T18:50:00+02:00",
+    "end": "2027-01-29T23:59:00+01:00",
+    "summary": "Holdeplass CC vest retning Simensbråten/Voksen skog er flyttet 50 meter bakover",
+    "description": "Dette skyldes buss for trikk på Lilleakerbanen.",
+    "lines": [
+     "RUT:Line:42"
+    ]
+   },
+   {
+    "dataset": "RUT",
+    "id": "RUT:SituationNumber:2026-77135-3",
+    "severity": "normal",
+    "report_type": "incident",
+    "progress": "open",
+    "start": "2026-11-24T17:00:09+01:00",
+    "end": "2026-12-31T23:59:00+01:00",
+    "summary": "Holdeplass Kolbotn torg er flyttet",
+    "description": "Linje 580 stopper på midlertidig holdeplass i Ingierveien. Gjelder i retning Oslo og Svartskog.",
+    "lines": [
+     "RUT:Line:580"
+    ]
+   },
+   {
+    "dataset": "RUT",
+    "id": "RUT:SituationNumber:2026-77082-1",
+    "severity": "normal",
+    "report_type": "incident",
+    "progress": "open",
+    "start": "2026-04-13T03:00:00+02:00",
+    "end": "2027-11-05T18:00:00+01:00",
+    "summary": "Buss 21: Omkjøring mellom Riddervolds plass og Hegdehaugsveien i retning mot Helsfyr",
+    "description": "Bussene kjører via Holtegata. Under omkjøringen stopper bussene på holdeplass Rosenborg i Holtegata.",
+    "lines": [
+     "RUT:Line:21"
+    ]
+   },
+   {
+    "dataset": "RUT",
+    "id": "RUT:SituationNumber:2026-77115-3",
+    "severity": "normal",
+    "report_type": "general",
+    "progress": "open",
+    "start": "2026-11-24T16:43:00+01:00",
+    "end": "2027-04-30T00:00:00+02:00",
+    "summary": "Holdeplassene Tinghuset, Stortorvet og Ekebergparken egner seg ikke for rullestolbrukere.",
+    "description": "Benytt andre holdeplasser for av- og påstigning. Gjelder i begge retninger.",
+    "lines": [
+     "RUT:Line:19"
+    ]
+   },
+   {
+    "dataset": "RUT",
+    "id": "RUT:SituationNumber:2026-77127-2",
+    "severity": "normal",
+    "report_type": "incident",
+    "progress": "open",
+    "start": "2026-06-29T04:00:00+02:00",
+    "end": "2027-07-12T02:00:00+02:00",
+    "summary": "Holdeplass Haslevangen i retning mot Oslo sentrum er midlertidig lagt ned.",
+    "description": "Dette skyldes et større byggearbeid i området. Nærmeste holdeplass er Hasle.",
+    "lines": [
+     "RUT:Line:28"
+    ]
+   },
+   {
+    "dataset": "RUT",
+    "id": "RUT:SituationNumber:2026-77101-1",
+    "severity": "normal",
+    "report_type": "incident",
+    "progress": "open",
+    "start": "2026-10-12T00:00:00+02:00",
+    "end": "2027-01-29T23:59:00+01:00",
+    "summary": "Omkjøring på linje 3575",
+    "description": "Stopper ikke på holdeplass: Gamle Eltonveg, Gutugropa, Hagamoen, Haugerud, Korslund, Låvegghellinga og Slemdal.",
+    "lines": [
+     "RUT:Line:3575"
+    ]
+   },
+   {
+    "dataset": "RUT",
+    "id": "RUT:SituationNumber:2026-78893-3",
+    "severity": "normal",
+    "report_type": "incident",
+    "progress": "open",
+    "start": "2026-12-14T21:00:00+01:00",
+    "end": "2026-12-15T06:00:00+01:00",
+    "summary": "Linje 250 stopper ikke på Oksenøyveien",
+    "description": "Dette skyldes veiarbeid langs ruta.",
+    "lines": [
+     "RUT:Line:250"
+    ]
+   },
+   {
+    "dataset": "RUT",
+    "id": "RUT:SituationNumber:2026-78896-3",
+    "severity": "normal",
+    "report_type": "incident",
+    "progress": "open",
+    "start": "2026-12-17T21:00:00+01:00",
+    "end": "2026-12-18T06:00:00+01:00",
+    "summary": "Linje 270 stopper ikke mellom Høvik kirke og Lilløyveien",
+    "description": "Dette skyldes veiarbeid langs ruta.",
+    "lines": [
+     "RUT:Line:270"
+    ]
+   },
+   {
+    "dataset": "RUT",
+    "id": "RUT:SituationNumber:2026-78747-1",
+    "severity": "normal",
+    "report_type": "general",
+    "progress": "open",
+    "start": "2026-12-11T04:00:00+01:00",
+    "end": "2026-12-23T23:59:00+01:00",
+    "summary": "Flaskebekkrysset: Fra 21. desember stopper bussene på ny holdeplass i Vestveien.",
+    "description": "Frem til dette stopper bussene fortsatt på de midlertidige holdeplassene i Vardenbakken og Kapellveien.",
+    "lines": []
+   },
+   {
+    "dataset": "RUT",
+    "id": "RUT:SituationNumber:2026-77124-1",
+    "severity": "normal",
+    "report_type": "incident",
+    "progress": "open",
+    "start": "2026-08-06T10:00:00+02:00",
+    "end": "2026-12-31T23:59:00+01:00",
+    "summary": "Avstigning med rullestol på Frognerseteren stasjon",
+    "description": "Ved ankomst Frognerseteren kan forflytningshemmede bli med toget videre når det kjører inn for å vende. Plattform mot sentrum er bedre egnet for avstigning med rullestol.",
+    "lines": []
+   },
+   {
+    "dataset": "RUT",
+    "id": "RUT:SituationNumber:2026-77138-3",
+    "severity": "normal",
+    "report_type": "incident",
+    "progress": "open",
+    "start": "2026-07-06T09:00:00+02:00",
+    "end": "2028-04-30T23:59:00+02:00",
+    "summary": "Holdeplass Stabekk stasjon i retning mot Bekkestua er flyttet ca. 50 meter bakover.",
+    "description": "Dette skyldes anleggsarbeid i området.",
+    "lines": [
+     "RUT:Line:213"
+    ]
+   },
+   {
+    "dataset": "RUT",
+    "id": "RUT:SituationNumber:2026-77115-2",
+    "severity": "normal",
+    "report_type": "general",
+    "progress": "open",
+    "start": "2026-11-24T16:43:00+01:00",
+    "end": "2027-04-30T00:00:00+02:00",
+    "summary": "Holdeplassene Tinghuset, Stortorvet, Lakkegata skole og Ekebergparken egner seg ikke for rullestolbrukere.",
+    "description": "Benytt andre holdeplasser for av- og påstigning. Gjelder i begge retninger.",
+    "lines": [
+     "RUT:Line:18"
+    ]
+   },
+   {
+    "dataset": "RUT",
+    "id": "RUT:SituationNumber:2026-77127-1",
+    "severity": "normal",
+    "report_type": "incident",
+    "progress": "open",
+    "start": "2026-06-29T04:00:00+02:00",
+    "end": "2027-07-12T02:00:00+02:00",
+    "summary": "Holdeplass Haslevangen i retning mot Oslo sentrum er midlertidig lagt ned.",
+    "description": "Dette skyldes et større byggearbeid i området. Nærmeste holdeplass er Hasle.",
+    "lines": [
+     "RUT:Line:3905"
+    ]
+   },
+   {
+    "dataset": "RUT",
+    "id": "RUT:SituationNumber:2026-77135-2",
+    "severity": "normal",
+    "report_type": "incident",
+    "progress": "open",
+    "start": "2026-11-24T17:00:09+01:00",
+    "end": "2026-12-31T23:59:00+01:00",
+    "summary": "Holdeplass Kolbotn torg er flyttet",
+    "description": "Linje 83N stopper på midlertidig holdeplass i Ingierveien. Gjelder i retning Oslo og Svartskog.",
+    "lines": [
+     "RUT:Line:3983"
+    ]
+   },
+   {
+    "dataset": "RUT",
+    "id": "RUT:SituationNumber:2026-77147-1",
+    "severity": "normal",
+    "report_type": "incident",
+    "progress": "open",
+    "start": "2026-04-15T18:50:00+02:00",
+    "end": "2027-01-29T23:59:00+01:00",
+    "summary": "Holdeplass CC vest retning Simensbråten/Voksen skog er flyttet 50 meter bakover",
+    "description": "Dette skyldes buss for trikk på Lilleakerbanen.",
+    "lines": [
+     "RUT:Line:23"
+    ]
+   },
+   {
+    "dataset": "RUT",
+    "id": "RUT:SituationNumber:2026-78893-2",
+    "severity": "normal",
+    "report_type": "incident",
+    "progress": "open",
+    "start": "2026-12-14T21:00:00+01:00",
+    "end": "2026-12-15T06:00:00+01:00",
+    "summary": "Linje 270 stopper ikke mellom Høvik kirke og Lilløyveien",
+    "description": "Dette skyldes veiarbeid langs ruta.",
+    "lines": [
+     "RUT:Line:270"
+    ]
+   }
+  ],
+  "count": 51,
+  "by_dataset": {
+   "RUT": 51
+  }
+ },
+ "signals": [
+  {
+   "category": "transport",
+   "level": 0,
+   "text": "Entur: 51 åpne avvik, ingen merket alvorlige",
+   "source": "entur",
+   "url": "https://developer.entur.org/",
+   "since": null,
+   "value": 51,
+   "level_name": "green"
+  }
+ ]
+}
