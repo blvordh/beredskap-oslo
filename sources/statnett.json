@@ -1,0 +1,311 @@
+{
+ "id": "statnett",
+ "name": "Statnett driftsdata",
+ "url": "https://driftsdata.statnett.no/",
+ "category": "strom",
+ "ok": true,
+ "stale": false,
+ "fetched_at": "2026-12-26T07:39:29+00:00",
+ "last_success_at": "2026-12-26T07:39:29+00:00",
+ "error": "",
+ "license": "Vilkår ikke funnet; avklar med Statnett",
+ "data": {
+  "areas": {
+   "NO3": {
+    "status": "Normal",
+    "text": ""
+   },
+   "NO4": {
+    "status": "Normal",
+    "text": ""
+   },
+   "NO1": {
+    "status": "Normal",
+    "text": ""
+   },
+   "NO2": {
+    "status": "Normal",
+    "text": ""
+   },
+   "NO5": {
+    "status": "Normal",
+    "text": ""
+   }
+  },
+  "flows_no1": [
+   {
+    "from": "NO1",
+    "to": "NO2",
+    "mw": -696.6445,
+    "measured_at": "2026-12-26T07:38:49+00:00"
+   },
+   {
+    "from": "NO1",
+    "to": "NO3",
+    "mw": -150.2675,
+    "measured_at": "2026-12-26T07:38:49+00:00"
+   },
+   {
+    "from": "NO1",
+    "to": "NO5",
+    "mw": -0.2428,
+    "measured_at": "2026-12-26T07:38:49+00:00"
+   },
+   {
+    "from": "NO1",
+    "to": "SE3",
+    "mw": -1362.6592,
+    "measured_at": "2026-12-26T07:38:49+00:00"
+   }
+  ],
+  "overview": {
+   "measured_at": "2026-12-26T06:45:00+00:00",
+   "items": [
+    {
+     "title": "ProductionConsumption.ProductionSEDesc",
+     "value": 21501.0
+    },
+    {
+     "title": "ProductionConsumption.ProductionDKDesc",
+     "value": 2397.0
+    },
+    {
+     "title": "ProductionConsumption.ProductionNODesc",
+     "value": 10282.0
+    },
+    {
+     "title": "ProductionConsumption.ProductionFIDesc",
+     "value": 9013.0
+    },
+    {
+     "title": "ProductionConsumption.ProductionEEDesc",
+     "value": 486.0
+    },
+    {
+     "title": "ProductionConsumption.ProductionLTDesc",
+     "value": 840.0
+    },
+    {
+     "title": "ProductionConsumption.ProductionLVDesc",
+     "value": 808.0
+    },
+    {
+     "title": "ProductionConsumption.ProductionTotalDesc",
+     "value": 45327.0
+    },
+    {
+     "title": "ProductionConsumption.NuclearSEDesc",
+     "value": 5963.0
+    },
+    {
+     "title": "ProductionConsumption.NuclearFIDesc",
+     "value": 4161.0
+    },
+    {
+     "title": "ProductionConsumption.NuclearTotalDesc",
+     "value": 10124.0
+    },
+    {
+     "title": "ProductionConsumption.HydroSEDesc",
+     "value": 7444.0
+    },
+    {
+     "title": "ProductionConsumption.HydroDKDesc",
+     "value": 2.0
+    },
+    {
+     "title": "ProductionConsumption.HydroNODesc",
+     "value": 7408.0
+    },
+    {
+     "title": "ProductionConsumption.HydroFIDesc",
+     "value": 1581.0
+    },
+    {
+     "title": "ProductionConsumption.HydroEEDesc",
+     "value": 1.0
+    },
+    {
+     "title": "ProductionConsumption.HydroLTDesc",
+     "value": 51.0
+    },
+    {
+     "title": "ProductionConsumption.HydroLVDesc",
+     "value": 552.0
+    },
+    {
+     "title": "ProductionConsumption.HydroTotalDesc",
+     "value": 17037.0
+    },
+    {
+     "title": "ProductionConsumption.ThermalSEDesc",
+     "value": 2.0
+    },
+    {
+     "title": "ProductionConsumption.ThermalDKDesc",
+     "value": 1541.0
+    },
+    {
+     "title": "ProductionConsumption.ThermalNODesc",
+     "value": 242.0
+    },
+    {
+     "title": "ProductionConsumption.ThermalFIDesc",
+     "value": 1107.0
+    },
+    {
+     "title": "ProductionConsumption.ThermalEEDesc",
+     "value": 134.0
+    },
+    {
+     "title": "ProductionConsumption.ThermalLTDesc",
+     "value": 102.0
+    },
+    {
+     "title": "ProductionConsumption.ThermalLVDesc",
+     "value": 6.0
+    },
+    {
+     "title": "ProductionConsumption.ThermalTotalDesc",
+     "value": 3133.0
+    },
+    {
+     "title": "ProductionConsumption.WindSEDesc",
+     "value": 7168.0
+    },
+    {
+     "title": "ProductionConsumption.WindDKDesc",
+     "value": 194.0
+    },
+    {
+     "title": "ProductionConsumption.WindNODesc",
+     "value": 2571.0
+    },
+    {
+     "title": "ProductionConsumption.WindFIDesc",
+     "value": 1797.0
+    },
+    {
+     "title": "ProductionConsumption.WindEEDesc",
+     "value": 351.0
+    },
+    {
+     "title": "ProductionConsumption.WindLTDesc",
+     "value": 613.0
+    },
+    {
+     "title": "ProductionConsumption.WindLVDesc",
+     "value": 198.0
+    },
+    {
+     "title": "ProductionConsumption.WindTotalDesc",
+     "value": 12890.0
+    },
+    {
+     "title": "ProductionConsumption.NotSpecifiedSEDesc",
+     "value": 925.0
+    },
+    {
+     "title": "ProductionConsumption.NotSpecifiedDKDesc",
+     "value": 661.0
+    },
+    {
+     "title": "ProductionConsumption.NotSpecifiedNODesc",
+     "value": 62.0
+    },
+    {
+     "title": "ProductionConsumption.NotSpecifiedFIDesc",
+     "value": 368.0
+    },
+    {
+     "title": "ProductionConsumption.NotSpecifiedEEDesc",
+     "value": 0.0
+    },
+    {
+     "title": "ProductionConsumption.NotSpecifiedLTDesc",
+     "value": 75.0
+    },
+    {
+     "title": "ProductionConsumption.NotSpecifiedLVDesc",
+     "value": 52.0
+    },
+    {
+     "title": "ProductionConsumption.NotSpecifiedTotalDesc",
+     "value": 2143.0
+    },
+    {
+     "title": "ProductionConsumption.ConsumptionSEDesc",
+     "value": 21761.0
+    },
+    {
+     "title": "ProductionConsumption.ConsumptionDKDesc",
+     "value": 3511.0
+    },
+    {
+     "title": "ProductionConsumption.ConsumptionNODesc",
+     "value": 15436.0
+    },
+    {
+     "title": "ProductionConsumption.ConsumptionFIDesc",
+     "value": 10087.0
+    },
+    {
+     "title": "ProductionConsumption.ConsumptionEEDesc",
+     "value": 986.0
+    },
+    {
+     "title": "ProductionConsumption.ConsumptionLTDesc",
+     "value": 1391.0
+    },
+    {
+     "title": "ProductionConsumption.ConsumptionLVDesc",
+     "value": 739.0
+    },
+    {
+     "title": "ProductionConsumption.ConsumptionTotalDesc",
+     "value": 53910.0
+    },
+    {
+     "title": "ProductionConsumption.NetExchangeSEDesc",
+     "value": 260.0
+    },
+    {
+     "title": "ProductionConsumption.NetExchangeDKDesc",
+     "value": 1113.0
+    },
+    {
+     "title": "ProductionConsumption.NetExchangeNODesc",
+     "value": 5154.0
+    },
+    {
+     "title": "ProductionConsumption.NetExchangeFIDesc",
+     "value": 1074.0
+    },
+    {
+     "title": "ProductionConsumption.NetExchangeEEDesc",
+     "value": 500.0
+    },
+    {
+     "title": "ProductionConsumption.NetExchangeLTDesc",
+     "value": 551.0
+    },
+    {
+     "title": "ProductionConsumption.NetExchangeLVDesc",
+     "value": -69.0
+    }
+   ]
+  }
+ },
+ "signals": [
+  {
+   "category": "strom",
+   "level": 0,
+   "text": "Statnett: kraftsituasjon NO1 er «Normal»",
+   "source": "statnett",
+   "url": "https://driftsdata.statnett.no/",
+   "since": null,
+   "value": null,
+   "level_name": "green"
+  }
+ ]
+}

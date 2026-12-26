@@ -1,0 +1,2531 @@
+{
+ "id": "polisen",
+ "name": "Polisen händelser (SE)",
+ "url": "https://polisen.se/aktuellt/handelser/",
+ "category": "naboland",
+ "ok": true,
+ "stale": false,
+ "fetched_at": "2026-12-26T07:39:30+00:00",
+ "last_success_at": "2026-12-26T07:39:30+00:00",
+ "error": "",
+ "license": "Se polisen.se/psidata",
+ "data": {
+  "events": [
+   {
+    "id": 665406,
+    "datetime": "2026-12-26 7:41:33 +01:00",
+    "name": "26 december 07.35, Sammanfattning natt, Jönköpings län",
+    "summary": "Nattsammanfattning",
+    "type": "Sammanfattning natt",
+    "location": "Jönköpings län",
+    "gps": "57.370843,14.343917",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/26/26-december-07.35-sammanfattning-natt-jonkopings-lan/"
+   },
+   {
+    "id": 665405,
+    "datetime": "2026-12-26 8:18:43 +01:00",
+    "name": "26 december 08.18, Sammanfattning natt, Västerbottens län",
+    "summary": "Ett urval av nattens polisverksamhet 00.00–07.00.",
+    "type": "Sammanfattning natt",
+    "location": "Västerbottens län",
+    "gps": "65.333731,16.516169",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/26/26-december-08.18-sammanfattning-natt-vasterbottens-lan/"
+   },
+   {
+    "id": 665409,
+    "datetime": "2026-12-26 8:18:16 +01:00",
+    "name": "26 december 08.18, Sammanfattning natt, Västernorrlands län",
+    "summary": "Ett urval av nattens polisverksamhet 00.00–07.00.",
+    "type": "Sammanfattning natt",
+    "location": "Västernorrlands län",
+    "gps": "63.427647,17.729244",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/26/26-december-08.18-sammanfattning-natt-vasternorrlands-lan/"
+   },
+   {
+    "id": 665403,
+    "datetime": "2026-12-26 8:17:53 +01:00",
+    "name": "26 december 08.17, Sammanfattning natt, Norrbottens län",
+    "summary": "Ett urval av nattens polisverksamhet 00.00–07.00.",
+    "type": "Sammanfattning natt",
+    "location": "Norrbottens län",
+    "gps": "66.830922,20.399197",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/26/26-december-08.17-sammanfattning-natt-norrbottens-lan/"
+   },
+   {
+    "id": 665413,
+    "datetime": "2026-12-26 8:16:49 +01:00",
+    "name": "26 december 08.16, Sammanfattning natt, Jämtlands län",
+    "summary": "Ett urval av nattens polisverksamhet 00.00–07.00.",
+    "type": "Sammanfattning natt",
+    "location": "Jämtlands län",
+    "gps": "63.171192,14.95918",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/26/26-december-08.16-sammanfattning-natt-jamtlands-lan/"
+   },
+   {
+    "id": 665412,
+    "datetime": "2026-12-26 8:09:10 +01:00",
+    "name": "26 december 08.07, Sammanfattning natt, Örebro län",
+    "summary": "Nedan följer en sammanfattning av nattens händelser.",
+    "type": "Sammanfattning natt",
+    "location": "Örebro län",
+    "gps": "59.535036,15.006573",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/26/26-december-08.07-sammanfattning-natt-orebro-lan/"
+   },
+   {
+    "id": 665411,
+    "datetime": "2026-12-26 8:08:27 +01:00",
+    "name": "26 december 08.07, Sammanfattning natt, Dalarnas län",
+    "summary": "Nedan följer en sammanfattning av nattens händelser.",
+    "type": "Sammanfattning natt",
+    "location": "Dalarnas län",
+    "gps": "61.091701,14.666365",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/26/26-december-08.07-sammanfattning-natt-dalarnas-lan/"
+   },
+   {
+    "id": 665410,
+    "datetime": "2026-12-26 8:07:14 +01:00",
+    "name": "26 december 08.07, Sammanfattning natt, Värmlands län",
+    "summary": "Nedan följer en sammanfattning av nattens händelser.",
+    "type": "Sammanfattning natt",
+    "location": "Värmlands län",
+    "gps": "59.729407,13.235402",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/26/26-december-08.07-sammanfattning-natt-varmlands-lan/"
+   },
+   {
+    "id": 665407,
+    "datetime": "2026-12-26 7:41:53 +01:00",
+    "name": "26 december 07.38, Sammanfattning natt, Östergötlands län",
+    "summary": "Nattsammanfattning",
+    "type": "Sammanfattning natt",
+    "location": "Östergötlands län",
+    "gps": "58.345364,15.519784",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/26/26-december-07.38-sammanfattning-natt-ostergotlands-lan/"
+   },
+   {
+    "id": 665408,
+    "datetime": "2026-12-26 7:40:47 +01:00",
+    "name": "26 december 07.39, Sammanfattning natt, Södermanlands län",
+    "summary": "Nattsammanfattning",
+    "type": "Sammanfattning natt",
+    "location": "Södermanlands län",
+    "gps": "59.033635,16.75189",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/26/26-december-07.39-sammanfattning-natt-sodermanlands-lan/"
+   },
+   {
+    "id": 665404,
+    "datetime": "2026-12-26 7:24:04 +01:00",
+    "name": "26 december 03.24, Rattfylleri, Nacka",
+    "summary": "Polisen kontrollerar en bilist i Saltsjöbaden.",
+    "type": "Rattfylleri",
+    "location": "Stockholms län",
+    "gps": "59.602496,18.138438",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/26/26-december-03.24-rattfylleri-nacka/"
+   },
+   {
+    "id": 665390,
+    "datetime": "2026-12-25 21:02:34 +01:00",
+    "name": "25 december 20.55, Inbrott, Båstad",
+    "summary": "Inbrott i företagslokal, Båstad.",
+    "type": "Inbrott",
+    "location": "Skåne län",
+    "gps": "55.990257,13.595769",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/25/25-december-20.55-inbrott-bastad/"
+   },
+   {
+    "id": 665402,
+    "datetime": "2026-12-26 7:02:24 +01:00",
+    "name": "26 december 05.09, Rån, Helsingborg",
+    "summary": "Tre gripna för rån på hotell.",
+    "type": "Rån",
+    "location": "Skåne län",
+    "gps": "55.990257,13.595769",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/26/26-december-05.09-ran-helsingborg/"
+   },
+   {
+    "id": 665401,
+    "datetime": "2026-12-26 7:02:15 +01:00",
+    "name": "26 december 07.00, Sammanfattning natt, Hallands län",
+    "summary": "Dagens presstalesperson är på plats. Nedan följer ett urval av nattens händelser.",
+    "type": "Sammanfattning natt",
+    "location": "Hallands län",
+    "gps": "56.896681,12.803399",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/26/26-december-07.00-sammanfattning-natt-hallands-lan/"
+   },
+   {
+    "id": 665399,
+    "datetime": "2026-12-26 7:01:16 +01:00",
+    "name": "26 december 07.00, Sammanfattning natt, Västra Götalands län",
+    "summary": "Dagens presstalesperson är på plats. Nedan följer ett urval av nattens händelser.",
+    "type": "Sammanfattning natt",
+    "location": "Västra Götalands län",
+    "gps": "58.252793,13.059643",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/26/26-december-07.00-sammanfattning-natt-vastra-gotalands-lan/"
+   },
+   {
+    "id": 665400,
+    "datetime": "2026-12-26 6:57:39 +01:00",
+    "name": "26 december 03.39, Brand, Hässleholm",
+    "summary": "Brand i förråd, Tyringe.",
+    "type": "Brand",
+    "location": "Skåne län",
+    "gps": "55.990257,13.595769",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/26/26-december-03.39-brand-hassleholm/"
+   },
+   {
+    "id": 665398,
+    "datetime": "2026-12-26 6:50:39 +01:00",
+    "name": "26 december 06.43, Misshandel, Trelleborg",
+    "summary": "Misstänkt misshandel i relation",
+    "type": "Misshandel",
+    "location": "Skåne län",
+    "gps": "55.990257,13.595769",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/26/26-december-06.43-misshandel-trelleborg/"
+   },
+   {
+    "id": 665397,
+    "datetime": "2026-12-26 6:43:05 +01:00",
+    "name": "25 december 23.23, Missbruk av urkund, Lund",
+    "summary": "En minderårig ska ha använt anhörigs legitimation vid nattklubb.",
+    "type": "Missbruk av urkund",
+    "location": "Skåne län",
+    "gps": "55.990257,13.595769",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/25/25-december-23.23-missbruk-av-urkund-lund/"
+   },
+   {
+    "id": 665396,
+    "datetime": "2026-12-26 6:36:12 +01:00",
+    "name": "25 december 22.21, Våld/hot mot tjänsteman, Karlshamn",
+    "summary": "Våldsamt motstånd i samband med omhändertagande, Rådhusgatan.",
+    "type": "Våld/hot mot tjänsteman",
+    "location": "Blekinge län",
+    "gps": "56.278384,15.018006",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/25/25-december-22.21-valdhot-mot-tjansteman-karlshamn/"
+   },
+   {
+    "id": 665395,
+    "datetime": "2026-12-26 6:31:40 +01:00",
+    "name": "26 december 00.33, Rattfylleri, Älmhult",
+    "summary": "Misstänkt rattfylleri, riksväg 23.",
+    "type": "Rattfylleri",
+    "location": "Kronobergs län",
+    "gps": "56.71834,14.411467",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/26/26-december-00.33-rattfylleri-almhult/"
+   },
+   {
+    "id": 665394,
+    "datetime": "2026-12-26 6:29:09 +01:00",
+    "name": "25 december 22.53, Övrigt, Markaryd",
+    "summary": "Rökning på bensinstation, Strömnäsbruk.",
+    "type": "Övrigt",
+    "location": "Kronobergs län",
+    "gps": "56.71834,14.411467",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/25/25-december-22.53-ovrigt-markaryd/"
+   },
+   {
+    "id": 665393,
+    "datetime": "2026-12-26 6:25:12 +01:00",
+    "name": "26 december 00.55, Övrigt, Mörbylånga",
+    "summary": "Försök till misshandel och framkallande av fara för annan, Brofästet.",
+    "type": "Övrigt",
+    "location": "Kalmar län",
+    "gps": "57.235016,16.184935",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/26/26-december-00.55-ovrigt-morbylanga/"
+   },
+   {
+    "id": 665391,
+    "datetime": "2026-12-26 6:21:50 +01:00",
+    "name": "25 december 23.30, Våld/hot mot tjänsteman, Vimmerby",
+    "summary": "Två män anhållna.",
+    "type": "Våld/hot mot tjänsteman",
+    "location": "Kalmar län",
+    "gps": "57.235016,16.184935",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/25/25-december-23.30-valdhot-mot-tjansteman-vimmerby/"
+   },
+   {
+    "id": 665389,
+    "datetime": "2026-12-25 20:31:46 +01:00",
+    "name": "25 december 20.27, Trafikolycka, Eslöv",
+    "summary": "Personbil i olycka, Eslöv.",
+    "type": "Trafikolycka",
+    "location": "Skåne län",
+    "gps": "55.990257,13.595769",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/25/25-december-20.27-trafikolycka-eslov/"
+   },
+   {
+    "id": 665388,
+    "datetime": "2026-12-25 20:26:54 +01:00",
+    "name": "25 december 20.09, Skadegörelse, Malmö",
+    "summary": "Fyrverkerier avfyras i trapphus, Heleneholm.",
+    "type": "Skadegörelse",
+    "location": "Skåne län",
+    "gps": "55.990257,13.595769",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/25/25-december-20.09-skadegorelse-malmo/"
+   },
+   {
+    "id": 665387,
+    "datetime": "2026-12-25 19:20:12 +01:00",
+    "name": "25 december 18.52, Kontroll, Stockholm",
+    "summary": "I samband med en trafikincident på S.t Eriksplan har en bilist hotat en annan bilist med kniv. Därefter lämnade den misstänkte i sin bil.",
+    "type": "Kontroll",
+    "location": "Stockholms län",
+    "gps": "59.602496,18.138438",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/25/25-december-18.52-kontroll-stockholm/"
+   },
+   {
+    "id": 665386,
+    "datetime": "2026-12-25 17:28:29 +01:00",
+    "name": "25 december 17.24, Ordningslagen, Stockholm",
+    "summary": "Det står enligt vittnen ett 10-tal unga män i regeringskvarteren och skriker någon form av slagord.",
+    "type": "Ordningslagen",
+    "location": "Stockholms län",
+    "gps": "59.602496,18.138438",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/25/25-december-17.24-ordningslagen-stockholm/"
+   },
+   {
+    "id": 665385,
+    "datetime": "2026-12-25 16:46:21 +01:00",
+    "name": "25 december 16.41, Olaga hot, Sundbyberg",
+    "summary": "En familjemedlem i en bostad i Stora Ursvik har hotat en annan med kniv och därför har polisen inlett en brottsutredning om olaga hot.",
+    "type": "Olaga hot",
+    "location": "Stockholms län",
+    "gps": "59.602496,18.138438",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/25/25-december-16.41-olaga-hot-sundbyberg/"
+   },
+   {
+    "id": 665332,
+    "datetime": "2026-12-24 11:38:21 +01:00",
+    "name": "23 december 17.10, Försvunnen person, Norrtälje",
+    "summary": "Sökinsats i Norrtälje med anledning av en försvunnen kvinna. Polisen önskar hjälp från allmänheten.",
+    "type": "Försvunnen person",
+    "location": "Stockholms län",
+    "gps": "59.602496,18.138438",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/23/23-december-17.10-forsvunnen-person-norrtalje/"
+   },
+   {
+    "id": 665383,
+    "datetime": "2026-12-25 14:49:49 +01:00",
+    "name": "25 december 12.16, Trafikolycka, Ljusdal",
+    "summary": "Två bilar i diket på riksväg 84.",
+    "type": "Trafikolycka",
+    "location": "Gävleborgs län",
+    "gps": "61.301199,16.153421",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/25/25-december-12.16-trafikolycka-ljusdal/"
+   },
+   {
+    "id": 665384,
+    "datetime": "2026-12-25 14:49:44 +01:00",
+    "name": "25 december 12.15, Bedrägeri, Östersund",
+    "summary": "Östersund, bedrägeri anmält.",
+    "type": "Bedrägeri",
+    "location": "Jämtlands län",
+    "gps": "63.171192,14.95918",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/25/25-december-12.15-bedrageri-ostersund/"
+   },
+   {
+    "id": 665382,
+    "datetime": "2026-12-25 14:43:11 +01:00",
+    "name": "25 december 14.43, Information, Västra Götalands län",
+    "summary": "Efter klockan 15:00 finns ingen presstalesperson i tjänst. Frågor från media besvaras av vakthavande befäl i mån av tid.",
+    "type": "Information",
+    "location": "Västra Götalands län",
+    "gps": "58.252793,13.059643",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/25/25-december-14.43-information-vastra-gotalands-lan/"
+   },
+   {
+    "id": 665381,
+    "datetime": "2026-12-25 14:42:16 +01:00",
+    "name": "25 december 14.42, Information, Hallands län",
+    "summary": "Efter klockan 15:00 finns ingen presstalesperson i tjänst. Frågor från media besvaras av vakthavande befäl i mån av tid.",
+    "type": "Information",
+    "location": "Hallands län",
+    "gps": "56.896681,12.803399",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/25/25-december-14.42-information-hallands-lan/"
+   },
+   {
+    "id": 665378,
+    "datetime": "2026-12-25 12:47:39 +01:00",
+    "name": "25 december 12.31, Brand, Örebro",
+    "summary": "Det är rökutveckling från en lägenhet på Bromsplan",
+    "type": "Brand",
+    "location": "Örebro län",
+    "gps": "59.535036,15.006573",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/25/25-december-12.31-brand-orebro/"
+   },
+   {
+    "id": 665380,
+    "datetime": "2026-12-25 13:11:50 +01:00",
+    "name": "25 december 08.00, Rattfylleri, Stockholm",
+    "summary": "I Årsta misstänker vittnen att en påverkad man kör bil.",
+    "type": "Rattfylleri",
+    "location": "Stockholms län",
+    "gps": "59.602496,18.138438",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/25/25-december-08.00-rattfylleri-stockholm/"
+   },
+   {
+    "id": 665379,
+    "datetime": "2026-12-25 13:11:03 +01:00",
+    "name": "25 december 12.39, Övrigt, Helsingborg",
+    "summary": "Ungdomar kastar smällare mot personer, Elineberg.",
+    "type": "Övrigt",
+    "location": "Skåne län",
+    "gps": "55.990257,13.595769",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/25/25-december-12.39-ovrigt-helsingborg/"
+   },
+   {
+    "id": 665377,
+    "datetime": "2026-12-25 12:43:43 +01:00",
+    "name": "25 december 12.43, Trafikkontroll, Norrbottens län",
+    "summary": "Norrbotten, resultat från några av dagens trafikkontroller.",
+    "type": "Trafikkontroll",
+    "location": "Norrbottens län",
+    "gps": "66.830922,20.399197",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/25/25-december-12.43-trafikkontroll-norrbottens-lan/"
+   },
+   {
+    "id": 665376,
+    "datetime": "2026-12-25 12:39:48 +01:00",
+    "name": "25 december 12.31, Trafikolycka, Emmaboda",
+    "summary": "Larm om påkörd person, centrum.",
+    "type": "Trafikolycka",
+    "location": "Kalmar län",
+    "gps": "57.235016,16.184935",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/25/25-december-12.31-trafikolycka-emmaboda/"
+   },
+   {
+    "id": 665371,
+    "datetime": "2026-12-25 10:49:40 +01:00",
+    "name": "25 december 10.13, Trafikolycka, Malung-Sälen",
+    "summary": "En olycka har inträffat i Lindvallen",
+    "type": "Trafikolycka",
+    "location": "Dalarnas län",
+    "gps": "61.091701,14.666365",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/25/25-december-10.13-trafikolycka-malung-salen/"
+   },
+   {
+    "id": 665370,
+    "datetime": "2026-12-25 10:22:13 +01:00",
+    "name": "25 december 10.20, Brand, Göteborg",
+    "summary": "Larm om brand i byggnad.",
+    "type": "Brand",
+    "location": "Västra Götalands län",
+    "gps": "58.252793,13.059643",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/25/25-december-10.20-brand-goteborg/"
+   },
+   {
+    "id": 665369,
+    "datetime": "2026-12-25 9:03:29 +01:00",
+    "name": "25 december 04.24, Stöld, Vellinge",
+    "summary": "En man gripen för stöld, Höllviken.",
+    "type": "Stöld",
+    "location": "Skåne län",
+    "gps": "55.990257,13.595769",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/25/25-december-04.24-stold-vellinge/"
+   },
+   {
+    "id": 665368,
+    "datetime": "2026-12-25 8:15:39 +01:00",
+    "name": "25 december 03.19, Våld/hot mot tjänsteman, Sundbyberg",
+    "summary": "En man hotar ambulanspersonal med kniv.",
+    "type": "Våld/hot mot tjänsteman",
+    "location": "Stockholms län",
+    "gps": "59.602496,18.138438",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/25/25-december-03.19-valdhot-mot-tjansteman-sundbyberg/"
+   },
+   {
+    "id": 665365,
+    "datetime": "2026-12-25 7:55:15 +01:00",
+    "name": "25 december 07.46, Sammanfattning natt, Jönköpings län",
+    "summary": "Nattsammanfattning",
+    "type": "Sammanfattning natt",
+    "location": "Jönköpings län",
+    "gps": "57.370843,14.343917",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/25/25-december-07.46-sammanfattning-natt-jonkopings-lan/"
+   },
+   {
+    "id": 665366,
+    "datetime": "2026-12-25 7:55:01 +01:00",
+    "name": "25 december 07.47, Sammanfattning natt, Östergötlands län",
+    "summary": "Nattsammanfattning",
+    "type": "Sammanfattning natt",
+    "location": "Östergötlands län",
+    "gps": "58.345364,15.519784",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/25/25-december-07.47-sammanfattning-natt-ostergotlands-lan/"
+   },
+   {
+    "id": 665367,
+    "datetime": "2026-12-25 7:54:04 +01:00",
+    "name": "25 december 07.53, Sammanfattning natt, Södermanlands län",
+    "summary": "Nattsammanfattning",
+    "type": "Sammanfattning natt",
+    "location": "Södermanlands län",
+    "gps": "59.033635,16.75189",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/25/25-december-07.53-sammanfattning-natt-sodermanlands-lan/"
+   },
+   {
+    "id": 665364,
+    "datetime": "2026-12-25 7:41:23 +01:00",
+    "name": "25 december 07.36, Sammanfattning natt, Värmlands län",
+    "summary": "Det har varit en normal natt i länet. Nedan följer ett urval av händelser som vi har hanterat",
+    "type": "Sammanfattning natt",
+    "location": "Värmlands län",
+    "gps": "59.729407,13.235402",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/25/25-december-07.36-sammanfattning-natt-varmlands-lan/"
+   },
+   {
+    "id": 665363,
+    "datetime": "2026-12-25 7:40:26 +01:00",
+    "name": "25 december 07.34, Sammanfattning natt, Örebro län",
+    "summary": "Det har varit en normal natt i länet. Nedan följer ett urval av händelser som vi har hanterat",
+    "type": "Sammanfattning natt",
+    "location": "Örebro län",
+    "gps": "59.535036,15.006573",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/25/25-december-07.34-sammanfattning-natt-orebro-lan/"
+   },
+   {
+    "id": 665362,
+    "datetime": "2026-12-25 7:39:25 +01:00",
+    "name": "25 december 07.32, Sammanfattning natt, Dalarnas län",
+    "summary": "Det har varit en normal natt i länet. Nedan följer ett urval av händelser som vi har hanterat",
+    "type": "Sammanfattning natt",
+    "location": "Dalarnas län",
+    "gps": "61.091701,14.666365",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/25/25-december-07.32-sammanfattning-natt-dalarnas-lan/"
+   },
+   {
+    "id": 665352,
+    "datetime": "2026-12-25 6:16:36 +01:00",
+    "name": "25 december 05.50, Brand, Staffanstorp",
+    "summary": "Bil som brinner vid bostadskvarter.",
+    "type": "Brand",
+    "location": "Skåne län",
+    "gps": "55.990257,13.595769",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/25/25-december-05.50-brand-staffanstorp/"
+   },
+   {
+    "id": 665356,
+    "datetime": "2026-12-25 7:15:47 +01:00",
+    "name": "25 december 07.15, Sammanfattning natt, Norrbottens län",
+    "summary": "Ett urval av nattens polisverksamhet.",
+    "type": "Sammanfattning natt",
+    "location": "Norrbottens län",
+    "gps": "66.830922,20.399197",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/25/25-december-07.15-sammanfattning-natt-norrbottens-lan/"
+   },
+   {
+    "id": 665357,
+    "datetime": "2026-12-25 7:14:45 +01:00",
+    "name": "25 december 07.14, Sammanfattning natt, Västerbottens län",
+    "summary": "Ett urval av nattens polisverksamhet.",
+    "type": "Sammanfattning natt",
+    "location": "Västerbottens län",
+    "gps": "65.333731,16.516169",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/25/25-december-07.14-sammanfattning-natt-vasterbottens-lan/"
+   },
+   {
+    "id": 665361,
+    "datetime": "2026-12-25 7:14:29 +01:00",
+    "name": "25 december 07.14, Sammanfattning natt, Västernorrlands län",
+    "summary": "Ett urval av nattens polisverksamhet.",
+    "type": "Sammanfattning natt",
+    "location": "Västernorrlands län",
+    "gps": "63.427647,17.729244",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/25/25-december-07.14-sammanfattning-natt-vasternorrlands-lan/"
+   },
+   {
+    "id": 665360,
+    "datetime": "2026-12-25 7:12:24 +01:00",
+    "name": "25 december 07.12, Sammanfattning natt, Jämtlands län",
+    "summary": "Ett urval av nattens polisverksamhet.",
+    "type": "Sammanfattning natt",
+    "location": "Jämtlands län",
+    "gps": "63.171192,14.95918",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/25/25-december-07.12-sammanfattning-natt-jamtlands-lan/"
+   },
+   {
+    "id": 665359,
+    "datetime": "2026-12-25 7:05:42 +01:00",
+    "name": "25 december 07.05, Sammanfattning kväll och natt, Västra Götalands län",
+    "summary": "Dagens presstalesperson är på plats. Nedan följer ett urval av nattens händelser.",
+    "type": "Sammanfattning kväll och natt",
+    "location": "Västra Götalands län",
+    "gps": "58.252793,13.059643",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/25/25-december-07.05-sammanfattning-kvall-och-natt-vastra-gotalands-lan/"
+   },
+   {
+    "id": 665358,
+    "datetime": "2026-12-25 7:03:39 +01:00",
+    "name": "25 december 07.03, Sammanfattning kväll och natt, Hallands län",
+    "summary": "Dagens presstalesperson är på plats. Nedan följer ett urval av nattens händelser.",
+    "type": "Sammanfattning kväll och natt",
+    "location": "Hallands län",
+    "gps": "56.896681,12.803399",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/25/25-december-07.03-sammanfattning-kvall-och-natt-hallands-lan/"
+   },
+   {
+    "id": 665355,
+    "datetime": "2026-12-25 6:34:17 +01:00",
+    "name": "24 december 23.27, Bedrägeri, Eslöv",
+    "summary": "Misstänkt bedrägeri.",
+    "type": "Bedrägeri",
+    "location": "Skåne län",
+    "gps": "55.990257,13.595769",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/24/24-december-23.27-bedrageri-eslov/"
+   },
+   {
+    "id": 665354,
+    "datetime": "2026-12-25 6:31:45 +01:00",
+    "name": "24 december 23.19, Misshandel, Malmö",
+    "summary": "Misstänkt misshandel, Värmlandsplan.",
+    "type": "Misshandel",
+    "location": "Skåne län",
+    "gps": "55.990257,13.595769",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/24/24-december-23.19-misshandel-malmo/"
+   },
+   {
+    "id": 665353,
+    "datetime": "2026-12-25 6:23:35 +01:00",
+    "name": "24 december 22.22, Skadegörelse, Burlöv",
+    "summary": "Fyrverkerier mot bilar.",
+    "type": "Skadegörelse",
+    "location": "Skåne län",
+    "gps": "55.990257,13.595769",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/24/24-december-22.22-skadegorelse-burlov/"
+   },
+   {
+    "id": 665350,
+    "datetime": "2026-12-25 0:26:18 +01:00",
+    "name": "24 december 00.45, Försvunnen person, Uppsala län",
+    "summary": "Polisen söker äldre dement kvinna i Uppsala. Kvinnan hittad vid liv och åter till sitt boende.",
+    "type": "Försvunnen person",
+    "location": "Uppsala län",
+    "gps": "60.009226,17.271459",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/24/24-december-00.45-forsvunnen-person-uppsala-lan/"
+   },
+   {
+    "id": 665349,
+    "datetime": "2026-12-24 15:00:45 +01:00",
+    "name": "24 december 15.00, Övrigt, Hallands län",
+    "summary": "Efter klockan 15:00 finns ingen presstalesperson i tjänst. Frågor från media besvaras av vakthavande befäl i mån av tid.",
+    "type": "Övrigt",
+    "location": "Hallands län",
+    "gps": "56.896681,12.803399",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/24/24-december-15.00-ovrigt-hallands-lan/"
+   },
+   {
+    "id": 665348,
+    "datetime": "2026-12-24 15:00:31 +01:00",
+    "name": "24 december 15.00, Övrigt, Västra Götalands län",
+    "summary": "Efter klockan 15:00 finns ingen presstalesperson i tjänst. Frågor från media besvaras av vakthavande befäl i mån av tid.",
+    "type": "Övrigt",
+    "location": "Västra Götalands län",
+    "gps": "58.252793,13.059643",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/24/24-december-15.00-ovrigt-vastra-gotalands-lan/"
+   },
+   {
+    "id": 665347,
+    "datetime": "2026-12-24 14:34:54 +01:00",
+    "name": "24 december 14.34, Trafikkontroll, Jämtlands län",
+    "summary": "Jämtland, resultat från några av dagens trafikkontroller.",
+    "type": "Trafikkontroll",
+    "location": "Jämtlands län",
+    "gps": "63.171192,14.95918",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/24/24-december-14.34-trafikkontroll-jamtlands-lan/"
+   },
+   {
+    "id": 665346,
+    "datetime": "2026-12-24 14:33:58 +01:00",
+    "name": "24 december 14.33, Trafikkontroll, Norrbottens län",
+    "summary": "Norrbotten, resultat från några av dagens trafikkontroller.",
+    "type": "Trafikkontroll",
+    "location": "Norrbottens län",
+    "gps": "66.830922,20.399197",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/24/24-december-14.33-trafikkontroll-norrbottens-lan/"
+   },
+   {
+    "id": 665345,
+    "datetime": "2026-12-24 14:32:32 +01:00",
+    "name": "24 december 14.31, Trafikkontroll, Västerbottens län",
+    "summary": "Västerbotten, resultat från några av dagens trafikkontroller.",
+    "type": "Trafikkontroll",
+    "location": "Västerbottens län",
+    "gps": "65.333731,16.516169",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/24/24-december-14.31-trafikkontroll-vasterbottens-lan/"
+   },
+   {
+    "id": 665338,
+    "datetime": "2026-12-24 13:33:51 +01:00",
+    "name": "24 december 13.25, Trafikolycka, Borlänge",
+    "summary": "En olycka har inträffat i Färjegårdarna",
+    "type": "Trafikolycka",
+    "location": "Dalarnas län",
+    "gps": "61.091701,14.666365",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/24/24-december-13.25-trafikolycka-borlange/"
+   },
+   {
+    "id": 665344,
+    "datetime": "2026-12-24 14:19:14 +01:00",
+    "name": "24 december 14.13, Misshandel, Finspång",
+    "summary": "Misshandel i Finspång",
+    "type": "Misshandel",
+    "location": "Östergötlands län",
+    "gps": "58.345364,15.519784",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/24/24-december-14.13-misshandel-finspang/"
+   },
+   {
+    "id": 665337,
+    "datetime": "2026-12-24 13:42:38 +01:00",
+    "name": "24 december 13.02, Trafikolycka, Kalix",
+    "summary": "Kalix, trafikolycka i korsning.",
+    "type": "Trafikolycka",
+    "location": "Norrbottens län",
+    "gps": "66.830922,20.399197",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/24/24-december-13.02-trafikolycka-kalix/"
+   },
+   {
+    "id": 665343,
+    "datetime": "2026-12-24 14:02:50 +01:00",
+    "name": "24 december 14.02, Information, Kalmar län",
+    "summary": "Från och med nu och fram tills imorgon klockan 07:00. 25/12 kommer mediesamtal besvaras av vakthavande befäl i mån av tid.",
+    "type": "Information",
+    "location": "Kalmar län",
+    "gps": "57.235016,16.184935",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/24/24-december-14.02-information-kalmar-lan/"
+   },
+   {
+    "id": 665342,
+    "datetime": "2026-12-24 14:02:28 +01:00",
+    "name": "24 december 14.02, Information, Kronobergs län",
+    "summary": "Från och med nu och fram tills imorgon klockan 07:00 25/12 kommer mediesamtal besvaras av vakthavande befäl i mån av tid.",
+    "type": "Information",
+    "location": "Kronobergs län",
+    "gps": "56.71834,14.411467",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/24/24-december-14.02-information-kronobergs-lan/"
+   },
+   {
+    "id": 665341,
+    "datetime": "2026-12-24 14:02:03 +01:00",
+    "name": "24 december 14.01, Information, Blekinge län",
+    "summary": "Från och med nu och fram tills imorgon klockan 07:00 den 25/12 kommer mediesamtal besvaras av vakthavande befäl i mån av tid.",
+    "type": "Information",
+    "location": "Blekinge län",
+    "gps": "56.278384,15.018006",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/24/24-december-14.01-information-blekinge-lan/"
+   },
+   {
+    "id": 665340,
+    "datetime": "2026-12-24 14:01:32 +01:00",
+    "name": "24 december 14.01, Information, Skåne län",
+    "summary": "Från och med nu och fram tills imorgon klockan 07:00 kommer mediesamtal besvaras av vakthavande befäl i mån av tid.",
+    "type": "Information",
+    "location": "Skåne län",
+    "gps": "55.990257,13.595769",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/24/24-december-14.01-information-skane-lan/"
+   },
+   {
+    "id": 665339,
+    "datetime": "2026-12-24 13:56:15 +01:00",
+    "name": "24 december 05.09, Mord/dråp, Västerås",
+    "summary": "Förundersökning inledd i samband med dödsfall.",
+    "type": "Mord/dråp",
+    "location": "Västmanlands län",
+    "gps": "59.671388,16.215895",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/24/24-december-05.09-morddrap-vasteras/"
+   },
+   {
+    "id": 665333,
+    "datetime": "2026-12-24 12:09:47 +01:00",
+    "name": "24 december 11.59, Trafikolycka, Vellinge",
+    "summary": "Påkörd person, Höllviken,",
+    "type": "Trafikolycka",
+    "location": "Skåne län",
+    "gps": "55.990257,13.595769",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/24/24-december-11.59-trafikolycka-vellinge/"
+   },
+   {
+    "id": 665336,
+    "datetime": "2026-12-24 13:03:47 +01:00",
+    "name": "24 december 10.03, Misshandel, Karlskoga",
+    "summary": "En man är misstänkt för brott mot en kvinna",
+    "type": "Misshandel",
+    "location": "Örebro län",
+    "gps": "59.535036,15.006573",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/24/24-december-10.03-misshandel-karlskoga/"
+   },
+   {
+    "id": 665335,
+    "datetime": "2026-12-24 13:00:51 +01:00",
+    "name": "24 december 07.41, Trafikolycka, Malå",
+    "summary": "Malå kommun, singelolycka med fyrhjuling utreds.",
+    "type": "Trafikolycka",
+    "location": "Västerbottens län",
+    "gps": "65.333731,16.516169",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/24/24-december-07.41-trafikolycka-mala/"
+   },
+   {
+    "id": 665331,
+    "datetime": "2026-12-24 11:21:58 +01:00",
+    "name": "24 december 11.10, Trafikolycka, Lekeberg",
+    "summary": "En olycka har inträffat i Kvistbro",
+    "type": "Trafikolycka",
+    "location": "Örebro län",
+    "gps": "59.535036,15.006573",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/24/24-december-11.10-trafikolycka-lekeberg/"
+   },
+   {
+    "id": 665334,
+    "datetime": "2026-12-24 12:30:40 +01:00",
+    "name": "24 december 10.45, Stöld, Sundsvall",
+    "summary": "Sundsvall, stöld i matbutik.",
+    "type": "Stöld",
+    "location": "Västernorrlands län",
+    "gps": "63.427647,17.729244",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/24/24-december-10.45-stold-sundsvall/"
+   },
+   {
+    "id": 665330,
+    "datetime": "2026-12-24 10:48:23 +01:00",
+    "name": "24 december 04.11, Hets mot folkgrupp, Stockholm",
+    "summary": "Polisen tar en skyltdocka i beslag.",
+    "type": "Hets mot folkgrupp",
+    "location": "Stockholms län",
+    "gps": "59.602496,18.138438",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/24/24-december-04.11-hets-mot-folkgrupp-stockholm/"
+   },
+   {
+    "id": 665329,
+    "datetime": "2026-12-24 8:50:00 +01:00",
+    "name": "24 december 07.43, Skadegörelse, Klippan",
+    "summary": "Man misstänkt för flera brott.",
+    "type": "Skadegörelse",
+    "location": "Skåne län",
+    "gps": "55.990257,13.595769",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/24/24-december-07.43-skadegorelse-klippan/"
+   },
+   {
+    "id": 665326,
+    "datetime": "2026-12-24 8:09:05 +01:00",
+    "name": "24 december 07.59, Sammanfattning natt, Jönköpings län",
+    "summary": "Nattsammanfattning",
+    "type": "Sammanfattning natt",
+    "location": "Jönköpings län",
+    "gps": "57.370843,14.343917",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/24/24-december-07.59-sammanfattning-natt-jonkopings-lan/"
+   },
+   {
+    "id": 665327,
+    "datetime": "2026-12-24 8:08:18 +01:00",
+    "name": "24 december 08.01, Sammanfattning natt, Östergötlands län",
+    "summary": "Nattsammanfattning",
+    "type": "Sammanfattning natt",
+    "location": "Östergötlands län",
+    "gps": "58.345364,15.519784",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/24/24-december-08.01-sammanfattning-natt-ostergotlands-lan/"
+   },
+   {
+    "id": 665328,
+    "datetime": "2026-12-24 8:07:33 +01:00",
+    "name": "24 december 08.06, Sammanfattning natt, Södermanlands län",
+    "summary": "Nattsammanfattning",
+    "type": "Sammanfattning natt",
+    "location": "Södermanlands län",
+    "gps": "59.033635,16.75189",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/24/24-december-08.06-sammanfattning-natt-sodermanlands-lan/"
+   },
+   {
+    "id": 665325,
+    "datetime": "2026-12-24 7:16:35 +01:00",
+    "name": "24 december 07.14, Sammanfattning natt, Värmlands län",
+    "summary": "Det har varit en normal natt i länet. Nedan följer ett urval av händelser som vi har hanterat",
+    "type": "Sammanfattning natt",
+    "location": "Värmlands län",
+    "gps": "59.729407,13.235402",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/24/24-december-07.14-sammanfattning-natt-varmlands-lan/"
+   },
+   {
+    "id": 665324,
+    "datetime": "2026-12-24 7:16:28 +01:00",
+    "name": "24 december 07.13, Sammanfattning natt, Örebro län",
+    "summary": "Det har varit en normal natt i länet. Nedan följer ett urval av händelser som vi har hanterat",
+    "type": "Sammanfattning natt",
+    "location": "Örebro län",
+    "gps": "59.535036,15.006573",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/24/24-december-07.13-sammanfattning-natt-orebro-lan/"
+   },
+   {
+    "id": 665323,
+    "datetime": "2026-12-24 7:16:20 +01:00",
+    "name": "24 december 07.11, Sammanfattning natt, Dalarnas län",
+    "summary": "Det har varit en normal natt i länet. Nedan följer ett urval av händelser som vi har hanterat",
+    "type": "Sammanfattning natt",
+    "location": "Dalarnas län",
+    "gps": "61.091701,14.666365",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/24/24-december-07.11-sammanfattning-natt-dalarnas-lan/"
+   },
+   {
+    "id": 665317,
+    "datetime": "2026-12-24 7:05:36 +01:00",
+    "name": "24 december 07.05, Sammanfattning natt, Norrbottens län",
+    "summary": "Ett urval av nattens polisverksamhet.",
+    "type": "Sammanfattning natt",
+    "location": "Norrbottens län",
+    "gps": "66.830922,20.399197",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/24/24-december-07.05-sammanfattning-natt-norrbottens-lan/"
+   },
+   {
+    "id": 665318,
+    "datetime": "2026-12-24 7:04:56 +01:00",
+    "name": "24 december 07.04, Sammanfattning natt, Västerbottens län",
+    "summary": "Ett urval av nattens polisverksamhet.",
+    "type": "Sammanfattning natt",
+    "location": "Västerbottens län",
+    "gps": "65.333731,16.516169",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/24/24-december-07.04-sammanfattning-natt-vasterbottens-lan/"
+   },
+   {
+    "id": 665319,
+    "datetime": "2026-12-24 7:04:42 +01:00",
+    "name": "24 december 07.04, Sammanfattning natt, Västernorrlands län",
+    "summary": "Ett urval av nattens polisverksamhet.",
+    "type": "Sammanfattning natt",
+    "location": "Västernorrlands län",
+    "gps": "63.427647,17.729244",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/24/24-december-07.04-sammanfattning-natt-vasternorrlands-lan/"
+   },
+   {
+    "id": 665322,
+    "datetime": "2026-12-24 7:04:32 +01:00",
+    "name": "24 december 07.04, Sammanfattning natt, Jämtlands län",
+    "summary": "Ett urval av nattens polisverksamhet.",
+    "type": "Sammanfattning natt",
+    "location": "Jämtlands län",
+    "gps": "63.171192,14.95918",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/24/24-december-07.04-sammanfattning-natt-jamtlands-lan/"
+   },
+   {
+    "id": 665321,
+    "datetime": "2026-12-24 7:00:35 +01:00",
+    "name": "24 december 07.00, Sammanfattning natt, Hallands län",
+    "summary": "Dagens presstalesperson är på plats. Inga större händelser i länet under kvällen/natten.",
+    "type": "Sammanfattning natt",
+    "location": "Hallands län",
+    "gps": "56.896681,12.803399",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/24/24-december-07.00-sammanfattning-natt-hallands-lan/"
+   },
+   {
+    "id": 665320,
+    "datetime": "2026-12-24 7:00:07 +01:00",
+    "name": "24 december 07.00, Sammanfattning natt, Västra Götalands län",
+    "summary": "Dagens presstalesperson är på plats. Nedan följer ett urval av nattens händelser.",
+    "type": "Sammanfattning natt",
+    "location": "Västra Götalands län",
+    "gps": "58.252793,13.059643",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/24/24-december-07.00-sammanfattning-natt-vastra-gotalands-lan/"
+   },
+   {
+    "id": 665316,
+    "datetime": "2026-12-24 6:36:49 +01:00",
+    "name": "24 december 00.18, Rattfylleri, Trelleborg",
+    "summary": "Misstänkt drograttfylleri.",
+    "type": "Rattfylleri",
+    "location": "Skåne län",
+    "gps": "55.990257,13.595769",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/24/24-december-00.18-rattfylleri-trelleborg/"
+   },
+   {
+    "id": 665315,
+    "datetime": "2026-12-24 6:32:20 +01:00",
+    "name": "24 december 06.23, Misshandel, Helsingborg",
+    "summary": "Misshandel i relation.",
+    "type": "Misshandel",
+    "location": "Skåne län",
+    "gps": "55.990257,13.595769",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/24/24-december-06.23-misshandel-helsingborg/"
+   },
+   {
+    "id": 665314,
+    "datetime": "2026-12-24 6:23:03 +01:00",
+    "name": "24 december 21.52, Mord/dråp, försök, Kristianstad",
+    "summary": "En man anhållen för mordförsök.",
+    "type": "Mord/dråp, försök",
+    "location": "Skåne län",
+    "gps": "55.990257,13.595769",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/24/24-december-21.52-morddrap-forsok-kristianstad/"
+   },
+   {
+    "id": 665310,
+    "datetime": "2026-12-23 21:50:51 +01:00",
+    "name": "23 december 20.48, Misshandel, Sundsvall",
+    "summary": "Anmälan om misshandel upprättas.",
+    "type": "Misshandel",
+    "location": "Västernorrlands län",
+    "gps": "63.427647,17.729244",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/23/23-december-20.48-misshandel-sundsvall/"
+   },
+   {
+    "id": 665309,
+    "datetime": "2026-12-23 21:40:19 +01:00",
+    "name": "23 december 21.40, Information, Hallands län",
+    "summary": "Efter klockan 22:00 finns ingen presstalesperson i tjänst. Frågor från media besvaras av vakthavande befäl i mån av tid.",
+    "type": "Information",
+    "location": "Hallands län",
+    "gps": "56.896681,12.803399",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/23/23-december-21.40-information-hallands-lan/"
+   },
+   {
+    "id": 665308,
+    "datetime": "2026-12-23 21:40:06 +01:00",
+    "name": "23 december 21.40, Information, Västra Götalands län",
+    "summary": "Efter klockan 22:00 finns ingen presstalesperson i tjänst. Frågor från media besvaras av vakthavande befäl i mån av tid.",
+    "type": "Information",
+    "location": "Västra Götalands län",
+    "gps": "58.252793,13.059643",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/23/23-december-21.40-information-vastra-gotalands-lan/"
+   },
+   {
+    "id": 665307,
+    "datetime": "2026-12-23 21:01:32 +01:00",
+    "name": "23 december 18.43, Trafikbrott, Ludvika",
+    "summary": "En bilist är misstänkt för brott",
+    "type": "Trafikbrott",
+    "location": "Dalarnas län",
+    "gps": "61.091701,14.666365",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/23/23-december-18.43-trafikbrott-ludvika/"
+   },
+   {
+    "id": 665296,
+    "datetime": "2026-12-23 18:01:01 +01:00",
+    "name": "23 december 18.00, Trafikkontroll, Jämtlands län",
+    "summary": "Resultat av polisens arbete i trafiken.",
+    "type": "Trafikkontroll",
+    "location": "Jämtlands län",
+    "gps": "63.171192,14.95918",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/23/23-december-18.00-trafikkontroll-jamtlands-lan/"
+   },
+   {
+    "id": 665304,
+    "datetime": "2026-12-23 20:33:42 +01:00",
+    "name": "23 december 18.10, Brand, Göteborg",
+    "summary": "Kvinna till sjukhus efter brand.",
+    "type": "Brand",
+    "location": "Västra Götalands län",
+    "gps": "58.252793,13.059643",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/23/23-december-18.10-brand-goteborg/"
+   },
+   {
+    "id": 665306,
+    "datetime": "2026-12-23 20:27:51 +01:00",
+    "name": "23 december 18.34, Rattfylleri, Karlstad",
+    "summary": "En bilist är misstänkt för drograttfylleri",
+    "type": "Rattfylleri",
+    "location": "Värmlands län",
+    "gps": "59.729407,13.235402",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/23/23-december-18.34-rattfylleri-karlstad/"
+   },
+   {
+    "id": 665305,
+    "datetime": "2026-12-23 20:26:15 +01:00",
+    "name": "23 december 20.17, Brand, Burlöv",
+    "summary": "Brand i lägenhet",
+    "type": "Brand",
+    "location": "Skåne län",
+    "gps": "55.990257,13.595769",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/23/23-december-20.17-brand-burlov/"
+   },
+   {
+    "id": 665303,
+    "datetime": "2026-12-23 20:01:01 +01:00",
+    "name": "23 december 17.12, Bedrägeri, Mark",
+    "summary": "Äldre kvinna utsatt för bedrägeri.",
+    "type": "Bedrägeri",
+    "location": "Västra Götalands län",
+    "gps": "58.252793,13.059643",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/23/23-december-17.12-bedrageri-mark/"
+   },
+   {
+    "id": 665302,
+    "datetime": "2026-12-23 19:57:22 +01:00",
+    "name": "23 december 19.13, Brand, Emmaboda",
+    "summary": "Brand i villa",
+    "type": "Brand",
+    "location": "Kalmar län",
+    "gps": "57.235016,16.184935",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/23/23-december-19.13-brand-emmaboda/"
+   },
+   {
+    "id": 665301,
+    "datetime": "2026-12-23 19:21:49 +01:00",
+    "name": "23 december 19.21, Trafikolycka, vilt, Jämtlands län",
+    "summary": "Flertalet viltolyckor i länet under onsdagen.",
+    "type": "Trafikolycka, vilt",
+    "location": "Jämtlands län",
+    "gps": "63.171192,14.95918",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/23/23-december-19.21-trafikolycka-vilt-jamtlands-lan/"
+   },
+   {
+    "id": 665300,
+    "datetime": "2026-12-23 19:11:06 +01:00",
+    "name": "23 december 18.01, Brand, Stockholm",
+    "summary": "Det har börjat brinna på en balkong till en lägenhet i ett bostadshus på Östermalm i Stockholm.",
+    "type": "Brand",
+    "location": "Stockholms län",
+    "gps": "59.602496,18.138438",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/23/23-december-18.01-brand-stockholm/"
+   },
+   {
+    "id": 665299,
+    "datetime": "2026-12-23 18:53:12 +01:00",
+    "name": "23 december 16.17, Rattfylleri, Avesta",
+    "summary": "En bilist är misstänkt för brott",
+    "type": "Rattfylleri",
+    "location": "Dalarnas län",
+    "gps": "61.091701,14.666365",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/23/23-december-16.17-rattfylleri-avesta/"
+   },
+   {
+    "id": 665298,
+    "datetime": "2026-12-23 18:39:03 +01:00",
+    "name": "23 december 16.38, Fylleri, Kramfors",
+    "summary": "Berusad kvinna omhändertagen i centrum.",
+    "type": "Fylleri",
+    "location": "Västernorrlands län",
+    "gps": "63.427647,17.729244",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/23/23-december-16.38-fylleri-kramfors/"
+   },
+   {
+    "id": 665297,
+    "datetime": "2026-12-23 18:27:35 +01:00",
+    "name": "23 december 18.27, Trafikkontroll, Västerbottens län",
+    "summary": "Resultat av polisens arbete i trafiken.",
+    "type": "Trafikkontroll",
+    "location": "Västerbottens län",
+    "gps": "65.333731,16.516169",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/23/23-december-18.27-trafikkontroll-vasterbottens-lan/"
+   },
+   {
+    "id": 665290,
+    "datetime": "2026-12-23 16:31:33 +01:00",
+    "name": "23 december 16.23, Brand, Örebro",
+    "summary": "Det brinner intill en villa i området Runnaby",
+    "type": "Brand",
+    "location": "Örebro län",
+    "gps": "59.535036,15.006573",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/23/23-december-16.23-brand-orebro/"
+   },
+   {
+    "id": 665295,
+    "datetime": "2026-12-23 17:03:18 +01:00",
+    "name": "23 december 17.00, Rattfylleri, Trosa",
+    "summary": "Rattfylleri vid matbutik i Trosa",
+    "type": "Rattfylleri",
+    "location": "Södermanlands län",
+    "gps": "59.033635,16.75189",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/23/23-december-17.00-rattfylleri-trosa/"
+   },
+   {
+    "id": 665294,
+    "datetime": "2026-12-23 17:03:07 +01:00",
+    "name": "23 december 17.03, Trafikolycka, vilt, Norrbottens län",
+    "summary": "Flertalet viltolyckor i länet under eftermiddagen.",
+    "type": "Trafikolycka, vilt",
+    "location": "Norrbottens län",
+    "gps": "66.830922,20.399197",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/23/23-december-17.03-trafikolycka-vilt-norrbottens-lan/"
+   },
+   {
+    "id": 665293,
+    "datetime": "2026-12-23 16:55:38 +01:00",
+    "name": "23 december 16.55, Trafikkontroll, Norrbottens län",
+    "summary": "Resultat av polisens arbete i trafiken.",
+    "type": "Trafikkontroll",
+    "location": "Norrbottens län",
+    "gps": "66.830922,20.399197",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/23/23-december-16.55-trafikkontroll-norrbottens-lan/"
+   },
+   {
+    "id": 665292,
+    "datetime": "2026-12-23 16:37:25 +01:00",
+    "name": "23 december 16.36, Trafikolycka, Trosa",
+    "summary": "Kollision i Trosa",
+    "type": "Trafikolycka",
+    "location": "Södermanlands län",
+    "gps": "59.033635,16.75189",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/23/23-december-16.36-trafikolycka-trosa/"
+   },
+   {
+    "id": 665291,
+    "datetime": "2026-12-23 16:37:14 +01:00",
+    "name": "23 december 16.37, Trafikolycka, vilt, Västerbottens län",
+    "summary": "Flertalet viltolyckor i länet under eftermiddagen.",
+    "type": "Trafikolycka, vilt",
+    "location": "Västerbottens län",
+    "gps": "65.333731,16.516169",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/23/23-december-16.37-trafikolycka-vilt-vasterbottens-lan/"
+   },
+   {
+    "id": 665288,
+    "datetime": "2026-12-23 16:00:06 +01:00",
+    "name": "23 december 15.28, Trafikhinder, Härnösand",
+    "summary": "Trafikhinder på E4 Gådeåstaden.",
+    "type": "Trafikhinder",
+    "location": "Västernorrlands län",
+    "gps": "63.427647,17.729244",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/23/23-december-15.28-trafikhinder-harnosand/"
+   },
+   {
+    "id": 665289,
+    "datetime": "2026-12-23 16:08:20 +01:00",
+    "name": "23 december 14.33, Olovlig körning, Storuman",
+    "summary": "Grov olovlig körning i Storuman.",
+    "type": "Olovlig körning",
+    "location": "Västerbottens län",
+    "gps": "65.333731,16.516169",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/23/23-december-14.33-olovlig-korning-storuman/"
+   },
+   {
+    "id": 665287,
+    "datetime": "2026-12-23 15:39:43 +01:00",
+    "name": "23 december 14.42, Knivlagen, Boden",
+    "summary": "Man misstänks för brott mot knivlagen.",
+    "type": "Knivlagen",
+    "location": "Norrbottens län",
+    "gps": "66.830922,20.399197",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/23/23-december-14.42-knivlagen-boden/"
+   },
+   {
+    "id": 665286,
+    "datetime": "2026-12-23 14:30:38 +01:00",
+    "name": "23 december 13.59, Trafikolycka, Östersund",
+    "summary": "Larm om påkörd person på Brunnsgränd/Kyrkgatan.",
+    "type": "Trafikolycka",
+    "location": "Jämtlands län",
+    "gps": "63.171192,14.95918",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/23/23-december-13.59-trafikolycka-ostersund/"
+   },
+   {
+    "id": 665279,
+    "datetime": "2026-12-23 13:04:41 +01:00",
+    "name": "23 december 12.36, Brand, Nyköping",
+    "summary": "Totalstopp i trafiken på E4:an utanför Jönåker.",
+    "type": "Brand",
+    "location": "Södermanlands län",
+    "gps": "59.033635,16.75189",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/23/23-december-12.36-brand-nykoping/"
+   },
+   {
+    "id": 665282,
+    "datetime": "2026-12-23 13:43:52 +01:00",
+    "name": "23 december 13.43, Trafikkontroll, Västerbottens län",
+    "summary": "Urval av polisens arbete i trafiken",
+    "type": "Trafikkontroll",
+    "location": "Västerbottens län",
+    "gps": "65.333731,16.516169",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/23/23-december-13.43-trafikkontroll-vasterbottens-lan/"
+   },
+   {
+    "id": 665281,
+    "datetime": "2026-12-23 13:42:54 +01:00",
+    "name": "23 december 13.42, Trafikkontroll, Jämtlands län",
+    "summary": "Urval av polisens arbete i trafiken under förmiddagen",
+    "type": "Trafikkontroll",
+    "location": "Jämtlands län",
+    "gps": "63.171192,14.95918",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/23/23-december-13.42-trafikkontroll-jamtlands-lan/"
+   },
+   {
+    "id": 665284,
+    "datetime": "2026-12-23 13:42:06 +01:00",
+    "name": "23 december 13.41, Trafikkontroll, Norrbottens län",
+    "summary": "Urval av polisens arbete i trafiken",
+    "type": "Trafikkontroll",
+    "location": "Norrbottens län",
+    "gps": "66.830922,20.399197",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/23/23-december-13.41-trafikkontroll-norrbottens-lan/"
+   },
+   {
+    "id": 665285,
+    "datetime": "2026-12-23 13:32:32 +01:00",
+    "name": "23 december 12.55, Trafikolycka, Hässleholm",
+    "summary": "Personbil och moped i kollision .",
+    "type": "Trafikolycka",
+    "location": "Skåne län",
+    "gps": "55.990257,13.595769",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/23/23-december-12.55-trafikolycka-hassleholm/"
+   },
+   {
+    "id": 665280,
+    "datetime": "2026-12-23 13:16:01 +01:00",
+    "name": "23 december 12.50, Trafikolycka, Nordmaling",
+    "summary": "Det kommer in ett larm om en trafikolycka på E4 mellan Levar och Håknäs.",
+    "type": "Trafikolycka",
+    "location": "Västerbottens län",
+    "gps": "65.333731,16.516169",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/23/23-december-12.50-trafikolycka-nordmaling/"
+   },
+   {
+    "id": 665275,
+    "datetime": "2026-12-23 12:16:08 +01:00",
+    "name": "23 december 11.50, Trafikolycka, Mölndal",
+    "summary": "En trafikolycka inträffar på E6:an, strax söder om Torrekullamotet.",
+    "type": "Trafikolycka",
+    "location": "Västra Götalands län",
+    "gps": "58.252793,13.059643",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/23/23-december-11.50-trafikolycka-molndal/"
+   },
+   {
+    "id": 665283,
+    "datetime": "2026-12-23 13:17:55 +01:00",
+    "name": "23 december 13.17, Trafikkontroll, Västernorrlands län",
+    "summary": "Urval av polisens arbete i trafiken",
+    "type": "Trafikkontroll",
+    "location": "Västernorrlands län",
+    "gps": "63.427647,17.729244",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/23/23-december-13.17-trafikkontroll-vasternorrlands-lan/"
+   },
+   {
+    "id": 665278,
+    "datetime": "2026-12-23 13:01:01 +01:00",
+    "name": "23 december 12.43, Bråk, Huddinge",
+    "summary": "Det hörs ljud från skrik och bråk i en lägenhet i Skogås.",
+    "type": "Bråk",
+    "location": "Stockholms län",
+    "gps": "59.602496,18.138438",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/23/23-december-12.43-brak-huddinge/"
+   },
+   {
+    "id": 664217,
+    "datetime": "2026-12-22 19:12:45 +01:00",
+    "name": "22 december 15.54, Misshandel, Uppsala",
+    "summary": "3 gripna efter bråk i Uppsala.",
+    "type": "Misshandel",
+    "location": "Uppsala län",
+    "gps": "60.009226,17.271459",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/22/22-december-15.54-misshandel-uppsala/"
+   },
+   {
+    "id": 665276,
+    "datetime": "2026-12-23 12:40:42 +01:00",
+    "name": "23 december 10.25, Brand, Strömsund",
+    "summary": "Det kommer ett larm om brand i ett företags garage i Strömsund.",
+    "type": "Brand",
+    "location": "Jämtlands län",
+    "gps": "63.171192,14.95918",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/23/23-december-10.25-brand-stromsund/"
+   },
+   {
+    "id": 665272,
+    "datetime": "2026-12-23 10:59:23 +01:00",
+    "name": "23 december 10.28, Trafikolycka, Malmö",
+    "summary": "Larm om trafikolycka, Trafikplats Lindeborg",
+    "type": "Trafikolycka",
+    "location": "Skåne län",
+    "gps": "55.990257,13.595769",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/23/23-december-10.28-trafikolycka-malmo/"
+   },
+   {
+    "id": 665271,
+    "datetime": "2026-12-23 10:18:46 +01:00",
+    "name": "23 december 10.02, Trafikolycka, Växjö",
+    "summary": "Larm om trafikolycka, Hovmantorp",
+    "type": "Trafikolycka",
+    "location": "Kronobergs län",
+    "gps": "56.71834,14.411467",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/23/23-december-10.02-trafikolycka-vaxjo/"
+   },
+   {
+    "id": 665251,
+    "datetime": "2026-12-23 10:33:13 +01:00",
+    "name": "23 december 02.49, Brand, Älvkarleby",
+    "summary": "Brand i flerfamiljshus.",
+    "type": "Brand",
+    "location": "Uppsala län",
+    "gps": "60.009226,17.271459",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/23/23-december-02.49-brand-alvkarleby/"
+   },
+   {
+    "id": 665261,
+    "datetime": "2026-12-23 8:37:10 +01:00",
+    "name": "23 december 07.55, Trafikolycka, Nybro",
+    "summary": "Tre bilar kolliderar på Norra vägen.",
+    "type": "Trafikolycka",
+    "location": "Kalmar län",
+    "gps": "57.235016,16.184935",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/23/23-december-07.55-trafikolycka-nybro/"
+   },
+   {
+    "id": 665260,
+    "datetime": "2026-12-23 8:17:09 +01:00",
+    "name": "23 december 08.07, Trafikhinder, Södertälje",
+    "summary": "Ett släpfordon har vält på E20 i södergående riktning. Det råder begränsad framkomlighet i riktning mot Strängnäs.",
+    "type": "Trafikhinder",
+    "location": "Stockholms län",
+    "gps": "59.602496,18.138438",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/23/23-december-08.07-trafikhinder-sodertalje/"
+   },
+   {
+    "id": 665243,
+    "datetime": "2026-12-23 7:41:15 +01:00",
+    "name": "23 december 07.41, Sammanfattning natt, Norrbottens län",
+    "summary": "Ett urval av nattens polisverksamhet 22.00–07.00.",
+    "type": "Sammanfattning natt",
+    "location": "Norrbottens län",
+    "gps": "66.830922,20.399197",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/23/23-december-07.41-sammanfattning-natt-norrbottens-lan/"
+   },
+   {
+    "id": 665255,
+    "datetime": "2026-12-23 7:40:56 +01:00",
+    "name": "23 december 07.40, Sammanfattning natt, Västerbottens län",
+    "summary": "Ett urval av nattens polisverksamhet 22.00–07.00.",
+    "type": "Sammanfattning natt",
+    "location": "Västerbottens län",
+    "gps": "65.333731,16.516169",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/23/23-december-07.40-sammanfattning-natt-vasterbottens-lan/"
+   },
+   {
+    "id": 665253,
+    "datetime": "2026-12-23 7:40:40 +01:00",
+    "name": "23 december 07.40, Sammanfattning natt, Västernorrlands län",
+    "summary": "Ett urval av nattens polisverksamhet 22.00–07.00.",
+    "type": "Sammanfattning natt",
+    "location": "Västernorrlands län",
+    "gps": "63.427647,17.729244",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/23/23-december-07.40-sammanfattning-natt-vasternorrlands-lan/"
+   },
+   {
+    "id": 665258,
+    "datetime": "2026-12-23 7:40:19 +01:00",
+    "name": "23 december 04.14, Mordbrand, Stockholm",
+    "summary": "Det har brunnit i flera parkerade bilar i ett garage i Skarpnäck.",
+    "type": "Mordbrand",
+    "location": "Stockholms län",
+    "gps": "59.602496,18.138438",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/23/23-december-04.14-mordbrand-stockholm/"
+   },
+   {
+    "id": 665257,
+    "datetime": "2026-12-23 7:39:25 +01:00",
+    "name": "23 december 07.39, Sammanfattning natt, Jämtlands län",
+    "summary": "Ett urval av nattens polisverksamhet 22.00–07.00.",
+    "type": "Sammanfattning natt",
+    "location": "Jämtlands län",
+    "gps": "63.171192,14.95918",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/23/23-december-07.39-sammanfattning-natt-jamtlands-lan/"
+   },
+   {
+    "id": 665252,
+    "datetime": "2026-12-23 7:29:59 +01:00",
+    "name": "23 december 07.29, Sammanfattning natt, Södermanlands län",
+    "summary": "Här kommer ett urval av nattens händelser i polisområdet.",
+    "type": "Sammanfattning natt",
+    "location": "Södermanlands län",
+    "gps": "59.033635,16.75189",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/23/23-december-07.29-sammanfattning-natt-sodermanlands-lan/"
+   },
+   {
+    "id": 665254,
+    "datetime": "2026-12-23 7:29:39 +01:00",
+    "name": "23 december 07.29, Sammanfattning natt, Östergötlands län",
+    "summary": "Här kommer ett urval av nattens händelser i polisområdet.",
+    "type": "Sammanfattning natt",
+    "location": "Östergötlands län",
+    "gps": "58.345364,15.519784",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/23/23-december-07.29-sammanfattning-natt-ostergotlands-lan/"
+   },
+   {
+    "id": 665256,
+    "datetime": "2026-12-23 7:29:23 +01:00",
+    "name": "23 december 07.29, Sammanfattning natt, Jönköpings län",
+    "summary": "Här kommer ett urval av nattens händelser i polisområdet.",
+    "type": "Sammanfattning natt",
+    "location": "Jönköpings län",
+    "gps": "57.370843,14.343917",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/23/23-december-07.29-sammanfattning-natt-jonkopings-lan/"
+   },
+   {
+    "id": 665248,
+    "datetime": "2026-12-23 7:00:22 +01:00",
+    "name": "23 december 07.00, Sammanfattning natt, Dalarnas län",
+    "summary": "Det har varit en lugn natt ur polisiärt perspektiv i länet",
+    "type": "Sammanfattning natt",
+    "location": "Dalarnas län",
+    "gps": "61.091701,14.666365",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/23/23-december-07.00-sammanfattning-natt-dalarnas-lan/"
+   },
+   {
+    "id": 665247,
+    "datetime": "2026-12-23 7:00:15 +01:00",
+    "name": "23 december 07.00, Sammanfattning natt, Örebro län",
+    "summary": "Det har varit en lugn natt ur polisiärt perspektiv i länet",
+    "type": "Sammanfattning natt",
+    "location": "Örebro län",
+    "gps": "59.535036,15.006573",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/23/23-december-07.00-sammanfattning-natt-orebro-lan/"
+   },
+   {
+    "id": 665249,
+    "datetime": "2026-12-23 7:00:13 +01:00",
+    "name": "23 december 07.00, Sammanfattning natt, Västra Götalands län",
+    "summary": "Dagens presstalesperson är på plats. Nedan följer ett urval av nattens händelser.",
+    "type": "Sammanfattning natt",
+    "location": "Västra Götalands län",
+    "gps": "58.252793,13.059643",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/23/23-december-07.00-sammanfattning-natt-vastra-gotalands-lan/"
+   },
+   {
+    "id": 665246,
+    "datetime": "2026-12-23 7:00:08 +01:00",
+    "name": "23 december 07.00, Sammanfattning natt, Värmlands län",
+    "summary": "Det har varit en lugn natt ur polisiärt perspektiv i länet",
+    "type": "Sammanfattning natt",
+    "location": "Värmlands län",
+    "gps": "59.729407,13.235402",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/23/23-december-07.00-sammanfattning-natt-varmlands-lan/"
+   },
+   {
+    "id": 665250,
+    "datetime": "2026-12-23 7:00:06 +01:00",
+    "name": "23 december 07.00, Sammanfattning natt, Hallands län",
+    "summary": "Dagens presstalesperson är på plats.",
+    "type": "Sammanfattning natt",
+    "location": "Hallands län",
+    "gps": "56.896681,12.803399",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/23/23-december-07.00-sammanfattning-natt-hallands-lan/"
+   },
+   {
+    "id": 665242,
+    "datetime": "2026-12-23 6:41:00 +01:00",
+    "name": "22 december 22.48, Rattfylleri, Ljungby",
+    "summary": "Kvinna misstänkt för drograttfylleri efter fordonskontroll",
+    "type": "Rattfylleri",
+    "location": "Kronobergs län",
+    "gps": "56.71834,14.411467",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/22/22-december-22.48-rattfylleri-ljungby/"
+   },
+   {
+    "id": 665241,
+    "datetime": "2026-12-23 6:36:41 +01:00",
+    "name": "22 december 22.47, Rattfylleri, Vimmerby",
+    "summary": "Kvinna misstänkt för rattfylleri",
+    "type": "Rattfylleri",
+    "location": "Kalmar län",
+    "gps": "57.235016,16.184935",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/22/22-december-22.47-rattfylleri-vimmerby/"
+   },
+   {
+    "id": 665240,
+    "datetime": "2026-12-23 6:27:14 +01:00",
+    "name": "23 december 04.29, Misshandel, Malmö",
+    "summary": "Larm om pågående slagsmål",
+    "type": "Misshandel",
+    "location": "Skåne län",
+    "gps": "55.990257,13.595769",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/23/23-december-04.29-misshandel-malmo/"
+   },
+   {
+    "id": 665239,
+    "datetime": "2026-12-23 6:19:50 +01:00",
+    "name": "23 december 01.40, Brand, Malmö",
+    "summary": "Larm om brand i villa, Toftanäs",
+    "type": "Brand",
+    "location": "Skåne län",
+    "gps": "55.990257,13.595769",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/23/23-december-01.40-brand-malmo/"
+   },
+   {
+    "id": 664233,
+    "datetime": "2026-12-22 21:34:19 +01:00",
+    "name": "22 december 17.37, Försvunnen person, Malmö",
+    "summary": "Försvunnen 75 årig man. Mannen anträffad av Polis klockan 22.54.",
+    "type": "Försvunnen person",
+    "location": "Skåne län",
+    "gps": "55.990257,13.595769",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/22/22-december-17.37-forsvunnen-person-malmo/"
+   },
+   {
+    "id": 664234,
+    "datetime": "2026-12-22 22:00:11 +01:00",
+    "name": "22 december 22.00, Trafikkontroll, Västerbottens län",
+    "summary": "Västerbotten, resultat från några av dagens trafikkontroller.",
+    "type": "Trafikkontroll",
+    "location": "Västerbottens län",
+    "gps": "65.333731,16.516169",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/22/22-december-22.00-trafikkontroll-vasterbottens-lan/"
+   },
+   {
+    "id": 664235,
+    "datetime": "2026-12-22 21:57:26 +01:00",
+    "name": "22 december 21.55, Övrigt, Hallands län",
+    "summary": "Efter klockan 22:00 finns ingen presstalesperson i tjänst. Frågor från media besvaras av vakthavande befäl i mån av tid.",
+    "type": "Övrigt",
+    "location": "Hallands län",
+    "gps": "56.896681,12.803399",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/22/22-december-21.55-ovrigt-hallands-lan/"
+   },
+   {
+    "id": 664236,
+    "datetime": "2026-12-22 21:57:18 +01:00",
+    "name": "22 december 21.55, Övrigt, Västra Götalands län",
+    "summary": "Efter klockan 22:00 finns ingen presstalesperson i tjänst. Frågor från media besvaras av vakthavande befäl i mån av tid.",
+    "type": "Övrigt",
+    "location": "Västra Götalands län",
+    "gps": "58.252793,13.059643",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/22/22-december-21.55-ovrigt-vastra-gotalands-lan/"
+   },
+   {
+    "id": 664222,
+    "datetime": "2026-12-22 21:35:54 +01:00",
+    "name": "22 december 20.25, Rån, Olofström",
+    "summary": "En person blivit rånad.",
+    "type": "Rån",
+    "location": "Blekinge län",
+    "gps": "56.278384,15.018006",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/22/22-december-20.25-ran-olofstrom/"
+   },
+   {
+    "id": 664231,
+    "datetime": "2026-12-22 21:18:19 +01:00",
+    "name": "22 december 21.18, Trafikkontroll, Norrbottens län",
+    "summary": "Norrbotten, resultat från några av dagens trafikkontroller.",
+    "type": "Trafikkontroll",
+    "location": "Norrbottens län",
+    "gps": "66.830922,20.399197",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/22/22-december-21.18-trafikkontroll-norrbottens-lan/"
+   },
+   {
+    "id": 664230,
+    "datetime": "2026-12-22 21:16:40 +01:00",
+    "name": "22 december 21.16, Trafikkontroll, Västernorrlands län",
+    "summary": "Västernorrland, resultat från några av dagens trafikkontroller.",
+    "type": "Trafikkontroll",
+    "location": "Västernorrlands län",
+    "gps": "63.427647,17.729244",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/22/22-december-21.16-trafikkontroll-vasternorrlands-lan/"
+   },
+   {
+    "id": 664229,
+    "datetime": "2026-12-22 21:12:15 +01:00",
+    "name": "22 december 20.01, Trafikolycka, Kumla",
+    "summary": "En kollision har inträffat mellan en mopedbil och en bilist på länsväg 529 vid Olsgården, Sörby",
+    "type": "Trafikolycka",
+    "location": "Örebro län",
+    "gps": "59.535036,15.006573",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/22/22-december-20.01-trafikolycka-kumla/"
+   },
+   {
+    "id": 664228,
+    "datetime": "2026-12-22 21:07:43 +01:00",
+    "name": "22 december 20.54, Trafikolycka, Skurup",
+    "summary": "Trafikolycka Lv 755",
+    "type": "Trafikolycka",
+    "location": "Skåne län",
+    "gps": "55.990257,13.595769",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/22/22-december-20.54-trafikolycka-skurup/"
+   },
+   {
+    "id": 664227,
+    "datetime": "2026-12-22 21:04:40 +01:00",
+    "name": "22 december 21.04, Trafikkontroll, Jämtlands län",
+    "summary": "Jämtland, resultat från några av dagens trafikkontroller.",
+    "type": "Trafikkontroll",
+    "location": "Jämtlands län",
+    "gps": "63.171192,14.95918",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/22/22-december-21.04-trafikkontroll-jamtlands-lan/"
+   },
+   {
+    "id": 664226,
+    "datetime": "2026-12-22 20:59:06 +01:00",
+    "name": "22 december 17.42, Arbetsplatsolycka, Grums",
+    "summary": "En person har skadat axeln i samband med arbete",
+    "type": "Arbetsplatsolycka",
+    "location": "Värmlands län",
+    "gps": "59.729407,13.235402",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/22/22-december-17.42-arbetsplatsolycka-grums/"
+   },
+   {
+    "id": 664225,
+    "datetime": "2026-12-22 20:55:35 +01:00",
+    "name": "22 december 20.03, Trafikolycka, Härnösand",
+    "summary": "Härnösand, trafikolycka på Brännan.",
+    "type": "Trafikolycka",
+    "location": "Västernorrlands län",
+    "gps": "63.427647,17.729244",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/22/22-december-20.03-trafikolycka-harnosand/"
+   },
+   {
+    "id": 664224,
+    "datetime": "2026-12-22 20:55:32 +01:00",
+    "name": "22 december 19.56, Stöld, Örebro län",
+    "summary": "Två personer har stulit från butiker i Örebro län under dagen",
+    "type": "Stöld",
+    "location": "Örebro län",
+    "gps": "59.535036,15.006573",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/22/22-december-19.56-stold-orebro-lan/"
+   },
+   {
+    "id": 664223,
+    "datetime": "2026-12-22 20:46:58 +01:00",
+    "name": "22 december 20.14, Fylleri, Kiruna",
+    "summary": "Kiruna, man omhändertagen.",
+    "type": "Fylleri",
+    "location": "Norrbottens län",
+    "gps": "66.830922,20.399197",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/22/22-december-20.14-fylleri-kiruna/"
+   },
+   {
+    "id": 664221,
+    "datetime": "2026-12-22 20:34:11 +01:00",
+    "name": "22 december 19.23, Misshandel, Östersund",
+    "summary": "Östersund, uppgifter om misshandel inkommer.",
+    "type": "Misshandel",
+    "location": "Jämtlands län",
+    "gps": "63.171192,14.95918",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/22/22-december-19.23-misshandel-ostersund/"
+   },
+   {
+    "id": 664220,
+    "datetime": "2026-12-22 20:15:54 +01:00",
+    "name": "22 december 19.48, Ordningslagen, Järfälla",
+    "summary": "Ett antal samtal har under kvällen kommit om ungdomar som hanterar fyrverkerier på ett icke lämpligt sätt. Senaste samtalet kom från Viksjö.",
+    "type": "Ordningslagen",
+    "location": "Stockholms län",
+    "gps": "59.602496,18.138438",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/22/22-december-19.48-ordningslagen-jarfalla/"
+   },
+   {
+    "id": 664219,
+    "datetime": "2026-12-22 19:56:42 +01:00",
+    "name": "22 december 18.59, Våld/hot mot tjänsteman, Borlänge",
+    "summary": "En man är misstänkt för flera brott efter att han omhändertagits i centrum",
+    "type": "Våld/hot mot tjänsteman",
+    "location": "Dalarnas län",
+    "gps": "61.091701,14.666365",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/22/22-december-18.59-valdhot-mot-tjansteman-borlange/"
+   },
+   {
+    "id": 664216,
+    "datetime": "2026-12-22 17:51:47 +01:00",
+    "name": "22 december 11.58, Bedrägeri, Sundsvall",
+    "summary": "Sundsvall, försök till bedrägeri.",
+    "type": "Bedrägeri",
+    "location": "Västernorrlands län",
+    "gps": "63.427647,17.729244",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/22/22-december-11.58-bedrageri-sundsvall/"
+   },
+   {
+    "id": 664215,
+    "datetime": "2026-12-22 17:41:06 +01:00",
+    "name": "22 december 16.56, Rån, Borås",
+    "summary": "En man blir stoppad av flera personer som säger att de vill ha pengar.",
+    "type": "Rån",
+    "location": "Västra Götalands län",
+    "gps": "58.252793,13.059643",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/22/22-december-16.56-ran-boras/"
+   },
+   {
+    "id": 664214,
+    "datetime": "2026-12-22 17:38:32 +01:00",
+    "name": "22 december 14.38, Stöld, Umeå",
+    "summary": "Umeå, stöld i matbutik.",
+    "type": "Stöld",
+    "location": "Västerbottens län",
+    "gps": "65.333731,16.516169",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/22/22-december-14.38-stold-umea/"
+   },
+   {
+    "id": 664209,
+    "datetime": "2026-12-22 16:42:28 +01:00",
+    "name": "22 december 16.21, Trafikolycka, personskada, Partille",
+    "summary": "En ung person har blivit påkörd i låg hastighet på parkeringsplatsen utanför ishallen.",
+    "type": "Trafikolycka, personskada",
+    "location": "Västra Götalands län",
+    "gps": "58.252793,13.059643",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/22/22-december-16.21-trafikolycka-personskada-partille/"
+   },
+   {
+    "id": 664212,
+    "datetime": "2026-12-22 17:18:06 +01:00",
+    "name": "22 december 17.18, Trafikolycka, vilt, Västerbottens län",
+    "summary": "Västerbotten, fyra anmälda viltolyckor.",
+    "type": "Trafikolycka, vilt",
+    "location": "Västerbottens län",
+    "gps": "65.333731,16.516169",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/22/22-december-17.18-trafikolycka-vilt-vasterbottens-lan/"
+   },
+   {
+    "id": 664211,
+    "datetime": "2026-12-22 16:52:32 +01:00",
+    "name": "22 december 16.52, Trafikolycka, vilt, Jämtlands län",
+    "summary": "Jämtland, fem viltolyckor anmälda.",
+    "type": "Trafikolycka, vilt",
+    "location": "Jämtlands län",
+    "gps": "63.171192,14.95918",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/22/22-december-16.52-trafikolycka-vilt-jamtlands-lan/"
+   },
+   {
+    "id": 664210,
+    "datetime": "2026-12-22 16:50:41 +01:00",
+    "name": "22 december 16.38, Trafikolycka, Södertälje",
+    "summary": "Fyra bilar har varit inblandade i en trafikolycka på Stockholmsvägen vid Mälarbron. Det finns ingen uppgift om att någon skadats allvarligt.",
+    "type": "Trafikolycka",
+    "location": "Stockholms län",
+    "gps": "59.602496,18.138438",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/22/22-december-16.38-trafikolycka-sodertalje/"
+   },
+   {
+    "id": 664207,
+    "datetime": "2026-12-22 16:25:50 +01:00",
+    "name": "22 december 16.03, Trafikolycka, Stockholm",
+    "summary": "En personbil och en lastbil har krockat i södergående riktning på E4 i höjd med Nybohov. En av förarna uppges initialt vara lindrigt skadad.",
+    "type": "Trafikolycka",
+    "location": "Stockholms län",
+    "gps": "59.602496,18.138438",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/22/22-december-16.03-trafikolycka-stockholm/"
+   },
+   {
+    "id": 664205,
+    "datetime": "2026-12-22 16:21:24 +01:00",
+    "name": "22 december 16.15, Trafikolycka, Torsby",
+    "summary": "En bilist har kört av vägen och ned i ett vattendrag",
+    "type": "Trafikolycka",
+    "location": "Värmlands län",
+    "gps": "59.729407,13.235402",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/22/22-december-16.15-trafikolycka-torsby/"
+   },
+   {
+    "id": 664206,
+    "datetime": "2026-12-22 16:21:26 +01:00",
+    "name": "22 december 14.14, Rattfylleri, Stockholm",
+    "summary": "En bilförare som stoppas i Spånga misstänks för rattfylleri och tas med för provtagning.",
+    "type": "Rattfylleri",
+    "location": "Stockholms län",
+    "gps": "59.602496,18.138438",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/22/22-december-14.14-rattfylleri-stockholm/"
+   },
+   {
+    "id": 664204,
+    "datetime": "2026-12-22 16:13:34 +01:00",
+    "name": "22 december 15.59, Trafikolycka, vilt, Rättvik",
+    "summary": "En trafikolycka har inträffat på riksväg 70 i höjd med centrala Rättvik",
+    "type": "Trafikolycka, vilt",
+    "location": "Dalarnas län",
+    "gps": "61.091701,14.666365",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/22/22-december-15.59-trafikolycka-vilt-rattvik/"
+   },
+   {
+    "id": 664203,
+    "datetime": "2026-12-22 16:08:32 +01:00",
+    "name": "22 december 15.33, Trafikolycka, vilt, Arjeplog",
+    "summary": "Arjeplog, viltolycka utan personskador.",
+    "type": "Trafikolycka, vilt",
+    "location": "Norrbottens län",
+    "gps": "66.830922,20.399197",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/22/22-december-15.33-trafikolycka-vilt-arjeplog/"
+   },
+   {
+    "id": 664194,
+    "datetime": "2026-12-22 13:47:00 +01:00",
+    "name": "22 december 13.26, Trafikolycka, Uddevalla",
+    "summary": "Buss och flera personbilar i trafikolycka.",
+    "type": "Trafikolycka",
+    "location": "Västra Götalands län",
+    "gps": "58.252793,13.059643",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/22/22-december-13.26-trafikolycka-uddevalla/"
+   },
+   {
+    "id": 664199,
+    "datetime": "2026-12-22 15:22:30 +01:00",
+    "name": "22 december 12.59, Stöld, Skellefteå",
+    "summary": "Skellefteå, ringa stöld i butik.",
+    "type": "Stöld",
+    "location": "Västerbottens län",
+    "gps": "65.333731,16.516169",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/22/22-december-12.59-stold-skelleftea/"
+   },
+   {
+    "id": 664186,
+    "datetime": "2026-12-22 14:05:54 +01:00",
+    "name": "22 december 14.05, Trafikkontroll, Norrbottens län",
+    "summary": "Urval av polisens arbete i trafiken",
+    "type": "Trafikkontroll",
+    "location": "Norrbottens län",
+    "gps": "66.830922,20.399197",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/22/22-december-14.05-trafikkontroll-norrbottens-lan/"
+   },
+   {
+    "id": 664170,
+    "datetime": "2026-12-22 12:49:43 +01:00",
+    "name": "22 december 12.28, Trafikolycka, Luleå",
+    "summary": "Det kommer ett larm om en trafikolycka på E4, Rutvik.",
+    "type": "Trafikolycka",
+    "location": "Norrbottens län",
+    "gps": "66.830922,20.399197",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/22/22-december-12.28-trafikolycka-lulea/"
+   },
+   {
+    "id": 664189,
+    "datetime": "2026-12-22 13:53:34 +01:00",
+    "name": "22 december 13.53, Trafikkontroll, Jämtlands län",
+    "summary": "Urval av polisens arbete i trafiken",
+    "type": "Trafikkontroll",
+    "location": "Jämtlands län",
+    "gps": "63.171192,14.95918",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/22/22-december-13.53-trafikkontroll-jamtlands-lan/"
+   },
+   {
+    "id": 664188,
+    "datetime": "2026-12-22 13:51:16 +01:00",
+    "name": "22 december 13.51, Trafikkontroll, Västernorrlands län",
+    "summary": "Urval av polisens arbete i trafiken",
+    "type": "Trafikkontroll",
+    "location": "Västernorrlands län",
+    "gps": "63.427647,17.729244",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/22/22-december-13.51-trafikkontroll-vasternorrlands-lan/"
+   },
+   {
+    "id": 664187,
+    "datetime": "2026-12-22 13:49:45 +01:00",
+    "name": "22 december 13.49, Trafikkontroll, Västerbottens län",
+    "summary": "Urval av polisens arbete i trafiken",
+    "type": "Trafikkontroll",
+    "location": "Västerbottens län",
+    "gps": "65.333731,16.516169",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/22/22-december-13.49-trafikkontroll-vasterbottens-lan/"
+   },
+   {
+    "id": 664190,
+    "datetime": "2026-12-22 13:32:55 +01:00",
+    "name": "22 december 12.05, Trafikolycka, Töreboda",
+    "summary": "Två personbilar i trafikolycka.",
+    "type": "Trafikolycka",
+    "location": "Västra Götalands län",
+    "gps": "58.252793,13.059643",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/22/22-december-12.05-trafikolycka-toreboda/"
+   },
+   {
+    "id": 664177,
+    "datetime": "2026-12-22 13:10:36 +01:00",
+    "name": "22 december 10.12, Stöld, Umeå",
+    "summary": "Misstänkt ringa stöld i matbutik, Kronoparken.",
+    "type": "Stöld",
+    "location": "Västerbottens län",
+    "gps": "65.333731,16.516169",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/22/22-december-10.12-stold-umea/"
+   },
+   {
+    "id": 664173,
+    "datetime": "2026-12-22 13:04:08 +01:00",
+    "name": "22 december 10.46, Stöld, försök, Kristianstad",
+    "summary": "Misstänkt cykeltjuv stoppas.",
+    "type": "Stöld, försök",
+    "location": "Skåne län",
+    "gps": "55.990257,13.595769",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/22/22-december-10.46-stold-forsok-kristianstad/"
+   },
+   {
+    "id": 664166,
+    "datetime": "2026-12-22 12:23:39 +01:00",
+    "name": "22 december 12.02, Rattfylleri, Tingsryd",
+    "summary": "Man i 40-årsåldern misstänks för drograttfylleri.",
+    "type": "Rattfylleri",
+    "location": "Kronobergs län",
+    "gps": "56.71834,14.411467",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/22/22-december-12.02-rattfylleri-tingsryd/"
+   },
+   {
+    "id": 664164,
+    "datetime": "2026-12-22 11:57:50 +01:00",
+    "name": "22 december 11.36, Rattfylleri, Torsby",
+    "summary": "En bilist är misstänkt för brott i Bergsäng",
+    "type": "Rattfylleri",
+    "location": "Värmlands län",
+    "gps": "59.729407,13.235402",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/22/22-december-11.36-rattfylleri-torsby/"
+   },
+   {
+    "id": 664144,
+    "datetime": "2026-12-22 10:16:22 +01:00",
+    "name": "22 december 10.04, Trafikolycka, Timrå",
+    "summary": "Det kommer ett larm om en trafikolycka på E4, Vivsta.",
+    "type": "Trafikolycka",
+    "location": "Västernorrlands län",
+    "gps": "63.427647,17.729244",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/22/22-december-10.04-trafikolycka-timra/"
+   },
+   {
+    "id": 664157,
+    "datetime": "2026-12-22 11:02:26 +01:00",
+    "name": "22 december 10.27, Trafikolycka, Piteå",
+    "summary": "Det kommer ett larm om en trafikolycka på E4, Rosvik.",
+    "type": "Trafikolycka",
+    "location": "Norrbottens län",
+    "gps": "66.830922,20.399197",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/22/22-december-10.27-trafikolycka-pitea/"
+   },
+   {
+    "id": 664136,
+    "datetime": "2026-12-22 9:30:57 +01:00",
+    "name": "22 december 09.14, Brand, Eda",
+    "summary": "Det brinner i en bostad i Charlottenberg",
+    "type": "Brand",
+    "location": "Värmlands län",
+    "gps": "59.729407,13.235402",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/22/22-december-09.14-brand-eda/"
+   },
+   {
+    "id": 664154,
+    "datetime": "2026-12-22 10:59:32 +01:00",
+    "name": "22 december 09.47, Arbetsplatsolycka, Arboga",
+    "summary": "Man skadad vid fall.",
+    "type": "Arbetsplatsolycka",
+    "location": "Västmanlands län",
+    "gps": "59.671388,16.215895",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/22/22-december-09.47-arbetsplatsolycka-arboga/"
+   },
+   {
+    "id": 664142,
+    "datetime": "2026-12-22 9:58:32 +01:00",
+    "name": "22 december 09.47, Brand, Strömsund",
+    "summary": "Det kommer ett larm om rökutveckling i ett flerfamiljshus i Strömsund.",
+    "type": "Brand",
+    "location": "Jämtlands län",
+    "gps": "63.171192,14.95918",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/22/22-december-09.47-brand-stromsund/"
+   },
+   {
+    "id": 664140,
+    "datetime": "2026-12-22 9:59:06 +01:00",
+    "name": "22 december 09.31, Trafikolycka, Örnsköldsvik",
+    "summary": "Det kommer ett larm om en trafikolycka på länsväg 908, Bjästa.",
+    "type": "Trafikolycka",
+    "location": "Västernorrlands län",
+    "gps": "63.427647,17.729244",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/22/22-december-09.31-trafikolycka-ornskoldsvik/"
+   },
+   {
+    "id": 664143,
+    "datetime": "2026-12-22 10:07:08 +01:00",
+    "name": "22 december 09.09, Mord/dråp, Stockholms län",
+    "summary": "En död man påträffas i ett buskage på Södermalm.",
+    "type": "Mord/dråp",
+    "location": "Stockholms län",
+    "gps": "59.602496,18.138438",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/22/22-december-09.09-morddrap-stockholms-lan/"
+   }
+  ],
+  "count": 500,
+  "flagged": [
+   {
+    "id": 665400,
+    "datetime": "2026-12-26 6:57:39 +01:00",
+    "name": "26 december 03.39, Brand, Hässleholm",
+    "summary": "Brand i förråd, Tyringe.",
+    "type": "Brand",
+    "location": "Skåne län",
+    "gps": "55.990257,13.595769",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/26/26-december-03.39-brand-hassleholm/"
+   },
+   {
+    "id": 665389,
+    "datetime": "2026-12-25 20:31:46 +01:00",
+    "name": "25 december 20.27, Trafikolycka, Eslöv",
+    "summary": "Personbil i olycka, Eslöv.",
+    "type": "Trafikolycka",
+    "location": "Skåne län",
+    "gps": "55.990257,13.595769",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/25/25-december-20.27-trafikolycka-eslov/"
+   },
+   {
+    "id": 665385,
+    "datetime": "2026-12-25 16:46:21 +01:00",
+    "name": "25 december 16.41, Olaga hot, Sundbyberg",
+    "summary": "En familjemedlem i en bostad i Stora Ursvik har hotat en annan med kniv och därför har polisen inlett en brottsutredning om olaga hot.",
+    "type": "Olaga hot",
+    "location": "Stockholms län",
+    "gps": "59.602496,18.138438",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/25/25-december-16.41-olaga-hot-sundbyberg/"
+   },
+   {
+    "id": 665332,
+    "datetime": "2026-12-24 11:38:21 +01:00",
+    "name": "23 december 17.10, Försvunnen person, Norrtälje",
+    "summary": "Sökinsats i Norrtälje med anledning av en försvunnen kvinna. Polisen önskar hjälp från allmänheten.",
+    "type": "Försvunnen person",
+    "location": "Stockholms län",
+    "gps": "59.602496,18.138438",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/23/23-december-17.10-forsvunnen-person-norrtalje/"
+   },
+   {
+    "id": 665383,
+    "datetime": "2026-12-25 14:49:49 +01:00",
+    "name": "25 december 12.16, Trafikolycka, Ljusdal",
+    "summary": "Två bilar i diket på riksväg 84.",
+    "type": "Trafikolycka",
+    "location": "Gävleborgs län",
+    "gps": "61.301199,16.153421",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/25/25-december-12.16-trafikolycka-ljusdal/"
+   },
+   {
+    "id": 665378,
+    "datetime": "2026-12-25 12:47:39 +01:00",
+    "name": "25 december 12.31, Brand, Örebro",
+    "summary": "Det är rökutveckling från en lägenhet på Bromsplan",
+    "type": "Brand",
+    "location": "Örebro län",
+    "gps": "59.535036,15.006573",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/25/25-december-12.31-brand-orebro/"
+   },
+   {
+    "id": 665376,
+    "datetime": "2026-12-25 12:39:48 +01:00",
+    "name": "25 december 12.31, Trafikolycka, Emmaboda",
+    "summary": "Larm om påkörd person, centrum.",
+    "type": "Trafikolycka",
+    "location": "Kalmar län",
+    "gps": "57.235016,16.184935",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/25/25-december-12.31-trafikolycka-emmaboda/"
+   },
+   {
+    "id": 665371,
+    "datetime": "2026-12-25 10:49:40 +01:00",
+    "name": "25 december 10.13, Trafikolycka, Malung-Sälen",
+    "summary": "En olycka har inträffat i Lindvallen",
+    "type": "Trafikolycka",
+    "location": "Dalarnas län",
+    "gps": "61.091701,14.666365",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/25/25-december-10.13-trafikolycka-malung-salen/"
+   },
+   {
+    "id": 665370,
+    "datetime": "2026-12-25 10:22:13 +01:00",
+    "name": "25 december 10.20, Brand, Göteborg",
+    "summary": "Larm om brand i byggnad.",
+    "type": "Brand",
+    "location": "Västra Götalands län",
+    "gps": "58.252793,13.059643",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/25/25-december-10.20-brand-goteborg/"
+   },
+   {
+    "id": 665352,
+    "datetime": "2026-12-25 6:16:36 +01:00",
+    "name": "25 december 05.50, Brand, Staffanstorp",
+    "summary": "Bil som brinner vid bostadskvarter.",
+    "type": "Brand",
+    "location": "Skåne län",
+    "gps": "55.990257,13.595769",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/25/25-december-05.50-brand-staffanstorp/"
+   },
+   {
+    "id": 665350,
+    "datetime": "2026-12-25 0:26:18 +01:00",
+    "name": "24 december 00.45, Försvunnen person, Uppsala län",
+    "summary": "Polisen söker äldre dement kvinna i Uppsala. Kvinnan hittad vid liv och åter till sitt boende.",
+    "type": "Försvunnen person",
+    "location": "Uppsala län",
+    "gps": "60.009226,17.271459",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/24/24-december-00.45-forsvunnen-person-uppsala-lan/"
+   },
+   {
+    "id": 665338,
+    "datetime": "2026-12-24 13:33:51 +01:00",
+    "name": "24 december 13.25, Trafikolycka, Borlänge",
+    "summary": "En olycka har inträffat i Färjegårdarna",
+    "type": "Trafikolycka",
+    "location": "Dalarnas län",
+    "gps": "61.091701,14.666365",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/24/24-december-13.25-trafikolycka-borlange/"
+   },
+   {
+    "id": 665337,
+    "datetime": "2026-12-24 13:42:38 +01:00",
+    "name": "24 december 13.02, Trafikolycka, Kalix",
+    "summary": "Kalix, trafikolycka i korsning.",
+    "type": "Trafikolycka",
+    "location": "Norrbottens län",
+    "gps": "66.830922,20.399197",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/24/24-december-13.02-trafikolycka-kalix/"
+   },
+   {
+    "id": 665333,
+    "datetime": "2026-12-24 12:09:47 +01:00",
+    "name": "24 december 11.59, Trafikolycka, Vellinge",
+    "summary": "Påkörd person, Höllviken,",
+    "type": "Trafikolycka",
+    "location": "Skåne län",
+    "gps": "55.990257,13.595769",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/24/24-december-11.59-trafikolycka-vellinge/"
+   },
+   {
+    "id": 665335,
+    "datetime": "2026-12-24 13:00:51 +01:00",
+    "name": "24 december 07.41, Trafikolycka, Malå",
+    "summary": "Malå kommun, singelolycka med fyrhjuling utreds.",
+    "type": "Trafikolycka",
+    "location": "Västerbottens län",
+    "gps": "65.333731,16.516169",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/24/24-december-07.41-trafikolycka-mala/"
+   },
+   {
+    "id": 665331,
+    "datetime": "2026-12-24 11:21:58 +01:00",
+    "name": "24 december 11.10, Trafikolycka, Lekeberg",
+    "summary": "En olycka har inträffat i Kvistbro",
+    "type": "Trafikolycka",
+    "location": "Örebro län",
+    "gps": "59.535036,15.006573",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/24/24-december-11.10-trafikolycka-lekeberg/"
+   },
+   {
+    "id": 665304,
+    "datetime": "2026-12-23 20:33:42 +01:00",
+    "name": "23 december 18.10, Brand, Göteborg",
+    "summary": "Kvinna till sjukhus efter brand.",
+    "type": "Brand",
+    "location": "Västra Götalands län",
+    "gps": "58.252793,13.059643",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/23/23-december-18.10-brand-goteborg/"
+   },
+   {
+    "id": 665305,
+    "datetime": "2026-12-23 20:26:15 +01:00",
+    "name": "23 december 20.17, Brand, Burlöv",
+    "summary": "Brand i lägenhet",
+    "type": "Brand",
+    "location": "Skåne län",
+    "gps": "55.990257,13.595769",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/23/23-december-20.17-brand-burlov/"
+   },
+   {
+    "id": 665302,
+    "datetime": "2026-12-23 19:57:22 +01:00",
+    "name": "23 december 19.13, Brand, Emmaboda",
+    "summary": "Brand i villa",
+    "type": "Brand",
+    "location": "Kalmar län",
+    "gps": "57.235016,16.184935",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/23/23-december-19.13-brand-emmaboda/"
+   },
+   {
+    "id": 665301,
+    "datetime": "2026-12-23 19:21:49 +01:00",
+    "name": "23 december 19.21, Trafikolycka, vilt, Jämtlands län",
+    "summary": "Flertalet viltolyckor i länet under onsdagen.",
+    "type": "Trafikolycka, vilt",
+    "location": "Jämtlands län",
+    "gps": "63.171192,14.95918",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/23/23-december-19.21-trafikolycka-vilt-jamtlands-lan/"
+   },
+   {
+    "id": 665300,
+    "datetime": "2026-12-23 19:11:06 +01:00",
+    "name": "23 december 18.01, Brand, Stockholm",
+    "summary": "Det har börjat brinna på en balkong till en lägenhet i ett bostadshus på Östermalm i Stockholm.",
+    "type": "Brand",
+    "location": "Stockholms län",
+    "gps": "59.602496,18.138438",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/23/23-december-18.01-brand-stockholm/"
+   },
+   {
+    "id": 665290,
+    "datetime": "2026-12-23 16:31:33 +01:00",
+    "name": "23 december 16.23, Brand, Örebro",
+    "summary": "Det brinner intill en villa i området Runnaby",
+    "type": "Brand",
+    "location": "Örebro län",
+    "gps": "59.535036,15.006573",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/23/23-december-16.23-brand-orebro/"
+   },
+   {
+    "id": 665294,
+    "datetime": "2026-12-23 17:03:07 +01:00",
+    "name": "23 december 17.03, Trafikolycka, vilt, Norrbottens län",
+    "summary": "Flertalet viltolyckor i länet under eftermiddagen.",
+    "type": "Trafikolycka, vilt",
+    "location": "Norrbottens län",
+    "gps": "66.830922,20.399197",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/23/23-december-17.03-trafikolycka-vilt-norrbottens-lan/"
+   },
+   {
+    "id": 665292,
+    "datetime": "2026-12-23 16:37:25 +01:00",
+    "name": "23 december 16.36, Trafikolycka, Trosa",
+    "summary": "Kollision i Trosa",
+    "type": "Trafikolycka",
+    "location": "Södermanlands län",
+    "gps": "59.033635,16.75189",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/23/23-december-16.36-trafikolycka-trosa/"
+   },
+   {
+    "id": 665291,
+    "datetime": "2026-12-23 16:37:14 +01:00",
+    "name": "23 december 16.37, Trafikolycka, vilt, Västerbottens län",
+    "summary": "Flertalet viltolyckor i länet under eftermiddagen.",
+    "type": "Trafikolycka, vilt",
+    "location": "Västerbottens län",
+    "gps": "65.333731,16.516169",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/23/23-december-16.37-trafikolycka-vilt-vasterbottens-lan/"
+   },
+   {
+    "id": 665286,
+    "datetime": "2026-12-23 14:30:38 +01:00",
+    "name": "23 december 13.59, Trafikolycka, Östersund",
+    "summary": "Larm om påkörd person på Brunnsgränd/Kyrkgatan.",
+    "type": "Trafikolycka",
+    "location": "Jämtlands län",
+    "gps": "63.171192,14.95918",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/23/23-december-13.59-trafikolycka-ostersund/"
+   },
+   {
+    "id": 665279,
+    "datetime": "2026-12-23 13:04:41 +01:00",
+    "name": "23 december 12.36, Brand, Nyköping",
+    "summary": "Totalstopp i trafiken på E4:an utanför Jönåker.",
+    "type": "Brand",
+    "location": "Södermanlands län",
+    "gps": "59.033635,16.75189",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/23/23-december-12.36-brand-nykoping/"
+   },
+   {
+    "id": 665285,
+    "datetime": "2026-12-23 13:32:32 +01:00",
+    "name": "23 december 12.55, Trafikolycka, Hässleholm",
+    "summary": "Personbil och moped i kollision .",
+    "type": "Trafikolycka",
+    "location": "Skåne län",
+    "gps": "55.990257,13.595769",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/23/23-december-12.55-trafikolycka-hassleholm/"
+   },
+   {
+    "id": 665280,
+    "datetime": "2026-12-23 13:16:01 +01:00",
+    "name": "23 december 12.50, Trafikolycka, Nordmaling",
+    "summary": "Det kommer in ett larm om en trafikolycka på E4 mellan Levar och Håknäs.",
+    "type": "Trafikolycka",
+    "location": "Västerbottens län",
+    "gps": "65.333731,16.516169",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/23/23-december-12.50-trafikolycka-nordmaling/"
+   },
+   {
+    "id": 665275,
+    "datetime": "2026-12-23 12:16:08 +01:00",
+    "name": "23 december 11.50, Trafikolycka, Mölndal",
+    "summary": "En trafikolycka inträffar på E6:an, strax söder om Torrekullamotet.",
+    "type": "Trafikolycka",
+    "location": "Västra Götalands län",
+    "gps": "58.252793,13.059643",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/23/23-december-11.50-trafikolycka-molndal/"
+   },
+   {
+    "id": 665276,
+    "datetime": "2026-12-23 12:40:42 +01:00",
+    "name": "23 december 10.25, Brand, Strömsund",
+    "summary": "Det kommer ett larm om brand i ett företags garage i Strömsund.",
+    "type": "Brand",
+    "location": "Jämtlands län",
+    "gps": "63.171192,14.95918",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/23/23-december-10.25-brand-stromsund/"
+   },
+   {
+    "id": 665272,
+    "datetime": "2026-12-23 10:59:23 +01:00",
+    "name": "23 december 10.28, Trafikolycka, Malmö",
+    "summary": "Larm om trafikolycka, Trafikplats Lindeborg",
+    "type": "Trafikolycka",
+    "location": "Skåne län",
+    "gps": "55.990257,13.595769",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/23/23-december-10.28-trafikolycka-malmo/"
+   },
+   {
+    "id": 665271,
+    "datetime": "2026-12-23 10:18:46 +01:00",
+    "name": "23 december 10.02, Trafikolycka, Växjö",
+    "summary": "Larm om trafikolycka, Hovmantorp",
+    "type": "Trafikolycka",
+    "location": "Kronobergs län",
+    "gps": "56.71834,14.411467",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/23/23-december-10.02-trafikolycka-vaxjo/"
+   },
+   {
+    "id": 665251,
+    "datetime": "2026-12-23 10:33:13 +01:00",
+    "name": "23 december 02.49, Brand, Älvkarleby",
+    "summary": "Brand i flerfamiljshus.",
+    "type": "Brand",
+    "location": "Uppsala län",
+    "gps": "60.009226,17.271459",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/23/23-december-02.49-brand-alvkarleby/"
+   },
+   {
+    "id": 665261,
+    "datetime": "2026-12-23 8:37:10 +01:00",
+    "name": "23 december 07.55, Trafikolycka, Nybro",
+    "summary": "Tre bilar kolliderar på Norra vägen.",
+    "type": "Trafikolycka",
+    "location": "Kalmar län",
+    "gps": "57.235016,16.184935",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/23/23-december-07.55-trafikolycka-nybro/"
+   },
+   {
+    "id": 665258,
+    "datetime": "2026-12-23 7:40:19 +01:00",
+    "name": "23 december 04.14, Mordbrand, Stockholm",
+    "summary": "Det har brunnit i flera parkerade bilar i ett garage i Skarpnäck.",
+    "type": "Mordbrand",
+    "location": "Stockholms län",
+    "gps": "59.602496,18.138438",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/23/23-december-04.14-mordbrand-stockholm/"
+   },
+   {
+    "id": 665239,
+    "datetime": "2026-12-23 6:19:50 +01:00",
+    "name": "23 december 01.40, Brand, Malmö",
+    "summary": "Larm om brand i villa, Toftanäs",
+    "type": "Brand",
+    "location": "Skåne län",
+    "gps": "55.990257,13.595769",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/23/23-december-01.40-brand-malmo/"
+   },
+   {
+    "id": 664233,
+    "datetime": "2026-12-22 21:34:19 +01:00",
+    "name": "22 december 17.37, Försvunnen person, Malmö",
+    "summary": "Försvunnen 75 årig man. Mannen anträffad av Polis klockan 22.54.",
+    "type": "Försvunnen person",
+    "location": "Skåne län",
+    "gps": "55.990257,13.595769",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/22/22-december-17.37-forsvunnen-person-malmo/"
+   },
+   {
+    "id": 664229,
+    "datetime": "2026-12-22 21:12:15 +01:00",
+    "name": "22 december 20.01, Trafikolycka, Kumla",
+    "summary": "En kollision har inträffat mellan en mopedbil och en bilist på länsväg 529 vid Olsgården, Sörby",
+    "type": "Trafikolycka",
+    "location": "Örebro län",
+    "gps": "59.535036,15.006573",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/22/22-december-20.01-trafikolycka-kumla/"
+   },
+   {
+    "id": 664228,
+    "datetime": "2026-12-22 21:07:43 +01:00",
+    "name": "22 december 20.54, Trafikolycka, Skurup",
+    "summary": "Trafikolycka Lv 755",
+    "type": "Trafikolycka",
+    "location": "Skåne län",
+    "gps": "55.990257,13.595769",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/22/22-december-20.54-trafikolycka-skurup/"
+   },
+   {
+    "id": 664225,
+    "datetime": "2026-12-22 20:55:35 +01:00",
+    "name": "22 december 20.03, Trafikolycka, Härnösand",
+    "summary": "Härnösand, trafikolycka på Brännan.",
+    "type": "Trafikolycka",
+    "location": "Västernorrlands län",
+    "gps": "63.427647,17.729244",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/22/22-december-20.03-trafikolycka-harnosand/"
+   },
+   {
+    "id": 664209,
+    "datetime": "2026-12-22 16:42:28 +01:00",
+    "name": "22 december 16.21, Trafikolycka, personskada, Partille",
+    "summary": "En ung person har blivit påkörd i låg hastighet på parkeringsplatsen utanför ishallen.",
+    "type": "Trafikolycka, personskada",
+    "location": "Västra Götalands län",
+    "gps": "58.252793,13.059643",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/22/22-december-16.21-trafikolycka-personskada-partille/"
+   },
+   {
+    "id": 664212,
+    "datetime": "2026-12-22 17:18:06 +01:00",
+    "name": "22 december 17.18, Trafikolycka, vilt, Västerbottens län",
+    "summary": "Västerbotten, fyra anmälda viltolyckor.",
+    "type": "Trafikolycka, vilt",
+    "location": "Västerbottens län",
+    "gps": "65.333731,16.516169",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/22/22-december-17.18-trafikolycka-vilt-vasterbottens-lan/"
+   },
+   {
+    "id": 664211,
+    "datetime": "2026-12-22 16:52:32 +01:00",
+    "name": "22 december 16.52, Trafikolycka, vilt, Jämtlands län",
+    "summary": "Jämtland, fem viltolyckor anmälda.",
+    "type": "Trafikolycka, vilt",
+    "location": "Jämtlands län",
+    "gps": "63.171192,14.95918",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/22/22-december-16.52-trafikolycka-vilt-jamtlands-lan/"
+   },
+   {
+    "id": 664210,
+    "datetime": "2026-12-22 16:50:41 +01:00",
+    "name": "22 december 16.38, Trafikolycka, Södertälje",
+    "summary": "Fyra bilar har varit inblandade i en trafikolycka på Stockholmsvägen vid Mälarbron. Det finns ingen uppgift om att någon skadats allvarligt.",
+    "type": "Trafikolycka",
+    "location": "Stockholms län",
+    "gps": "59.602496,18.138438",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/22/22-december-16.38-trafikolycka-sodertalje/"
+   },
+   {
+    "id": 664207,
+    "datetime": "2026-12-22 16:25:50 +01:00",
+    "name": "22 december 16.03, Trafikolycka, Stockholm",
+    "summary": "En personbil och en lastbil har krockat i södergående riktning på E4 i höjd med Nybohov. En av förarna uppges initialt vara lindrigt skadad.",
+    "type": "Trafikolycka",
+    "location": "Stockholms län",
+    "gps": "59.602496,18.138438",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/22/22-december-16.03-trafikolycka-stockholm/"
+   },
+   {
+    "id": 664205,
+    "datetime": "2026-12-22 16:21:24 +01:00",
+    "name": "22 december 16.15, Trafikolycka, Torsby",
+    "summary": "En bilist har kört av vägen och ned i ett vattendrag",
+    "type": "Trafikolycka",
+    "location": "Värmlands län",
+    "gps": "59.729407,13.235402",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/22/22-december-16.15-trafikolycka-torsby/"
+   },
+   {
+    "id": 664204,
+    "datetime": "2026-12-22 16:13:34 +01:00",
+    "name": "22 december 15.59, Trafikolycka, vilt, Rättvik",
+    "summary": "En trafikolycka har inträffat på riksväg 70 i höjd med centrala Rättvik",
+    "type": "Trafikolycka, vilt",
+    "location": "Dalarnas län",
+    "gps": "61.091701,14.666365",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/22/22-december-15.59-trafikolycka-vilt-rattvik/"
+   },
+   {
+    "id": 664203,
+    "datetime": "2026-12-22 16:08:32 +01:00",
+    "name": "22 december 15.33, Trafikolycka, vilt, Arjeplog",
+    "summary": "Arjeplog, viltolycka utan personskador.",
+    "type": "Trafikolycka, vilt",
+    "location": "Norrbottens län",
+    "gps": "66.830922,20.399197",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/22/22-december-15.33-trafikolycka-vilt-arjeplog/"
+   },
+   {
+    "id": 664194,
+    "datetime": "2026-12-22 13:47:00 +01:00",
+    "name": "22 december 13.26, Trafikolycka, Uddevalla",
+    "summary": "Buss och flera personbilar i trafikolycka.",
+    "type": "Trafikolycka",
+    "location": "Västra Götalands län",
+    "gps": "58.252793,13.059643",
+    "url": "https://polisen.se/aktuellt/handelser/2026/december/22/22-december-13.26-trafikolycka-uddevalla/"
+   }
+  ]
+ },
+ "signals": [
+  {
+   "category": "naboland",
+   "level": 0,
+   "text": "Polisen: 500 hendelser, 50 flagget for gjennomsyn",
+   "source": "polisen",
+   "url": "https://polisen.se/aktuellt/handelser/",
+   "since": null,
+   "value": 50,
+   "level_name": "green"
+  }
+ ]
+}

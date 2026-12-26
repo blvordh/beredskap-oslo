@@ -1,0 +1,1877 @@
+{
+ "id": "entur",
+ "name": "Entur avvik (SIRI SX)",
+ "url": "https://developer.entur.org/",
+ "category": "transport",
+ "ok": true,
+ "stale": false,
+ "fetched_at": "2026-12-26T07:39:29+00:00",
+ "last_success_at": "2026-12-26T07:39:29+00:00",
+ "error": "",
+ "license": "NLOD (Entur)",
+ "data": {
+  "situations": [
+   {
+    "dataset": "RUT",
+    "id": "RUT:SituationNumber:2026-80062-67",
+    "severity": "normal",
+    "report_type": "general",
+    "progress": "open",
+    "start": "2026-12-24T00:00:00+01:00",
+    "end": "2027-01-03T23:59:00+01:00",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "lines": [
+     "RUT:Line:455"
+    ]
+   },
+   {
+    "dataset": "RUT",
+    "id": "RUT:SituationNumber:2026-80062-24",
+    "severity": "normal",
+    "report_type": "general",
+    "progress": "open",
+    "start": "2026-12-24T00:00:00+01:00",
+    "end": "2027-01-03T23:59:00+01:00",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "lines": [
+     "RUT:Line:145"
+    ]
+   },
+   {
+    "dataset": "RUT",
+    "id": "RUT:SituationNumber:2026-80062-5",
+    "severity": "normal",
+    "report_type": "general",
+    "progress": "open",
+    "start": "2026-12-24T00:00:00+01:00",
+    "end": "2027-01-03T23:59:00+01:00",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "lines": [
+     "RUT:Line:25"
+    ]
+   },
+   {
+    "dataset": "RUT",
+    "id": "RUT:SituationNumber:2026-80062-75",
+    "severity": "normal",
+    "report_type": "general",
+    "progress": "open",
+    "start": "2026-12-24T00:00:00+01:00",
+    "end": "2027-01-03T23:59:00+01:00",
+    "summary": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "lines": [
+     "RUT:Line:533"
+    ]
+   },
+   {
+    "dataset": "RUT",
+    "id": "RUT:SituationNumber:2026-80062-59",
+    "severity": "normal",
+    "report_type": "general",
+    "progress": "open",
+    "start": "2026-12-24T00:00:00+01:00",
+    "end": "2027-01-03T23:59:00+01:00",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "lines": [
+     "RUT:Line:442"
+    ]
+   },
+   {
+    "dataset": "RUT",
+    "id": "RUT:SituationNumber:2026-80062-32",
+    "severity": "normal",
+    "report_type": "general",
+    "progress": "open",
+    "start": "2026-12-24T00:00:00+01:00",
+    "end": "2027-01-03T23:59:00+01:00",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "lines": [
+     "RUT:Line:235"
+    ]
+   },
+   {
+    "dataset": "RUT",
+    "id": "RUT:SituationNumber:2026-77105-1",
+    "severity": "normal",
+    "report_type": "incident",
+    "progress": "open",
+    "start": "2026-11-24T16:24:00+01:00",
+    "end": "2027-01-29T23:59:00+01:00",
+    "summary": "Omkjøring på linje 410",
+    "description": "Stopper ikke på holdeplass: Gamle Eltonveg, Gutugropa, Hagamoen, Haugerud, Korslund, Låvegghellinga og Slemdal.",
+    "lines": [
+     "RUT:Line:410"
+    ]
+   },
+   {
+    "dataset": "RUT",
+    "id": "RUT:SituationNumber:2026-77115-1",
+    "severity": "normal",
+    "report_type": "general",
+    "progress": "open",
+    "start": "2026-11-24T16:43:00+01:00",
+    "end": "2027-04-30T00:00:00+02:00",
+    "summary": "Holdeplassene Tinghuset, Stortorvet, Lakkegata skole og Ekebergparken egner seg ikke for rullestolbrukere.",
+    "description": "Benytt andre holdeplasser for av- og påstigning. Gjelder i begge retninger.",
+    "lines": [
+     "RUT:Line:17"
+    ]
+   },
+   {
+    "dataset": "RUT",
+    "id": "RUT:SituationNumber:2026-80062-50",
+    "severity": "normal",
+    "report_type": "general",
+    "progress": "open",
+    "start": "2026-12-24T00:00:00+01:00",
+    "end": "2027-01-03T23:59:00+01:00",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "lines": [
+     "RUT:Line:400"
+    ]
+   },
+   {
+    "dataset": "RUT",
+    "id": "RUT:SituationNumber:2026-77138-1",
+    "severity": "normal",
+    "report_type": "incident",
+    "progress": "open",
+    "start": "2026-07-06T09:00:00+02:00",
+    "end": "2028-04-30T23:59:00+02:00",
+    "summary": "Holdeplass Stabekk stasjon i retning mot Bekkestua er flyttet ca. 50 meter bakover.",
+    "description": "Dette skyldes anleggsarbeid i området.",
+    "lines": [
+     "RUT:Line:145"
+    ]
+   },
+   {
+    "dataset": "RUT",
+    "id": "RUT:SituationNumber:2026-80062-42",
+    "severity": "normal",
+    "report_type": "general",
+    "progress": "open",
+    "start": "2026-12-24T00:00:00+01:00",
+    "end": "2027-01-03T23:59:00+01:00",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "lines": [
+     "RUT:Line:281"
+    ]
+   },
+   {
+    "dataset": "RUT",
+    "id": "RUT:SituationNumber:2026-77108-1",
+    "severity": "normal",
+    "report_type": "incident",
+    "progress": "open",
+    "start": "2026-10-12T00:00:00+02:00",
+    "end": "2027-01-29T23:59:00+01:00",
+    "summary": "Omkjøring på linje 3837",
+    "description": "Følgende holdeplasser på linje 3837 til og fra Eltonåsen skole blir iveratatt med minibuss/ taxi: Brotno, Døhlen, Finstad sameie, Finstad skole Gutugropa, Hagamoen, Haugerud, Korslund og Låvegghellinga.",
+    "lines": [
+     "RUT:Line:3837"
+    ]
+   },
+   {
+    "dataset": "RUT",
+    "id": "RUT:SituationNumber:2026-80062-34",
+    "severity": "normal",
+    "report_type": "general",
+    "progress": "open",
+    "start": "2026-12-24T00:00:00+01:00",
+    "end": "2027-01-03T23:59:00+01:00",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "lines": [
+     "RUT:Line:250"
+    ]
+   },
+   {
+    "dataset": "RUT",
+    "id": "RUT:SituationNumber:2026-80062-3",
+    "severity": "normal",
+    "report_type": "general",
+    "progress": "open",
+    "start": "2026-12-24T00:00:00+01:00",
+    "end": "2027-01-03T23:59:00+01:00",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "lines": [
+     "RUT:Line:23"
+    ]
+   },
+   {
+    "dataset": "RUT",
+    "id": "RUT:SituationNumber:2026-80062-16",
+    "severity": "normal",
+    "report_type": "general",
+    "progress": "open",
+    "start": "2026-12-24T00:00:00+01:00",
+    "end": "2027-01-03T23:59:00+01:00",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "lines": [
+     "RUT:Line:68"
+    ]
+   },
+   {
+    "dataset": "RUT",
+    "id": "RUT:SituationNumber:2026-80062-77",
+    "severity": "normal",
+    "report_type": "general",
+    "progress": "open",
+    "start": "2026-12-24T00:00:00+01:00",
+    "end": "2027-01-03T23:59:00+01:00",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "lines": [
+     "RUT:Line:560"
+    ]
+   },
+   {
+    "dataset": "RUT",
+    "id": "RUT:SituationNumber:SM-2f8dbd194ba14ab0a4b883a7ba8cdce1",
+    "severity": "normal",
+    "report_type": "incident",
+    "progress": "open",
+    "start": "2026-12-27T02:30:00+01:00",
+    "end": "2026-12-27T03:55:00+01:00",
+    "summary": "Avgangen stopper ikke fra Vestby bru til Strømbråtenveien",
+    "description": "Avgangen fra Oslo bussterminal kl. 02:30 i retning Strømbråtenveien stopper ikke fra og med Vestby bru kl. 03:34 til og med Strømbråtenveien kl. 03:55. Dette skyldes driftsmessige forhold.",
+    "lines": []
+   },
+   {
+    "dataset": "RUT",
+    "id": "RUT:SituationNumber:2026-80079-6",
+    "severity": "normal",
+    "report_type": "general",
+    "progress": "open",
+    "start": "2026-12-24T00:00:00+01:00",
+    "end": "2027-01-03T23:59:00+01:00",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "lines": [
+     "RUT:Line:12"
+    ]
+   },
+   {
+    "dataset": "RUT",
+    "id": "RUT:SituationNumber:2026-80092-3",
+    "severity": "normal",
+    "report_type": "general",
+    "progress": "open",
+    "start": "2026-12-28T00:00:00+01:00",
+    "end": "2027-01-11T23:59:00+01:00",
+    "summary": "Fra 3. januar: Buss 60 får justering av avgangstid",
+    "description": "Sjekk ruteplanlegger for detaljer.",
+    "lines": [
+     "RUT:Line:60"
+    ]
+   },
+   {
+    "dataset": "RUT",
+    "id": "RUT:SituationNumber:2026-80079-2",
+    "severity": "normal",
+    "report_type": "general",
+    "progress": "open",
+    "start": "2026-12-24T00:00:00+01:00",
+    "end": "2027-01-03T23:59:00+01:00",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "lines": [
+     "RUT:Line:5"
+    ]
+   },
+   {
+    "dataset": "RUT",
+    "id": "RUT:SituationNumber:2026-80062-18",
+    "severity": "normal",
+    "report_type": "general",
+    "progress": "open",
+    "start": "2026-12-24T00:00:00+01:00",
+    "end": "2027-01-03T23:59:00+01:00",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "lines": [
+     "RUT:Line:79"
+    ]
+   },
+   {
+    "dataset": "RUT",
+    "id": "RUT:SituationNumber:2026-77084-1",
+    "severity": "normal",
+    "report_type": "incident",
+    "progress": "open",
+    "start": "2026-08-17T03:00:00+02:00",
+    "end": "2027-01-15T23:59:00+01:00",
+    "summary": "Buss 21 har omkjøring mellom Bislett og Observatoriegata i retning mot Tjuvholmen",
+    "description": "Bussene kjører Pilestredet og Parkveien. Bussene stopper på holdeplass Welhavens gate og midlertidig holdeplass Riddervolds gate i Parkveien. På Solli stopper bussene på plattform B.",
+    "lines": [
+     "RUT:Line:21"
+    ]
+   },
+   {
+    "dataset": "RUT",
+    "id": "RUT:SituationNumber:2026-77855-1",
+    "severity": "normal",
+    "report_type": "general",
+    "progress": "open",
+    "start": "2026-12-01T16:39:33+01:00",
+    "end": "2027-01-03T23:59:00+01:00",
+    "summary": "Ruteendring linje 460",
+    "description": "Linje 460 får ny endeholdeplass fra 04.01.2027. Ny endeholdeplass er Bjertnesgrenda. Herbergåsen vil ikke lenger betjenes av linje 460 fra denne datoen.",
+    "lines": [
+     "RUT:Line:460"
+    ]
+   },
+   {
+    "dataset": "RUT",
+    "id": "RUT:SituationNumber:2026-80062-22",
+    "severity": "normal",
+    "report_type": "general",
+    "progress": "open",
+    "start": "2026-12-24T00:00:00+01:00",
+    "end": "2027-01-03T23:59:00+01:00",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "lines": [
+     "RUT:Line:3125"
+    ]
+   },
+   {
+    "dataset": "RUT",
+    "id": "RUT:SituationNumber:SM-b5f2c2968792495196e2373393098111",
+    "severity": "normal",
+    "report_type": "incident",
+    "progress": "open",
+    "start": "2026-12-27T00:06:00+01:00",
+    "end": "2026-12-27T01:15:00+01:00",
+    "summary": "Avgangen stopper ikke fra Rosenhoff til Oslo bussterminal",
+    "description": "Avgangen fra Hellerudhaugen kl. 00:06 i retning Oslo bussterminal stopper ikke fra og med Rosenhoff kl. 01:06 til og med Oslo bussterminal kl. 01:15. Dette skyldes driftsmessige forhold.",
+    "lines": []
+   },
+   {
+    "dataset": "RUT",
+    "id": "RUT:SituationNumber:2026-80062-65",
+    "severity": "normal",
+    "report_type": "general",
+    "progress": "open",
+    "start": "2026-12-24T00:00:00+01:00",
+    "end": "2027-01-03T23:59:00+01:00",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "lines": [
+     "RUT:Line:452"
+    ]
+   },
+   {
+    "dataset": "RUT",
+    "id": "RUT:SituationNumber:2026-80062-52",
+    "severity": "normal",
+    "report_type": "general",
+    "progress": "open",
+    "start": "2026-12-24T00:00:00+01:00",
+    "end": "2027-01-03T23:59:00+01:00",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "lines": [
+     "RUT:Line:405"
+    ]
+   },
+   {
+    "dataset": "RUT",
+    "id": "RUT:SituationNumber:2026-80062-79",
+    "severity": "normal",
+    "report_type": "general",
+    "progress": "open",
+    "start": "2026-12-24T00:00:00+01:00",
+    "end": "2027-01-03T23:59:00+01:00",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "lines": [
+     "RUT:Line:565"
+    ]
+   },
+   {
+    "dataset": "RUT",
+    "id": "RUT:SituationNumber:2026-80062-49",
+    "severity": "normal",
+    "report_type": "general",
+    "progress": "open",
+    "start": "2026-12-24T00:00:00+01:00",
+    "end": "2027-01-03T23:59:00+01:00",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "lines": [
+     "RUT:Line:2390"
+    ]
+   },
+   {
+    "dataset": "RUT",
+    "id": "RUT:SituationNumber:2026-80062-36",
+    "severity": "normal",
+    "report_type": "general",
+    "progress": "open",
+    "start": "2026-12-24T00:00:00+01:00",
+    "end": "2027-01-03T23:59:00+01:00",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "lines": [
+     "RUT:Line:2255"
+    ]
+   },
+   {
+    "dataset": "RUT",
+    "id": "RUT:SituationNumber:2026-77122-1",
+    "severity": "normal",
+    "report_type": "general",
+    "progress": "open",
+    "start": "2026-10-24T05:00:00+02:00",
+    "end": "2027-03-31T23:59:00+02:00",
+    "summary": "Toaletter på Nakkholmen stengt for vinteren",
+    "description": "Toalettene på Nakkholmen er nå stengt ned for vinteren og vil holdes permanent stengt frem til april. Passasjerer som planlegger et besøk på øya bør derfor være oppmerksomme på at det ikke er tilgjengelige toalettfasiliteter der i denne perioden.",
+    "lines": []
+   },
+   {
+    "dataset": "RUT",
+    "id": "RUT:SituationNumber:2026-80079-10",
+    "severity": "normal",
+    "report_type": "general",
+    "progress": "open",
+    "start": "2026-12-24T00:00:00+01:00",
+    "end": "2027-01-03T23:59:00+01:00",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "lines": [
+     "RUT:Line:18"
+    ]
+   },
+   {
+    "dataset": "RUT",
+    "id": "RUT:SituationNumber:2026-80062-9",
+    "severity": "normal",
+    "report_type": "general",
+    "progress": "open",
+    "start": "2026-12-24T00:00:00+01:00",
+    "end": "2027-01-03T23:59:00+01:00",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "lines": [
+     "RUT:Line:34"
+    ]
+   },
+   {
+    "dataset": "RUT",
+    "id": "RUT:SituationNumber:2026-80062-83",
+    "severity": "normal",
+    "report_type": "general",
+    "progress": "open",
+    "start": "2026-12-24T00:00:00+01:00",
+    "end": "2027-01-03T23:59:00+01:00",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "lines": [
+     "RUT:Line:576"
+    ]
+   },
+   {
+    "dataset": "RUT",
+    "id": "RUT:SituationNumber:2026-80062-40",
+    "severity": "normal",
+    "report_type": "general",
+    "progress": "open",
+    "start": "2026-12-24T00:00:00+01:00",
+    "end": "2027-01-03T23:59:00+01:00",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "lines": [
+     "RUT:Line:275"
+    ]
+   },
+   {
+    "dataset": "RUT",
+    "id": "RUT:SituationNumber:2026-80062-1",
+    "severity": "normal",
+    "report_type": "general",
+    "progress": "open",
+    "start": "2026-12-24T00:00:00+01:00",
+    "end": "2027-01-03T23:59:00+01:00",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "lines": [
+     "RUT:Line:20"
+    ]
+   },
+   {
+    "dataset": "RUT",
+    "id": "RUT:SituationNumber:2026-78855-1",
+    "severity": "normal",
+    "report_type": "incident",
+    "progress": "open",
+    "start": "2026-12-10T22:00:00+01:00",
+    "end": "2026-12-11T06:00:00+01:00",
+    "summary": "Buss 500N stopper ikke på Svartskogtoppen i retning mot Drøbak",
+    "description": "Dette skyldes veiarbeid som fører til at bussen har omkjøring via Gamle Mossevei mellom Fiskevollen og Tusenfryd.",
+    "lines": [
+     "RUT:Line:3500"
+    ]
+   },
+   {
+    "dataset": "RUT",
+    "id": "RUT:SituationNumber:2026-80079-4",
+    "severity": "normal",
+    "report_type": "general",
+    "progress": "open",
+    "start": "2026-12-24T00:00:00+01:00",
+    "end": "2027-01-03T23:59:00+01:00",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "lines": [
+     "RUT:Line:2"
+    ]
+   },
+   {
+    "dataset": "RUT",
+    "id": "RUT:SituationNumber:2026-80062-62",
+    "severity": "normal",
+    "report_type": "general",
+    "progress": "open",
+    "start": "2026-12-24T00:00:00+01:00",
+    "end": "2027-01-03T23:59:00+01:00",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "lines": [
+     "RUT:Line:448"
+    ]
+   },
+   {
+    "dataset": "RUT",
+    "id": "RUT:SituationNumber:2026-80062-37",
+    "severity": "normal",
+    "report_type": "general",
+    "progress": "open",
+    "start": "2026-12-24T00:00:00+01:00",
+    "end": "2027-01-03T23:59:00+01:00",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "lines": [
+     "RUT:Line:260"
+    ]
+   },
+   {
+    "dataset": "RUT",
+    "id": "RUT:SituationNumber:2026-80062-70",
+    "severity": "normal",
+    "report_type": "general",
+    "progress": "open",
+    "start": "2026-12-24T00:00:00+01:00",
+    "end": "2027-01-03T23:59:00+01:00",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "lines": [
+     "RUT:Line:505"
+    ]
+   },
+   {
+    "dataset": "RUT",
+    "id": "RUT:SituationNumber:2026-80095-1",
+    "severity": "normal",
+    "report_type": "general",
+    "progress": "open",
+    "start": "2026-12-28T00:00:00+01:00",
+    "end": "2027-01-11T00:00:00+01:00",
+    "summary": "Fra 4. januar: Buss 460 kjører til Bjertnesgrenda i stedet for Herbergåsen",
+    "description": "Fra og med 4. januar kjører buss 460 til Bjertnesgrenda i stedet for Herbergåsen. Holdeplass Herbergåsen utgår.",
+    "lines": [
+     "RUT:Line:460"
+    ]
+   },
+   {
+    "dataset": "RUT",
+    "id": "RUT:SituationNumber:2026-80062-45",
+    "severity": "normal",
+    "report_type": "general",
+    "progress": "open",
+    "start": "2026-12-24T00:00:00+01:00",
+    "end": "2027-01-03T23:59:00+01:00",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "lines": [
+     "RUT:Line:366"
+    ]
+   },
+   {
+    "dataset": "RUT",
+    "id": "RUT:SituationNumber:2026-80062-71",
+    "severity": "normal",
+    "report_type": "general",
+    "progress": "open",
+    "start": "2026-12-24T00:00:00+01:00",
+    "end": "2027-01-03T23:59:00+01:00",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "lines": [
+     "RUT:Line:510"
+    ]
+   },
+   {
+    "dataset": "RUT",
+    "id": "RUT:SituationNumber:SM-7f5db2a72db945869c2354d11fc318db",
+    "severity": "normal",
+    "report_type": "incident",
+    "progress": "open",
+    "start": "2026-12-26T23:47:00+01:00",
+    "end": "2026-12-27T00:38:00+01:00",
+    "summary": "Avgangen stopper ikke mellom Siksakveien og Siksakveien",
+    "description": "Avgangen fra Filipstadveien kl. 23:47 i retning Myrvoll stasjon stopper ikke mellom Siksakveien kl. 00:10 og Siksakveien kl. 00:10. Dette skyldes driftsmessige forhold.",
+    "lines": []
+   },
+   {
+    "dataset": "RUT",
+    "id": "RUT:SituationNumber:SM-bf3ed708e2ad4b368313bb304c5a44e1",
+    "severity": "normal",
+    "report_type": "incident",
+    "progress": "open",
+    "start": "2026-12-27T04:36:00+01:00",
+    "end": "2026-12-27T04:55:00+01:00",
+    "summary": "Avgangen er innstilt",
+    "description": "Avgangen kl. 04:36 fra Hellerudhaugen i retning Åneby er innstilt. Dette skyldes manglende snøbrøyting.",
+    "lines": []
+   },
+   {
+    "dataset": "RUT",
+    "id": "RUT:SituationNumber:2026-79517-2",
+    "severity": "normal",
+    "report_type": "incident",
+    "progress": "open",
+    "start": "2026-12-16T00:00:00+01:00",
+    "end": "2027-06-30T00:00:00+02:00",
+    "summary": "Buss 83 får Hausmanns bru som start- og endeholdeplass",
+    "description": "Bussene stopper ikke på Jernbanetorget, men starter og stopper på Hausmanns bru i Nylandsveien.",
+    "lines": [
+     "RUT:Line:83"
+    ]
+   },
+   {
+    "dataset": "RUT",
+    "id": "RUT:SituationNumber:2026-80062-11",
+    "severity": "normal",
+    "report_type": "general",
+    "progress": "open",
+    "start": "2026-12-24T00:00:00+01:00",
+    "end": "2027-01-03T23:59:00+01:00",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "lines": [
+     "RUT:Line:42"
+    ]
+   },
+   {
+    "dataset": "RUT",
+    "id": "RUT:SituationNumber:2026-80062-54",
+    "severity": "normal",
+    "report_type": "general",
+    "progress": "open",
+    "start": "2026-12-24T00:00:00+01:00",
+    "end": "2027-01-03T23:59:00+01:00",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "lines": [
+     "RUT:Line:420"
+    ]
+   },
+   {
+    "dataset": "RUT",
+    "id": "RUT:SituationNumber:2026-80062-28",
+    "severity": "normal",
+    "report_type": "general",
+    "progress": "open",
+    "start": "2026-12-24T00:00:00+01:00",
+    "end": "2027-01-03T23:59:00+01:00",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "lines": [
+     "RUT:Line:2160"
+    ]
+   },
+   {
+    "dataset": "RUT",
+    "id": "RUT:SituationNumber:2026-80062-47",
+    "severity": "normal",
+    "report_type": "general",
+    "progress": "open",
+    "start": "2026-12-24T00:00:00+01:00",
+    "end": "2027-01-03T23:59:00+01:00",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "lines": [
+     "RUT:Line:2370"
+    ]
+   },
+   {
+    "dataset": "RUT",
+    "id": "RUT:SituationNumber:2026-80062-64",
+    "severity": "normal",
+    "report_type": "general",
+    "progress": "open",
+    "start": "2026-12-24T00:00:00+01:00",
+    "end": "2027-01-03T23:59:00+01:00",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "lines": [
+     "RUT:Line:451"
+    ]
+   },
+   {
+    "dataset": "RUT",
+    "id": "RUT:SituationNumber:2026-80062-21",
+    "severity": "normal",
+    "report_type": "general",
+    "progress": "open",
+    "start": "2026-12-24T00:00:00+01:00",
+    "end": "2027-01-03T23:59:00+01:00",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "lines": [
+     "RUT:Line:3115"
+    ]
+   },
+   {
+    "dataset": "RUT",
+    "id": "RUT:SituationNumber:2026-77088-1",
+    "severity": "normal",
+    "report_type": "general",
+    "progress": "open",
+    "start": "2026-10-02T04:00:00+02:00",
+    "end": "2026-12-31T23:59:00+01:00",
+    "summary": "Tøyen: Linje 5 retning sentrum: Benytt fremre del av toget ved avstigning",
+    "description": "Dette skyldes bygging av ny inngang.",
+    "lines": [
+     "RUT:Line:5"
+    ]
+   },
+   {
+    "dataset": "RUT",
+    "id": "RUT:SituationNumber:2026-77123-1",
+    "severity": "normal",
+    "report_type": "incident",
+    "progress": "open",
+    "start": "2026-03-10T00:00:00+01:00",
+    "end": "2027-02-28T23:59:00+01:00",
+    "summary": "Linje 453 har omkjøring",
+    "description": "Holdeplass Sandnesvegen flyttes midlertidig ut i Eidsvegen. Gangavstand ca. 100 meter. Holdeplass Auli senter i retning mot Årnes flyttes til motsatt side av veien utenfor Kiwi (Samme holdeplass som bussene benytter i retning mot Rånåsfoss).",
+    "lines": [
+     "RUT:Line:453"
+    ]
+   },
+   {
+    "dataset": "RUT",
+    "id": "RUT:SituationNumber:2026-80062-43",
+    "severity": "normal",
+    "report_type": "general",
+    "progress": "open",
+    "start": "2026-12-24T00:00:00+01:00",
+    "end": "2027-01-03T23:59:00+01:00",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "lines": [
+     "RUT:Line:300"
+    ]
+   },
+   {
+    "dataset": "RUT",
+    "id": "RUT:SituationNumber:2026-80092-2",
+    "severity": "normal",
+    "report_type": "general",
+    "progress": "open",
+    "start": "2026-12-28T00:00:00+01:00",
+    "end": "2027-01-11T23:59:00+01:00",
+    "summary": "Fra 3. januar: Buss 56B får justering av avgangstid",
+    "description": "Sjekk reiseplanlegger for detaljer.",
+    "lines": [
+     "RUT:Line:2056"
+    ]
+   },
+   {
+    "dataset": "RUT",
+    "id": "RUT:SituationNumber:2026-80062-81",
+    "severity": "normal",
+    "report_type": "general",
+    "progress": "open",
+    "start": "2026-12-24T00:00:00+01:00",
+    "end": "2027-01-03T23:59:00+01:00",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "lines": [
+     "RUT:Line:570"
+    ]
+   },
+   {
+    "dataset": "RUT",
+    "id": "RUT:SituationNumber:2026-80062-56",
+    "severity": "normal",
+    "report_type": "general",
+    "progress": "open",
+    "start": "2026-12-24T00:00:00+01:00",
+    "end": "2027-01-03T23:59:00+01:00",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "lines": [
+     "RUT:Line:430"
+    ]
+   },
+   {
+    "dataset": "RUT",
+    "id": "RUT:SituationNumber:2026-80079-12",
+    "severity": "normal",
+    "report_type": "general",
+    "progress": "open",
+    "start": "2026-12-24T00:00:00+01:00",
+    "end": "2027-01-03T23:59:00+01:00",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "lines": [
+     "RUT:Line:3810"
+    ]
+   },
+   {
+    "dataset": "RUT",
+    "id": "RUT:SituationNumber:2026-80062-30",
+    "severity": "normal",
+    "report_type": "general",
+    "progress": "open",
+    "start": "2026-12-24T00:00:00+01:00",
+    "end": "2027-01-03T23:59:00+01:00",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "lines": [
+     "RUT:Line:2210"
+    ]
+   },
+   {
+    "dataset": "RUT",
+    "id": "RUT:SituationNumber:2026-80062-60",
+    "severity": "normal",
+    "report_type": "general",
+    "progress": "open",
+    "start": "2026-12-24T00:00:00+01:00",
+    "end": "2027-01-03T23:59:00+01:00",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "lines": [
+     "RUT:Line:443"
+    ]
+   },
+   {
+    "dataset": "RUT",
+    "id": "RUT:SituationNumber:2026-80062-73",
+    "severity": "normal",
+    "report_type": "general",
+    "progress": "open",
+    "start": "2026-12-24T00:00:00+01:00",
+    "end": "2027-01-03T23:59:00+01:00",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "lines": [
+     "RUT:Line:521"
+    ]
+   },
+   {
+    "dataset": "RUT",
+    "id": "RUT:SituationNumber:2026-80062-39",
+    "severity": "normal",
+    "report_type": "general",
+    "progress": "open",
+    "start": "2026-12-24T00:00:00+01:00",
+    "end": "2027-01-03T23:59:00+01:00",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "lines": [
+     "RUT:Line:2265"
+    ]
+   },
+   {
+    "dataset": "RUT",
+    "id": "RUT:SituationNumber:2026-77082-1",
+    "severity": "normal",
+    "report_type": "incident",
+    "progress": "open",
+    "start": "2026-04-13T03:00:00+02:00",
+    "end": "2027-11-05T18:00:00+01:00",
+    "summary": "Buss 21: Omkjøring mellom Riddervolds plass og Hegdehaugsveien i retning mot Helsfyr",
+    "description": "Bussene kjører via Holtegata. Under omkjøringen stopper bussene på holdeplass Rosenborg i Holtegata.",
+    "lines": [
+     "RUT:Line:21"
+    ]
+   },
+   {
+    "dataset": "RUT",
+    "id": "RUT:SituationNumber:2026-80062-26",
+    "severity": "normal",
+    "report_type": "general",
+    "progress": "open",
+    "start": "2026-12-24T00:00:00+01:00",
+    "end": "2027-01-03T23:59:00+01:00",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "lines": [
+     "RUT:Line:2850"
+    ]
+   },
+   {
+    "dataset": "RUT",
+    "id": "RUT:SituationNumber:2026-77127-2",
+    "severity": "normal",
+    "report_type": "incident",
+    "progress": "open",
+    "start": "2026-06-29T04:00:00+02:00",
+    "end": "2027-07-12T02:00:00+02:00",
+    "summary": "Holdeplass Haslevangen i retning mot Oslo sentrum er midlertidig lagt ned.",
+    "description": "Dette skyldes et større byggearbeid i området. Nærmeste holdeplass er Hasle.",
+    "lines": [
+     "RUT:Line:28"
+    ]
+   },
+   {
+    "dataset": "RUT",
+    "id": "RUT:SituationNumber:2026-80062-69",
+    "severity": "normal",
+    "report_type": "general",
+    "progress": "open",
+    "start": "2026-12-24T00:00:00+01:00",
+    "end": "2027-01-03T23:59:00+01:00",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "lines": [
+     "RUT:Line:500"
+    ]
+   },
+   {
+    "dataset": "RUT",
+    "id": "RUT:SituationNumber:2026-80079-1",
+    "severity": "normal",
+    "report_type": "general",
+    "progress": "open",
+    "start": "2026-12-24T00:00:00+01:00",
+    "end": "2027-01-03T23:59:00+01:00",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "lines": [
+     "RUT:Line:4"
+    ]
+   },
+   {
+    "dataset": "RUT",
+    "id": "RUT:SituationNumber:2026-77101-1",
+    "severity": "normal",
+    "report_type": "incident",
+    "progress": "open",
+    "start": "2026-10-12T00:00:00+02:00",
+    "end": "2027-01-29T23:59:00+01:00",
+    "summary": "Omkjøring på linje 3575",
+    "description": "Stopper ikke på holdeplass: Gamle Eltonveg, Gutugropa, Hagamoen, Haugerud, Korslund, Låvegghellinga og Slemdal.",
+    "lines": [
+     "RUT:Line:3575"
+    ]
+   },
+   {
+    "dataset": "RUT",
+    "id": "RUT:SituationNumber:2026-80062-13",
+    "severity": "normal",
+    "report_type": "general",
+    "progress": "open",
+    "start": "2026-12-24T00:00:00+01:00",
+    "end": "2027-01-03T23:59:00+01:00",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "lines": [
+     "RUT:Line:54"
+    ]
+   },
+   {
+    "dataset": "RUT",
+    "id": "RUT:SituationNumber:2026-80062-6",
+    "severity": "normal",
+    "report_type": "general",
+    "progress": "open",
+    "start": "2026-12-24T00:00:00+01:00",
+    "end": "2027-01-03T23:59:00+01:00",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "lines": [
+     "RUT:Line:28"
+    ]
+   },
+   {
+    "dataset": "RUT",
+    "id": "RUT:SituationNumber:2026-80079-8",
+    "severity": "normal",
+    "report_type": "general",
+    "progress": "open",
+    "start": "2026-12-24T00:00:00+01:00",
+    "end": "2027-01-03T23:59:00+01:00",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "lines": [
+     "RUT:Line:15"
+    ]
+   },
+   {
+    "dataset": "RUT",
+    "id": "RUT:SituationNumber:2026-77124-1",
+    "severity": "normal",
+    "report_type": "incident",
+    "progress": "open",
+    "start": "2026-08-06T10:00:00+02:00",
+    "end": "2026-12-31T23:59:00+01:00",
+    "summary": "Avstigning med rullestol på Frognerseteren stasjon",
+    "description": "Ved ankomst Frognerseteren kan forflytningshemmede bli med toget videre når det kjører inn for å vende. Plattform mot sentrum er bedre egnet for avstigning med rullestol.",
+    "lines": []
+   },
+   {
+    "dataset": "RUT",
+    "id": "RUT:SituationNumber:2026-77115-2",
+    "severity": "normal",
+    "report_type": "general",
+    "progress": "open",
+    "start": "2026-11-24T16:43:00+01:00",
+    "end": "2027-04-30T00:00:00+02:00",
+    "summary": "Holdeplassene Tinghuset, Stortorvet, Lakkegata skole og Ekebergparken egner seg ikke for rullestolbrukere.",
+    "description": "Benytt andre holdeplasser for av- og påstigning. Gjelder i begge retninger.",
+    "lines": [
+     "RUT:Line:18"
+    ]
+   },
+   {
+    "dataset": "RUT",
+    "id": "RUT:SituationNumber:2026-80062-58",
+    "severity": "normal",
+    "report_type": "general",
+    "progress": "open",
+    "start": "2026-12-24T00:00:00+01:00",
+    "end": "2027-01-03T23:59:00+01:00",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "lines": [
+     "RUT:Line:441"
+    ]
+   },
+   {
+    "dataset": "RUT",
+    "id": "RUT:SituationNumber:2026-80079-5",
+    "severity": "normal",
+    "report_type": "general",
+    "progress": "open",
+    "start": "2026-12-24T00:00:00+01:00",
+    "end": "2027-01-03T23:59:00+01:00",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "lines": [
+     "RUT:Line:3"
+    ]
+   },
+   {
+    "dataset": "RUT",
+    "id": "RUT:SituationNumber:2026-80062-15",
+    "severity": "normal",
+    "report_type": "general",
+    "progress": "open",
+    "start": "2026-12-24T00:00:00+01:00",
+    "end": "2027-01-03T23:59:00+01:00",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "lines": [
+     "RUT:Line:65"
+    ]
+   },
+   {
+    "dataset": "RUT",
+    "id": "RUT:SituationNumber:2026-80092-4",
+    "severity": "normal",
+    "report_type": "general",
+    "progress": "open",
+    "start": "2026-12-28T00:00:00+01:00",
+    "end": "2027-01-11T23:59:00+01:00",
+    "summary": "Fra 3. januar: Buss 74 får justering av avgangstid",
+    "description": "Sjekk ruteplanlegger for detaljer.",
+    "lines": [
+     "RUT:Line:74"
+    ]
+   },
+   {
+    "dataset": "RUT",
+    "id": "RUT:SituationNumber:2026-80062-41",
+    "severity": "normal",
+    "report_type": "general",
+    "progress": "open",
+    "start": "2026-12-24T00:00:00+01:00",
+    "end": "2027-01-03T23:59:00+01:00",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "lines": [
+     "RUT:Line:280"
+    ]
+   },
+   {
+    "dataset": "RUT",
+    "id": "RUT:SituationNumber:2026-77138-2",
+    "severity": "normal",
+    "report_type": "incident",
+    "progress": "open",
+    "start": "2026-07-06T09:00:00+02:00",
+    "end": "2028-04-30T23:59:00+02:00",
+    "summary": "Holdeplass Stabekk stasjon i retning mot Bekkestua er flyttet ca. 50 meter bakover",
+    "description": "Dette skyldes anleggsarbeid i området.",
+    "lines": [
+     "RUT:Line:150"
+    ]
+   },
+   {
+    "dataset": "RUT",
+    "id": "RUT:SituationNumber:2026-80062-76",
+    "severity": "normal",
+    "report_type": "general",
+    "progress": "open",
+    "start": "2026-12-24T00:00:00+01:00",
+    "end": "2027-01-03T23:59:00+01:00",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "lines": [
+     "RUT:Line:550"
+    ]
+   },
+   {
+    "dataset": "RUT",
+    "id": "RUT:SituationNumber:2026-80062-4",
+    "severity": "normal",
+    "report_type": "general",
+    "progress": "open",
+    "start": "2026-12-24T00:00:00+01:00",
+    "end": "2027-01-03T23:59:00+01:00",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "lines": [
+     "RUT:Line:24"
+    ]
+   },
+   {
+    "dataset": "RUT",
+    "id": "RUT:SituationNumber:2026-80062-25",
+    "severity": "normal",
+    "report_type": "general",
+    "progress": "open",
+    "start": "2026-12-24T00:00:00+01:00",
+    "end": "2027-01-03T23:59:00+01:00",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "lines": [
+     "RUT:Line:150"
+    ]
+   },
+   {
+    "dataset": "RUT",
+    "id": "RUT:SituationNumber:2026-80062-17",
+    "severity": "normal",
+    "report_type": "general",
+    "progress": "open",
+    "start": "2026-12-24T00:00:00+01:00",
+    "end": "2027-01-03T23:59:00+01:00",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "lines": [
+     "RUT:Line:71"
+    ]
+   },
+   {
+    "dataset": "RUT",
+    "id": "RUT:SituationNumber:2026-80062-33",
+    "severity": "normal",
+    "report_type": "general",
+    "progress": "open",
+    "start": "2026-12-24T00:00:00+01:00",
+    "end": "2027-01-03T23:59:00+01:00",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "lines": [
+     "RUT:Line:245"
+    ]
+   },
+   {
+    "dataset": "RUT",
+    "id": "RUT:SituationNumber:2026-80079-11",
+    "severity": "normal",
+    "report_type": "general",
+    "progress": "open",
+    "start": "2026-12-24T00:00:00+01:00",
+    "end": "2027-01-03T23:59:00+01:00",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "lines": [
+     "RUT:Line:19"
+    ]
+   },
+   {
+    "dataset": "RUT",
+    "id": "RUT:SituationNumber:2026-80062-51",
+    "severity": "normal",
+    "report_type": "general",
+    "progress": "open",
+    "start": "2026-12-24T00:00:00+01:00",
+    "end": "2027-01-03T23:59:00+01:00",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "lines": [
+     "RUT:Line:2400"
+    ]
+   },
+   {
+    "dataset": "RUT",
+    "id": "RUT:SituationNumber:2026-80062-68",
+    "severity": "normal",
+    "report_type": "general",
+    "progress": "open",
+    "start": "2026-12-24T00:00:00+01:00",
+    "end": "2027-01-03T23:59:00+01:00",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "lines": [
+     "RUT:Line:460"
+    ]
+   },
+   {
+    "dataset": "RUT",
+    "id": "RUT:SituationNumber:2026-80062-35",
+    "severity": "normal",
+    "report_type": "general",
+    "progress": "open",
+    "start": "2026-12-24T00:00:00+01:00",
+    "end": "2027-01-03T23:59:00+01:00",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "lines": [
+     "RUT:Line:2250"
+    ]
+   },
+   {
+    "dataset": "RUT",
+    "id": "RUT:SituationNumber:2026-80062-48",
+    "severity": "normal",
+    "report_type": "general",
+    "progress": "open",
+    "start": "2026-12-24T00:00:00+01:00",
+    "end": "2027-01-03T23:59:00+01:00",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "lines": [
+     "RUT:Line:375"
+    ]
+   },
+   {
+    "dataset": "RUT",
+    "id": "RUT:SituationNumber:2026-80062-8",
+    "severity": "normal",
+    "report_type": "general",
+    "progress": "open",
+    "start": "2026-12-24T00:00:00+01:00",
+    "end": "2027-01-03T23:59:00+01:00",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "lines": [
+     "RUT:Line:2031"
+    ]
+   },
+   {
+    "dataset": "RUT",
+    "id": "RUT:SituationNumber:2026-80062-82",
+    "severity": "normal",
+    "report_type": "general",
+    "progress": "open",
+    "start": "2026-12-24T00:00:00+01:00",
+    "end": "2027-01-03T23:59:00+01:00",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "lines": [
+     "RUT:Line:575"
+    ]
+   },
+   {
+    "dataset": "RUT",
+    "id": "RUT:SituationNumber:2026-80062-78",
+    "severity": "normal",
+    "report_type": "general",
+    "progress": "open",
+    "start": "2026-12-24T00:00:00+01:00",
+    "end": "2027-01-03T23:59:00+01:00",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "lines": [
+     "RUT:Line:561"
+    ]
+   },
+   {
+    "dataset": "RUT",
+    "id": "RUT:SituationNumber:2026-80062-2",
+    "severity": "normal",
+    "report_type": "general",
+    "progress": "open",
+    "start": "2026-12-24T00:00:00+01:00",
+    "end": "2027-01-03T23:59:00+01:00",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "lines": [
+     "RUT:Line:21"
+    ]
+   },
+   {
+    "dataset": "RUT",
+    "id": "RUT:SituationNumber:2026-80079-3",
+    "severity": "normal",
+    "report_type": "general",
+    "progress": "open",
+    "start": "2026-12-24T00:00:00+01:00",
+    "end": "2027-01-03T23:59:00+01:00",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "lines": [
+     "RUT:Line:1"
+    ]
+   },
+   {
+    "dataset": "RUT",
+    "id": "RUT:SituationNumber:2026-78855-2",
+    "severity": "normal",
+    "report_type": "incident",
+    "progress": "open",
+    "start": "2026-12-10T22:00:00+01:00",
+    "end": "2026-12-11T06:00:00+01:00",
+    "summary": "Buss 505 stopper ikke på Svartskogtoppen i retning mot Drøbak",
+    "description": "Dette skyldes veiarbeid som fører til at bussen har omkjøring via Gamle Mossevei mellom Fiskevollen og Tusenfryd.",
+    "lines": [
+     "RUT:Line:505"
+    ]
+   },
+   {
+    "dataset": "RUT",
+    "id": "RUT:SituationNumber:2026-80062-19",
+    "severity": "normal",
+    "report_type": "general",
+    "progress": "open",
+    "start": "2026-12-24T00:00:00+01:00",
+    "end": "2027-01-03T23:59:00+01:00",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "lines": [
+     "RUT:Line:83"
+    ]
+   },
+   {
+    "dataset": "RUT",
+    "id": "RUT:SituationNumber:2026-80062-10",
+    "severity": "normal",
+    "report_type": "general",
+    "progress": "open",
+    "start": "2026-12-24T00:00:00+01:00",
+    "end": "2027-01-03T23:59:00+01:00",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "lines": [
+     "RUT:Line:37"
+    ]
+   },
+   {
+    "dataset": "RUT",
+    "id": "RUT:SituationNumber:2026-80062-23",
+    "severity": "normal",
+    "report_type": "general",
+    "progress": "open",
+    "start": "2026-12-24T00:00:00+01:00",
+    "end": "2027-01-03T23:59:00+01:00",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "lines": [
+     "RUT:Line:2840"
+    ]
+   },
+   {
+    "dataset": "RUT",
+    "id": "RUT:SituationNumber:2026-80062-53",
+    "severity": "normal",
+    "report_type": "general",
+    "progress": "open",
+    "start": "2026-12-24T00:00:00+01:00",
+    "end": "2027-01-03T23:59:00+01:00",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "lines": [
+     "RUT:Line:410"
+    ]
+   },
+   {
+    "dataset": "RUT",
+    "id": "RUT:SituationNumber:2026-80062-66",
+    "severity": "normal",
+    "report_type": "general",
+    "progress": "open",
+    "start": "2026-12-24T00:00:00+01:00",
+    "end": "2027-01-03T23:59:00+01:00",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "lines": [
+     "RUT:Line:453"
+    ]
+   },
+   {
+    "dataset": "RUT",
+    "id": "RUT:SituationNumber:SM-a1a6edf9f0474c67b5d2db1d66fb668c",
+    "severity": "normal",
+    "report_type": "incident",
+    "progress": "open",
+    "start": "2026-12-27T01:25:00+01:00",
+    "end": "2026-12-27T02:23:00+01:00",
+    "summary": "Avgangen stopper ikke fra Oslo bussterminal til Rosenhoff",
+    "description": "Avgangen fra Oslo bussterminal kl. 01:25 i retning Hellerudhaugen stopper ikke fra og med Oslo bussterminal kl. 01:25 til og med Rosenhoff kl. 01:35. Dette skyldes driftsmessige forhold.",
+    "lines": []
+   },
+   {
+    "dataset": "RUT",
+    "id": "RUT:SituationNumber:2026-80079-9",
+    "severity": "normal",
+    "report_type": "general",
+    "progress": "open",
+    "start": "2026-12-24T00:00:00+01:00",
+    "end": "2027-01-03T23:59:00+01:00",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "lines": [
+     "RUT:Line:17"
+    ]
+   },
+   {
+    "dataset": "RUT",
+    "id": "RUT:SituationNumber:2026-80062-63",
+    "severity": "normal",
+    "report_type": "general",
+    "progress": "open",
+    "start": "2026-12-24T00:00:00+01:00",
+    "end": "2027-01-03T23:59:00+01:00",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "lines": [
+     "RUT:Line:450"
+    ]
+   },
+   {
+    "dataset": "RUT",
+    "id": "RUT:SituationNumber:2026-77123-2",
+    "severity": "normal",
+    "report_type": "incident",
+    "progress": "open",
+    "start": "2026-03-10T00:00:00+01:00",
+    "end": "2027-02-28T23:59:00+01:00",
+    "summary": "Linje 455 har omkjøring",
+    "description": "Holdeplass Sandnesvegen flyttes midlertidig ut i Eidsvegen. Gangavstand ca. 100 meter. Holdeplass Auli senter i retning mot Årnes flyttes til motsatt side av veien utenfor Kiwi (Samme holdeplass som bussene benytter i retning mot Rånåsfoss).",
+    "lines": [
+     "RUT:Line:455"
+    ]
+   },
+   {
+    "dataset": "RUT",
+    "id": "RUT:SituationNumber:SM-33ada0f09a304c879255b29fea826530",
+    "severity": "normal",
+    "report_type": "incident",
+    "progress": "open",
+    "start": "2026-12-27T03:25:00+01:00",
+    "end": "2026-12-27T04:23:00+01:00",
+    "summary": "Avgangen stopper ikke fra Dam til Hellerudhaugen",
+    "description": "Avgangen fra Oslo bussterminal kl. 03:25 i retning Hellerudhaugen stopper ikke fra og med Dam kl. 04:08 til og med Hellerudhaugen kl. 04:23. Dette skyldes manglende snøbrøyting.",
+    "lines": []
+   },
+   {
+    "dataset": "RUT",
+    "id": "RUT:SituationNumber:2026-80062-55",
+    "severity": "normal",
+    "report_type": "general",
+    "progress": "open",
+    "start": "2026-12-24T00:00:00+01:00",
+    "end": "2027-01-03T23:59:00+01:00",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "lines": [
+     "RUT:Line:425"
+    ]
+   },
+   {
+    "dataset": "RUT",
+    "id": "RUT:SituationNumber:2026-80062-20",
+    "severity": "normal",
+    "report_type": "general",
+    "progress": "open",
+    "start": "2026-12-24T00:00:00+01:00",
+    "end": "2027-01-03T23:59:00+01:00",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "lines": [
+     "RUT:Line:3110"
+    ]
+   },
+   {
+    "dataset": "RUT",
+    "id": "RUT:SituationNumber:2026-80062-72",
+    "severity": "normal",
+    "report_type": "general",
+    "progress": "open",
+    "start": "2026-12-24T00:00:00+01:00",
+    "end": "2027-01-03T23:59:00+01:00",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "lines": [
+     "RUT:Line:515"
+    ]
+   },
+   {
+    "dataset": "RUT",
+    "id": "RUT:SituationNumber:2026-80062-46",
+    "severity": "normal",
+    "report_type": "general",
+    "progress": "open",
+    "start": "2026-12-24T00:00:00+01:00",
+    "end": "2027-01-03T23:59:00+01:00",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "lines": [
+     "RUT:Line:370"
+    ]
+   },
+   {
+    "dataset": "RUT",
+    "id": "RUT:SituationNumber:2026-79517-1",
+    "severity": "normal",
+    "report_type": "incident",
+    "progress": "open",
+    "start": "2026-12-16T00:00:00+01:00",
+    "end": "2027-06-30T00:00:00+02:00",
+    "summary": "Buss 80E får Hausmanns bru som start- og endeholdeplass",
+    "description": "Bussene stopper ikke på Jernbanetorget, men starter og stopper på Hausmanns bru i Nylandsveien.",
+    "lines": [
+     "RUT:Line:80"
+    ]
+   },
+   {
+    "dataset": "RUT",
+    "id": "RUT:SituationNumber:2026-80062-38",
+    "severity": "normal",
+    "report_type": "general",
+    "progress": "open",
+    "start": "2026-12-24T00:00:00+01:00",
+    "end": "2027-01-03T23:59:00+01:00",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "lines": [
+     "RUT:Line:3250"
+    ]
+   },
+   {
+    "dataset": "RUT",
+    "id": "RUT:SituationNumber:2026-80062-29",
+    "severity": "normal",
+    "report_type": "general",
+    "progress": "open",
+    "start": "2026-12-24T00:00:00+01:00",
+    "end": "2027-01-03T23:59:00+01:00",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "lines": [
+     "RUT:Line:1210"
+    ]
+   },
+   {
+    "dataset": "RUT",
+    "id": "RUT:SituationNumber:2026-80062-12",
+    "severity": "normal",
+    "report_type": "general",
+    "progress": "open",
+    "start": "2026-12-24T00:00:00+01:00",
+    "end": "2027-01-03T23:59:00+01:00",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "lines": [
+     "RUT:Line:51"
+    ]
+   },
+   {
+    "dataset": "RUT",
+    "id": "RUT:SituationNumber:2026-80079-7",
+    "severity": "normal",
+    "report_type": "general",
+    "progress": "open",
+    "start": "2026-12-24T00:00:00+01:00",
+    "end": "2027-01-03T23:59:00+01:00",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "lines": [
+     "RUT:Line:13"
+    ]
+   },
+   {
+    "dataset": "RUT",
+    "id": "RUT:SituationNumber:2026-77127-3",
+    "severity": "normal",
+    "report_type": "incident",
+    "progress": "open",
+    "start": "2026-06-29T04:00:00+02:00",
+    "end": "2027-07-12T02:00:00+02:00",
+    "summary": "Holdeplass Haslevangen i retning mot Oslo sentrum er midlertidig lagt ned.",
+    "description": "Dette skyldes et større byggearbeid i området. Nærmeste holdeplass er Hasle.",
+    "lines": [
+     "RUT:Line:60"
+    ]
+   },
+   {
+    "dataset": "RUT",
+    "id": "RUT:SituationNumber:2026-80062-7",
+    "severity": "normal",
+    "report_type": "general",
+    "progress": "open",
+    "start": "2026-12-24T00:00:00+01:00",
+    "end": "2027-01-03T23:59:00+01:00",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "lines": [
+     "RUT:Line:30"
+    ]
+   },
+   {
+    "dataset": "RUT",
+    "id": "RUT:SituationNumber:2026-77115-3",
+    "severity": "normal",
+    "report_type": "general",
+    "progress": "open",
+    "start": "2026-11-24T16:43:00+01:00",
+    "end": "2027-04-30T00:00:00+02:00",
+    "summary": "Holdeplassene Tinghuset, Stortorvet og Ekebergparken egner seg ikke for rullestolbrukere.",
+    "description": "Benytt andre holdeplasser for av- og påstigning. Gjelder i begge retninger.",
+    "lines": [
+     "RUT:Line:19"
+    ]
+   },
+   {
+    "dataset": "RUT",
+    "id": "RUT:SituationNumber:2026-80062-80",
+    "severity": "normal",
+    "report_type": "general",
+    "progress": "open",
+    "start": "2026-12-24T00:00:00+01:00",
+    "end": "2027-01-03T23:59:00+01:00",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "lines": [
+     "RUT:Line:2565"
+    ]
+   },
+   {
+    "dataset": "RUT",
+    "id": "RUT:SituationNumber:2026-80062-31",
+    "severity": "normal",
+    "report_type": "general",
+    "progress": "open",
+    "start": "2026-12-24T00:00:00+01:00",
+    "end": "2027-01-03T23:59:00+01:00",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "lines": [
+     "RUT:Line:230"
+    ]
+   },
+   {
+    "dataset": "RUT",
+    "id": "RUT:SituationNumber:2026-80062-74",
+    "severity": "normal",
+    "report_type": "general",
+    "progress": "open",
+    "start": "2026-12-24T00:00:00+01:00",
+    "end": "2027-01-03T23:59:00+01:00",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "lines": [
+     "RUT:Line:530"
+    ]
+   },
+   {
+    "dataset": "RUT",
+    "id": "RUT:SituationNumber:2026-80079-13",
+    "severity": "normal",
+    "report_type": "general",
+    "progress": "open",
+    "start": "2026-12-24T00:00:00+01:00",
+    "end": "2027-01-03T23:59:00+01:00",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "lines": [
+     "RUT:Line:3811"
+    ]
+   },
+   {
+    "dataset": "RUT",
+    "id": "RUT:SituationNumber:2026-80062-61",
+    "severity": "normal",
+    "report_type": "general",
+    "progress": "open",
+    "start": "2026-12-24T00:00:00+01:00",
+    "end": "2027-01-03T23:59:00+01:00",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "lines": [
+     "RUT:Line:445"
+    ]
+   },
+   {
+    "dataset": "RUT",
+    "id": "RUT:SituationNumber:2026-80105-1",
+    "severity": "normal",
+    "report_type": "general",
+    "progress": "open",
+    "start": "2026-12-21T00:00:59+01:00",
+    "end": "2027-04-11T23:59:00+02:00",
+    "summary": "Fra 25. desember: Buss 41 kjører via Wyllerløypa og får justering av avgangstid",
+    "description": "Sjekk reiseplanlegger for detaljer.",
+    "lines": [
+     "RUT:Line:41"
+    ]
+   },
+   {
+    "dataset": "RUT",
+    "id": "RUT:SituationNumber:2026-80062-44",
+    "severity": "normal",
+    "report_type": "general",
+    "progress": "open",
+    "start": "2026-12-24T00:00:00+01:00",
+    "end": "2027-01-03T23:59:00+01:00",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "lines": [
+     "RUT:Line:321"
+    ]
+   },
+   {
+    "dataset": "RUT",
+    "id": "RUT:SituationNumber:2026-77138-3",
+    "severity": "normal",
+    "report_type": "incident",
+    "progress": "open",
+    "start": "2026-07-06T09:00:00+02:00",
+    "end": "2028-04-30T23:59:00+02:00",
+    "summary": "Holdeplass Stabekk stasjon i retning mot Bekkestua er flyttet ca. 50 meter bakover.",
+    "description": "Dette skyldes anleggsarbeid i området.",
+    "lines": [
+     "RUT:Line:213"
+    ]
+   },
+   {
+    "dataset": "RUT",
+    "id": "RUT:SituationNumber:2026-77127-1",
+    "severity": "normal",
+    "report_type": "incident",
+    "progress": "open",
+    "start": "2026-06-29T04:00:00+02:00",
+    "end": "2027-07-12T02:00:00+02:00",
+    "summary": "Holdeplass Haslevangen i retning mot Oslo sentrum er midlertidig lagt ned.",
+    "description": "Dette skyldes et større byggearbeid i området. Nærmeste holdeplass er Hasle.",
+    "lines": [
+     "RUT:Line:3905"
+    ]
+   },
+   {
+    "dataset": "RUT",
+    "id": "RUT:SituationNumber:2026-80062-57",
+    "severity": "normal",
+    "report_type": "general",
+    "progress": "open",
+    "start": "2026-12-24T00:00:00+01:00",
+    "end": "2027-01-03T23:59:00+01:00",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "lines": [
+     "RUT:Line:440"
+    ]
+   },
+   {
+    "dataset": "RUT",
+    "id": "RUT:SituationNumber:2026-80062-14",
+    "severity": "normal",
+    "report_type": "general",
+    "progress": "open",
+    "start": "2026-12-24T00:00:00+01:00",
+    "end": "2027-01-03T23:59:00+01:00",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "lines": [
+     "RUT:Line:63"
+    ]
+   },
+   {
+    "dataset": "RUT",
+    "id": "RUT:SituationNumber:2026-80092-1",
+    "severity": "normal",
+    "report_type": "general",
+    "progress": "open",
+    "start": "2026-12-28T00:00:00+01:00",
+    "end": "2027-01-11T23:59:00+01:00",
+    "summary": "Fra 3. januar: Buss 56 får justering av avgangstid",
+    "description": "Sjekk reiseplanlegger for detaljer.",
+    "lines": [
+     "RUT:Line:56"
+    ]
+   },
+   {
+    "dataset": "RUT",
+    "id": "RUT:SituationNumber:2026-80062-27",
+    "severity": "normal",
+    "report_type": "general",
+    "progress": "open",
+    "start": "2026-12-24T00:00:00+01:00",
+    "end": "2027-01-03T23:59:00+01:00",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "lines": [
+     "RUT:Line:160"
+    ]
+   },
+   {
+    "dataset": "BNR",
+    "id": "BNR:SituationNumber:e7aa6837-d5d3-48cb-81f2-902780679149",
+    "severity": "undefined",
+    "report_type": "general",
+    "progress": "open",
+    "start": "2026-12-17T00:00:00+01:00",
+    "end": "2027-07-01T00:00:00+02:00",
+    "summary": "Stjørdal: Endring av parkeringsområde",
+    "description": "Fra 10. aug. til sommeren-27 flyttes parkeringsplassen til innkjøring fra Innherredsveien 65C. Det blir også 30 gratis plasser ved Byggmakker og 30-40 gratis plasser ved E6, innkjøring fra Wessels veg",
+    "lines": []
+   }
+  ],
+  "count": 133,
+  "by_dataset": {
+   "RUT": 132,
+   "BNR": 1
+  }
+ },
+ "signals": [
+  {
+   "category": "transport",
+   "level": 0,
+   "text": "Entur: 133 åpne avvik, ingen merket alvorlige",
+   "source": "entur",
+   "url": "https://developer.entur.org/",
+   "since": null,
+   "value": 133,
+   "level_name": "green"
+  }
+ ]
+}

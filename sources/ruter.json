@@ -1,0 +1,2054 @@
+{
+ "id": "ruter",
+ "name": "Ruter trafikkstatus",
+ "url": "https://ruter.no/trafikkstatus",
+ "category": "transport",
+ "ok": true,
+ "stale": false,
+ "fetched_at": "2026-12-26T07:39:29+00:00",
+ "last_success_at": "2026-12-26T07:39:29+00:00",
+ "error": "",
+ "license": "Vilkår ikke oppgitt; avklar med Ruter",
+ "data": {
+  "fetched_at_source": "2026-12-26T07:39:29.452Z",
+  "stale_after": "2026-12-26T07:40:29.655Z",
+  "situations": [
+   {
+    "id": "2026-78855-1",
+    "summary": "Buss 500N stopper ikke på Svartskogtoppen i retning mot Drøbak",
+    "description": "Dette skyldes veiarbeid som fører til at bussen har omkjøring via Gamle Mossevei mellom Fiskevollen og Tusenfryd.",
+    "report_type": "INCIDENT",
+    "lines": [
+     "500N"
+    ],
+    "modes": [
+     "bus"
+    ],
+    "stop_places": [
+     "Svartskogtoppen"
+    ],
+    "valid_from": "2026-12-26T21:00:00.000Z",
+    "valid_to": "2026-12-27T05:00:00.000Z",
+    "info_url": null
+   },
+   {
+    "id": "2026-78855-2",
+    "summary": "Buss 505 stopper ikke på Svartskogtoppen i retning mot Drøbak",
+    "description": "Dette skyldes veiarbeid som fører til at bussen har omkjøring via Gamle Mossevei mellom Fiskevollen og Tusenfryd.",
+    "report_type": "INCIDENT",
+    "lines": [
+     "505"
+    ],
+    "modes": [
+     "bus"
+    ],
+    "stop_places": [
+     "Svartskogtoppen",
+     "Tusenfryd",
+     "Vinterbro",
+     "Sjøskogen",
+     "Askehaug",
+     "Nesset",
+     "Bekk",
+     "Bekkstrand",
+     "Bekkevold",
+     "Bakker bru"
+    ],
+    "valid_from": "2026-12-26T21:00:00.000Z",
+    "valid_to": "2026-12-27T05:00:00.000Z",
+    "info_url": null
+   },
+   {
+    "id": "2026-80062-27",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "report_type": "GENERAL",
+    "lines": [
+     "160"
+    ],
+    "modes": [
+     "bus"
+    ],
+    "stop_places": [],
+    "valid_from": "2026-12-23T23:00:00.000Z",
+    "valid_to": "2027-01-03T22:59:00.000Z",
+    "info_url": null
+   },
+   {
+    "id": "2026-80062-28",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "report_type": "GENERAL",
+    "lines": [
+     "160E"
+    ],
+    "modes": [
+     "bus"
+    ],
+    "stop_places": [],
+    "valid_from": "2026-12-23T23:00:00.000Z",
+    "valid_to": "2027-01-03T22:59:00.000Z",
+    "info_url": null
+   },
+   {
+    "id": "2026-80062-29",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "report_type": "GENERAL",
+    "lines": [
+     "210A"
+    ],
+    "modes": [
+     "bus"
+    ],
+    "stop_places": [],
+    "valid_from": "2026-12-23T23:00:00.000Z",
+    "valid_to": "2027-01-03T22:59:00.000Z",
+    "info_url": null
+   },
+   {
+    "id": "2026-80062-3",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "report_type": "GENERAL",
+    "lines": [
+     "23"
+    ],
+    "modes": [
+     "bus"
+    ],
+    "stop_places": [],
+    "valid_from": "2026-12-23T23:00:00.000Z",
+    "valid_to": "2027-01-03T22:59:00.000Z",
+    "info_url": null
+   },
+   {
+    "id": "2026-80062-43",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "report_type": "GENERAL",
+    "lines": [
+     "300"
+    ],
+    "modes": [
+     "bus"
+    ],
+    "stop_places": [],
+    "valid_from": "2026-12-23T23:00:00.000Z",
+    "valid_to": "2027-01-03T22:59:00.000Z",
+    "info_url": null
+   },
+   {
+    "id": "2026-80062-62",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "report_type": "GENERAL",
+    "lines": [
+     "448"
+    ],
+    "modes": [
+     "bus"
+    ],
+    "stop_places": [],
+    "valid_from": "2026-12-23T23:00:00.000Z",
+    "valid_to": "2027-01-03T22:59:00.000Z",
+    "info_url": null
+   },
+   {
+    "id": "2026-80062-63",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "report_type": "GENERAL",
+    "lines": [
+     "450"
+    ],
+    "modes": [
+     "bus"
+    ],
+    "stop_places": [],
+    "valid_from": "2026-12-23T23:00:00.000Z",
+    "valid_to": "2027-01-03T22:59:00.000Z",
+    "info_url": null
+   },
+   {
+    "id": "2026-80062-64",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "report_type": "GENERAL",
+    "lines": [
+     "451"
+    ],
+    "modes": [
+     "bus"
+    ],
+    "stop_places": [],
+    "valid_from": "2026-12-23T23:00:00.000Z",
+    "valid_to": "2027-01-03T22:59:00.000Z",
+    "info_url": null
+   },
+   {
+    "id": "2026-80062-65",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "report_type": "GENERAL",
+    "lines": [
+     "452"
+    ],
+    "modes": [
+     "bus"
+    ],
+    "stop_places": [],
+    "valid_from": "2026-12-23T23:00:00.000Z",
+    "valid_to": "2027-01-03T22:59:00.000Z",
+    "info_url": null
+   },
+   {
+    "id": "2026-80062-67",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "report_type": "GENERAL",
+    "lines": [
+     "455"
+    ],
+    "modes": [
+     "bus"
+    ],
+    "stop_places": [],
+    "valid_from": "2026-12-23T23:00:00.000Z",
+    "valid_to": "2027-01-03T22:59:00.000Z",
+    "info_url": null
+   },
+   {
+    "id": "2026-80062-78",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "report_type": "GENERAL",
+    "lines": [
+     "561"
+    ],
+    "modes": [
+     "bus"
+    ],
+    "stop_places": [],
+    "valid_from": "2026-12-23T23:00:00.000Z",
+    "valid_to": "2027-01-03T22:59:00.000Z",
+    "info_url": null
+   },
+   {
+    "id": "2026-80062-79",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "report_type": "GENERAL",
+    "lines": [
+     "565"
+    ],
+    "modes": [
+     "bus"
+    ],
+    "stop_places": [],
+    "valid_from": "2026-12-23T23:00:00.000Z",
+    "valid_to": "2027-01-03T22:59:00.000Z",
+    "info_url": null
+   },
+   {
+    "id": "2026-80062-8",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "report_type": "GENERAL",
+    "lines": [
+     "31E"
+    ],
+    "modes": [
+     "bus"
+    ],
+    "stop_places": [],
+    "valid_from": "2026-12-23T23:00:00.000Z",
+    "valid_to": "2027-01-03T22:59:00.000Z",
+    "info_url": null
+   },
+   {
+    "id": "2026-80062-80",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "report_type": "GENERAL",
+    "lines": [
+     "565E"
+    ],
+    "modes": [
+     "bus"
+    ],
+    "stop_places": [],
+    "valid_from": "2026-12-23T23:00:00.000Z",
+    "valid_to": "2027-01-03T22:59:00.000Z",
+    "info_url": null
+   },
+   {
+    "id": "2026-80062-81",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "report_type": "GENERAL",
+    "lines": [
+     "570"
+    ],
+    "modes": [
+     "bus"
+    ],
+    "stop_places": [],
+    "valid_from": "2026-12-23T23:00:00.000Z",
+    "valid_to": "2027-01-03T22:59:00.000Z",
+    "info_url": null
+   },
+   {
+    "id": "2026-80062-82",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "report_type": "GENERAL",
+    "lines": [
+     "575"
+    ],
+    "modes": [
+     "bus"
+    ],
+    "stop_places": [],
+    "valid_from": "2026-12-23T23:00:00.000Z",
+    "valid_to": "2027-01-03T22:59:00.000Z",
+    "info_url": null
+   },
+   {
+    "id": "2026-80062-83",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "report_type": "GENERAL",
+    "lines": [
+     "576"
+    ],
+    "modes": [
+     "bus"
+    ],
+    "stop_places": [],
+    "valid_from": "2026-12-23T23:00:00.000Z",
+    "valid_to": "2027-01-03T22:59:00.000Z",
+    "info_url": null
+   },
+   {
+    "id": "2026-80062-9",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "report_type": "GENERAL",
+    "lines": [
+     "34"
+    ],
+    "modes": [
+     "bus"
+    ],
+    "stop_places": [],
+    "valid_from": "2026-12-23T23:00:00.000Z",
+    "valid_to": "2027-01-03T22:59:00.000Z",
+    "info_url": null
+   },
+   {
+    "id": "2026-80062-49",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "report_type": "GENERAL",
+    "lines": [
+     "390E"
+    ],
+    "modes": [
+     "bus"
+    ],
+    "stop_places": [],
+    "valid_from": "2026-12-23T23:00:00.000Z",
+    "valid_to": "2027-01-03T22:59:00.000Z",
+    "info_url": null
+   },
+   {
+    "id": "2026-80062-10",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "report_type": "GENERAL",
+    "lines": [
+     "37"
+    ],
+    "modes": [
+     "bus"
+    ],
+    "stop_places": [],
+    "valid_from": "2026-12-23T23:00:00.000Z",
+    "valid_to": "2027-01-03T22:59:00.000Z",
+    "info_url": null
+   },
+   {
+    "id": "2026-80062-52",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "report_type": "GENERAL",
+    "lines": [
+     "405"
+    ],
+    "modes": [
+     "bus"
+    ],
+    "stop_places": [],
+    "valid_from": "2026-12-23T23:00:00.000Z",
+    "valid_to": "2027-01-03T22:59:00.000Z",
+    "info_url": null
+   },
+   {
+    "id": "2026-80062-53",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "report_type": "GENERAL",
+    "lines": [
+     "410"
+    ],
+    "modes": [
+     "bus"
+    ],
+    "stop_places": [],
+    "valid_from": "2026-12-23T23:00:00.000Z",
+    "valid_to": "2027-01-03T22:59:00.000Z",
+    "info_url": null
+   },
+   {
+    "id": "2026-80062-54",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "report_type": "GENERAL",
+    "lines": [
+     "420"
+    ],
+    "modes": [
+     "bus"
+    ],
+    "stop_places": [],
+    "valid_from": "2026-12-23T23:00:00.000Z",
+    "valid_to": "2027-01-03T22:59:00.000Z",
+    "info_url": null
+   },
+   {
+    "id": "2026-80062-55",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "report_type": "GENERAL",
+    "lines": [
+     "425"
+    ],
+    "modes": [
+     "bus"
+    ],
+    "stop_places": [],
+    "valid_from": "2026-12-23T23:00:00.000Z",
+    "valid_to": "2027-01-03T22:59:00.000Z",
+    "info_url": null
+   },
+   {
+    "id": "2026-80062-56",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "report_type": "GENERAL",
+    "lines": [
+     "430"
+    ],
+    "modes": [
+     "bus"
+    ],
+    "stop_places": [],
+    "valid_from": "2026-12-23T23:00:00.000Z",
+    "valid_to": "2027-01-03T22:59:00.000Z",
+    "info_url": null
+   },
+   {
+    "id": "2026-80062-57",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "report_type": "GENERAL",
+    "lines": [
+     "440"
+    ],
+    "modes": [
+     "bus"
+    ],
+    "stop_places": [],
+    "valid_from": "2026-12-23T23:00:00.000Z",
+    "valid_to": "2027-01-03T22:59:00.000Z",
+    "info_url": null
+   },
+   {
+    "id": "2026-80062-58",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "report_type": "GENERAL",
+    "lines": [
+     "441"
+    ],
+    "modes": [
+     "bus"
+    ],
+    "stop_places": [],
+    "valid_from": "2026-12-23T23:00:00.000Z",
+    "valid_to": "2027-01-03T22:59:00.000Z",
+    "info_url": null
+   },
+   {
+    "id": "2026-80062-59",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "report_type": "GENERAL",
+    "lines": [
+     "442"
+    ],
+    "modes": [
+     "bus"
+    ],
+    "stop_places": [],
+    "valid_from": "2026-12-23T23:00:00.000Z",
+    "valid_to": "2027-01-03T22:59:00.000Z",
+    "info_url": null
+   },
+   {
+    "id": "2026-80062-6",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "report_type": "GENERAL",
+    "lines": [
+     "28"
+    ],
+    "modes": [
+     "bus"
+    ],
+    "stop_places": [],
+    "valid_from": "2026-12-23T23:00:00.000Z",
+    "valid_to": "2027-01-03T22:59:00.000Z",
+    "info_url": null
+   },
+   {
+    "id": "2026-80062-60",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "report_type": "GENERAL",
+    "lines": [
+     "443"
+    ],
+    "modes": [
+     "bus"
+    ],
+    "stop_places": [],
+    "valid_from": "2026-12-23T23:00:00.000Z",
+    "valid_to": "2027-01-03T22:59:00.000Z",
+    "info_url": null
+   },
+   {
+    "id": "2026-80062-61",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "report_type": "GENERAL",
+    "lines": [
+     "445"
+    ],
+    "modes": [
+     "bus"
+    ],
+    "stop_places": [],
+    "valid_from": "2026-12-23T23:00:00.000Z",
+    "valid_to": "2027-01-03T22:59:00.000Z",
+    "info_url": null
+   },
+   {
+    "id": "2026-80062-66",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "report_type": "GENERAL",
+    "lines": [
+     "453"
+    ],
+    "modes": [
+     "bus"
+    ],
+    "stop_places": [],
+    "valid_from": "2026-12-23T23:00:00.000Z",
+    "valid_to": "2027-01-03T22:59:00.000Z",
+    "info_url": null
+   },
+   {
+    "id": "2026-80062-68",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "report_type": "GENERAL",
+    "lines": [
+     "460"
+    ],
+    "modes": [
+     "bus"
+    ],
+    "stop_places": [],
+    "valid_from": "2026-12-23T23:00:00.000Z",
+    "valid_to": "2027-01-03T22:59:00.000Z",
+    "info_url": null
+   },
+   {
+    "id": "2026-80062-69",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "report_type": "GENERAL",
+    "lines": [
+     "500"
+    ],
+    "modes": [
+     "bus"
+    ],
+    "stop_places": [],
+    "valid_from": "2026-12-23T23:00:00.000Z",
+    "valid_to": "2027-01-03T22:59:00.000Z",
+    "info_url": null
+   },
+   {
+    "id": "2026-80062-7",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "report_type": "GENERAL",
+    "lines": [
+     "30"
+    ],
+    "modes": [
+     "bus"
+    ],
+    "stop_places": [],
+    "valid_from": "2026-12-23T23:00:00.000Z",
+    "valid_to": "2027-01-03T22:59:00.000Z",
+    "info_url": null
+   },
+   {
+    "id": "2026-80062-70",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "report_type": "GENERAL",
+    "lines": [
+     "505"
+    ],
+    "modes": [
+     "bus"
+    ],
+    "stop_places": [],
+    "valid_from": "2026-12-23T23:00:00.000Z",
+    "valid_to": "2027-01-03T22:59:00.000Z",
+    "info_url": null
+   },
+   {
+    "id": "2026-80062-71",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "report_type": "GENERAL",
+    "lines": [
+     "510"
+    ],
+    "modes": [
+     "bus"
+    ],
+    "stop_places": [],
+    "valid_from": "2026-12-23T23:00:00.000Z",
+    "valid_to": "2027-01-03T22:59:00.000Z",
+    "info_url": null
+   },
+   {
+    "id": "2026-80062-72",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "report_type": "GENERAL",
+    "lines": [
+     "515"
+    ],
+    "modes": [
+     "bus"
+    ],
+    "stop_places": [],
+    "valid_from": "2026-12-23T23:00:00.000Z",
+    "valid_to": "2027-01-03T22:59:00.000Z",
+    "info_url": null
+   },
+   {
+    "id": "2026-80062-73",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "report_type": "GENERAL",
+    "lines": [
+     "521"
+    ],
+    "modes": [
+     "bus"
+    ],
+    "stop_places": [],
+    "valid_from": "2026-12-23T23:00:00.000Z",
+    "valid_to": "2027-01-03T22:59:00.000Z",
+    "info_url": null
+   },
+   {
+    "id": "2026-80062-74",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "report_type": "GENERAL",
+    "lines": [
+     "530"
+    ],
+    "modes": [
+     "bus"
+    ],
+    "stop_places": [],
+    "valid_from": "2026-12-23T23:00:00.000Z",
+    "valid_to": "2027-01-03T22:59:00.000Z",
+    "info_url": null
+   },
+   {
+    "id": "2026-80062-75",
+    "summary": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "report_type": "GENERAL",
+    "lines": [
+     "533"
+    ],
+    "modes": [
+     "bus"
+    ],
+    "stop_places": [],
+    "valid_from": "2026-12-23T23:00:00.000Z",
+    "valid_to": "2027-01-03T22:59:00.000Z",
+    "info_url": null
+   },
+   {
+    "id": "2026-80062-76",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "report_type": "GENERAL",
+    "lines": [
+     "550"
+    ],
+    "modes": [
+     "bus"
+    ],
+    "stop_places": [],
+    "valid_from": "2026-12-23T23:00:00.000Z",
+    "valid_to": "2027-01-03T22:59:00.000Z",
+    "info_url": null
+   },
+   {
+    "id": "2026-80062-77",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "report_type": "GENERAL",
+    "lines": [
+     "560"
+    ],
+    "modes": [
+     "bus"
+    ],
+    "stop_places": [],
+    "valid_from": "2026-12-23T23:00:00.000Z",
+    "valid_to": "2027-01-03T22:59:00.000Z",
+    "info_url": null
+   },
+   {
+    "id": "2026-80079-1",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "report_type": "GENERAL",
+    "lines": [
+     "4"
+    ],
+    "modes": [
+     "metro"
+    ],
+    "stop_places": [],
+    "valid_from": "2026-12-23T23:00:00.000Z",
+    "valid_to": "2027-01-03T22:59:00.000Z",
+    "info_url": null
+   },
+   {
+    "id": "2026-80079-10",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "report_type": "GENERAL",
+    "lines": [
+     "18"
+    ],
+    "modes": [
+     "tram"
+    ],
+    "stop_places": [],
+    "valid_from": "2026-12-23T23:00:00.000Z",
+    "valid_to": "2027-01-03T22:59:00.000Z",
+    "info_url": null
+   },
+   {
+    "id": "2026-80079-11",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "report_type": "GENERAL",
+    "lines": [
+     "19"
+    ],
+    "modes": [
+     "tram"
+    ],
+    "stop_places": [],
+    "valid_from": "2026-12-23T23:00:00.000Z",
+    "valid_to": "2027-01-03T22:59:00.000Z",
+    "info_url": null
+   },
+   {
+    "id": "2026-80079-12",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "report_type": "GENERAL",
+    "lines": [
+     "B10"
+    ],
+    "modes": [
+     "water"
+    ],
+    "stop_places": [],
+    "valid_from": "2026-12-23T23:00:00.000Z",
+    "valid_to": "2027-01-03T22:59:00.000Z",
+    "info_url": null
+   },
+   {
+    "id": "2026-80079-13",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "report_type": "GENERAL",
+    "lines": [
+     "B11"
+    ],
+    "modes": [
+     "water"
+    ],
+    "stop_places": [],
+    "valid_from": "2026-12-23T23:00:00.000Z",
+    "valid_to": "2027-01-03T22:59:00.000Z",
+    "info_url": null
+   },
+   {
+    "id": "2026-80079-2",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "report_type": "GENERAL",
+    "lines": [
+     "5"
+    ],
+    "modes": [
+     "metro"
+    ],
+    "stop_places": [],
+    "valid_from": "2026-12-23T23:00:00.000Z",
+    "valid_to": "2027-01-03T22:59:00.000Z",
+    "info_url": null
+   },
+   {
+    "id": "2026-80079-3",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "report_type": "GENERAL",
+    "lines": [
+     "1"
+    ],
+    "modes": [
+     "metro"
+    ],
+    "stop_places": [],
+    "valid_from": "2026-12-23T23:00:00.000Z",
+    "valid_to": "2027-01-03T22:59:00.000Z",
+    "info_url": null
+   },
+   {
+    "id": "2026-80079-4",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "report_type": "GENERAL",
+    "lines": [
+     "2"
+    ],
+    "modes": [
+     "metro"
+    ],
+    "stop_places": [],
+    "valid_from": "2026-12-23T23:00:00.000Z",
+    "valid_to": "2027-01-03T22:59:00.000Z",
+    "info_url": null
+   },
+   {
+    "id": "2026-80079-5",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "report_type": "GENERAL",
+    "lines": [
+     "3"
+    ],
+    "modes": [
+     "metro"
+    ],
+    "stop_places": [],
+    "valid_from": "2026-12-23T23:00:00.000Z",
+    "valid_to": "2027-01-03T22:59:00.000Z",
+    "info_url": null
+   },
+   {
+    "id": "2026-80079-6",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "report_type": "GENERAL",
+    "lines": [
+     "12"
+    ],
+    "modes": [
+     "tram"
+    ],
+    "stop_places": [],
+    "valid_from": "2026-12-23T23:00:00.000Z",
+    "valid_to": "2027-01-03T22:59:00.000Z",
+    "info_url": null
+   },
+   {
+    "id": "2026-80079-7",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "report_type": "GENERAL",
+    "lines": [
+     "13"
+    ],
+    "modes": [
+     "tram"
+    ],
+    "stop_places": [],
+    "valid_from": "2026-12-23T23:00:00.000Z",
+    "valid_to": "2027-01-03T22:59:00.000Z",
+    "info_url": null
+   },
+   {
+    "id": "2026-80079-8",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "report_type": "GENERAL",
+    "lines": [
+     "15"
+    ],
+    "modes": [
+     "tram"
+    ],
+    "stop_places": [],
+    "valid_from": "2026-12-23T23:00:00.000Z",
+    "valid_to": "2027-01-03T22:59:00.000Z",
+    "info_url": null
+   },
+   {
+    "id": "2026-80079-9",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "report_type": "GENERAL",
+    "lines": [
+     "17"
+    ],
+    "modes": [
+     "tram"
+    ],
+    "stop_places": [],
+    "valid_from": "2026-12-23T23:00:00.000Z",
+    "valid_to": "2027-01-03T22:59:00.000Z",
+    "info_url": null
+   },
+   {
+    "id": "2026-80062-11",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "report_type": "GENERAL",
+    "lines": [
+     "42"
+    ],
+    "modes": [
+     "bus"
+    ],
+    "stop_places": [],
+    "valid_from": "2026-12-23T23:00:00.000Z",
+    "valid_to": "2027-01-03T22:59:00.000Z",
+    "info_url": null
+   },
+   {
+    "id": "2026-80062-12",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "report_type": "GENERAL",
+    "lines": [
+     "51"
+    ],
+    "modes": [
+     "bus"
+    ],
+    "stop_places": [],
+    "valid_from": "2026-12-23T23:00:00.000Z",
+    "valid_to": "2027-01-03T22:59:00.000Z",
+    "info_url": null
+   },
+   {
+    "id": "2026-80062-13",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "report_type": "GENERAL",
+    "lines": [
+     "54"
+    ],
+    "modes": [
+     "bus"
+    ],
+    "stop_places": [],
+    "valid_from": "2026-12-23T23:00:00.000Z",
+    "valid_to": "2027-01-03T22:59:00.000Z",
+    "info_url": null
+   },
+   {
+    "id": "2026-80062-14",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "report_type": "GENERAL",
+    "lines": [
+     "63"
+    ],
+    "modes": [
+     "bus"
+    ],
+    "stop_places": [],
+    "valid_from": "2026-12-23T23:00:00.000Z",
+    "valid_to": "2027-01-03T22:59:00.000Z",
+    "info_url": null
+   },
+   {
+    "id": "2026-80062-15",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "report_type": "GENERAL",
+    "lines": [
+     "65"
+    ],
+    "modes": [
+     "bus"
+    ],
+    "stop_places": [],
+    "valid_from": "2026-12-23T23:00:00.000Z",
+    "valid_to": "2027-01-03T22:59:00.000Z",
+    "info_url": null
+   },
+   {
+    "id": "2026-80062-16",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "report_type": "GENERAL",
+    "lines": [
+     "68"
+    ],
+    "modes": [
+     "bus"
+    ],
+    "stop_places": [],
+    "valid_from": "2026-12-23T23:00:00.000Z",
+    "valid_to": "2027-01-03T22:59:00.000Z",
+    "info_url": null
+   },
+   {
+    "id": "2026-80062-17",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "report_type": "GENERAL",
+    "lines": [
+     "71"
+    ],
+    "modes": [
+     "bus"
+    ],
+    "stop_places": [],
+    "valid_from": "2026-12-23T23:00:00.000Z",
+    "valid_to": "2027-01-03T22:59:00.000Z",
+    "info_url": null
+   },
+   {
+    "id": "2026-80062-18",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "report_type": "GENERAL",
+    "lines": [
+     "79"
+    ],
+    "modes": [
+     "bus"
+    ],
+    "stop_places": [],
+    "valid_from": "2026-12-23T23:00:00.000Z",
+    "valid_to": "2027-01-03T22:59:00.000Z",
+    "info_url": null
+   },
+   {
+    "id": "2026-80062-19",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "report_type": "GENERAL",
+    "lines": [
+     "83"
+    ],
+    "modes": [
+     "bus"
+    ],
+    "stop_places": [],
+    "valid_from": "2026-12-23T23:00:00.000Z",
+    "valid_to": "2027-01-03T22:59:00.000Z",
+    "info_url": null
+   },
+   {
+    "id": "2026-80062-2",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "report_type": "GENERAL",
+    "lines": [
+     "21"
+    ],
+    "modes": [
+     "bus"
+    ],
+    "stop_places": [],
+    "valid_from": "2026-12-23T23:00:00.000Z",
+    "valid_to": "2027-01-03T22:59:00.000Z",
+    "info_url": null
+   },
+   {
+    "id": "2026-80062-20",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "report_type": "GENERAL",
+    "lines": [
+     "110E"
+    ],
+    "modes": [
+     "bus"
+    ],
+    "stop_places": [],
+    "valid_from": "2026-12-23T23:00:00.000Z",
+    "valid_to": "2027-01-03T22:59:00.000Z",
+    "info_url": null
+   },
+   {
+    "id": "2026-80062-21",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "report_type": "GENERAL",
+    "lines": [
+     "115E"
+    ],
+    "modes": [
+     "bus"
+    ],
+    "stop_places": [],
+    "valid_from": "2026-12-23T23:00:00.000Z",
+    "valid_to": "2027-01-03T22:59:00.000Z",
+    "info_url": null
+   },
+   {
+    "id": "2026-80062-22",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "report_type": "GENERAL",
+    "lines": [
+     "125E"
+    ],
+    "modes": [
+     "bus"
+    ],
+    "stop_places": [],
+    "valid_from": "2026-12-23T23:00:00.000Z",
+    "valid_to": "2027-01-03T22:59:00.000Z",
+    "info_url": null
+   },
+   {
+    "id": "2026-80062-23",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "report_type": "GENERAL",
+    "lines": [
+     "140E"
+    ],
+    "modes": [
+     "bus"
+    ],
+    "stop_places": [],
+    "valid_from": "2026-12-23T23:00:00.000Z",
+    "valid_to": "2027-01-03T22:59:00.000Z",
+    "info_url": null
+   },
+   {
+    "id": "2026-80062-24",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "report_type": "GENERAL",
+    "lines": [
+     "145"
+    ],
+    "modes": [
+     "bus"
+    ],
+    "stop_places": [],
+    "valid_from": "2026-12-23T23:00:00.000Z",
+    "valid_to": "2027-01-03T22:59:00.000Z",
+    "info_url": null
+   },
+   {
+    "id": "2026-80062-25",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "report_type": "GENERAL",
+    "lines": [
+     "150"
+    ],
+    "modes": [
+     "bus"
+    ],
+    "stop_places": [],
+    "valid_from": "2026-12-23T23:00:00.000Z",
+    "valid_to": "2027-01-03T22:59:00.000Z",
+    "info_url": null
+   },
+   {
+    "id": "2026-80062-26",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "report_type": "GENERAL",
+    "lines": [
+     "150E"
+    ],
+    "modes": [
+     "bus"
+    ],
+    "stop_places": [],
+    "valid_from": "2026-12-23T23:00:00.000Z",
+    "valid_to": "2027-01-03T22:59:00.000Z",
+    "info_url": null
+   },
+   {
+    "id": "2026-80062-30",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "report_type": "GENERAL",
+    "lines": [
+     "210B"
+    ],
+    "modes": [
+     "bus"
+    ],
+    "stop_places": [],
+    "valid_from": "2026-12-23T23:00:00.000Z",
+    "valid_to": "2027-01-03T22:59:00.000Z",
+    "info_url": null
+   },
+   {
+    "id": "2026-80062-31",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "report_type": "GENERAL",
+    "lines": [
+     "230"
+    ],
+    "modes": [
+     "bus"
+    ],
+    "stop_places": [],
+    "valid_from": "2026-12-23T23:00:00.000Z",
+    "valid_to": "2027-01-03T22:59:00.000Z",
+    "info_url": null
+   },
+   {
+    "id": "2026-80062-32",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "report_type": "GENERAL",
+    "lines": [
+     "235"
+    ],
+    "modes": [
+     "bus"
+    ],
+    "stop_places": [],
+    "valid_from": "2026-12-23T23:00:00.000Z",
+    "valid_to": "2027-01-03T22:59:00.000Z",
+    "info_url": null
+   },
+   {
+    "id": "2026-80062-33",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "report_type": "GENERAL",
+    "lines": [
+     "245"
+    ],
+    "modes": [
+     "bus"
+    ],
+    "stop_places": [],
+    "valid_from": "2026-12-23T23:00:00.000Z",
+    "valid_to": "2027-01-03T22:59:00.000Z",
+    "info_url": null
+   },
+   {
+    "id": "2026-80062-34",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "report_type": "GENERAL",
+    "lines": [
+     "250"
+    ],
+    "modes": [
+     "bus"
+    ],
+    "stop_places": [],
+    "valid_from": "2026-12-23T23:00:00.000Z",
+    "valid_to": "2027-01-03T22:59:00.000Z",
+    "info_url": null
+   },
+   {
+    "id": "2026-80062-35",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "report_type": "GENERAL",
+    "lines": [
+     "250E"
+    ],
+    "modes": [
+     "bus"
+    ],
+    "stop_places": [],
+    "valid_from": "2026-12-23T23:00:00.000Z",
+    "valid_to": "2027-01-03T22:59:00.000Z",
+    "info_url": null
+   },
+   {
+    "id": "2026-80062-36",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "report_type": "GENERAL",
+    "lines": [
+     "255E"
+    ],
+    "modes": [
+     "bus"
+    ],
+    "stop_places": [],
+    "valid_from": "2026-12-23T23:00:00.000Z",
+    "valid_to": "2027-01-03T22:59:00.000Z",
+    "info_url": null
+   },
+   {
+    "id": "2026-80062-37",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "report_type": "GENERAL",
+    "lines": [
+     "260"
+    ],
+    "modes": [
+     "bus"
+    ],
+    "stop_places": [],
+    "valid_from": "2026-12-23T23:00:00.000Z",
+    "valid_to": "2027-01-03T22:59:00.000Z",
+    "info_url": null
+   },
+   {
+    "id": "2026-80062-38",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "report_type": "GENERAL",
+    "lines": [
+     "250N"
+    ],
+    "modes": [
+     "bus"
+    ],
+    "stop_places": [],
+    "valid_from": "2026-12-23T23:00:00.000Z",
+    "valid_to": "2027-01-03T22:59:00.000Z",
+    "info_url": null
+   },
+   {
+    "id": "2026-80062-39",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "report_type": "GENERAL",
+    "lines": [
+     "265E"
+    ],
+    "modes": [
+     "bus"
+    ],
+    "stop_places": [],
+    "valid_from": "2026-12-23T23:00:00.000Z",
+    "valid_to": "2027-01-03T22:59:00.000Z",
+    "info_url": null
+   },
+   {
+    "id": "2026-80062-4",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "report_type": "GENERAL",
+    "lines": [
+     "24"
+    ],
+    "modes": [
+     "bus"
+    ],
+    "stop_places": [],
+    "valid_from": "2026-12-23T23:00:00.000Z",
+    "valid_to": "2027-01-03T22:59:00.000Z",
+    "info_url": null
+   },
+   {
+    "id": "2026-80062-40",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "report_type": "GENERAL",
+    "lines": [
+     "275"
+    ],
+    "modes": [
+     "bus"
+    ],
+    "stop_places": [],
+    "valid_from": "2026-12-23T23:00:00.000Z",
+    "valid_to": "2027-01-03T22:59:00.000Z",
+    "info_url": null
+   },
+   {
+    "id": "2026-80062-41",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "report_type": "GENERAL",
+    "lines": [
+     "280"
+    ],
+    "modes": [
+     "bus"
+    ],
+    "stop_places": [],
+    "valid_from": "2026-12-23T23:00:00.000Z",
+    "valid_to": "2027-01-03T22:59:00.000Z",
+    "info_url": null
+   },
+   {
+    "id": "2026-80062-42",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "report_type": "GENERAL",
+    "lines": [
+     "281"
+    ],
+    "modes": [
+     "bus"
+    ],
+    "stop_places": [],
+    "valid_from": "2026-12-23T23:00:00.000Z",
+    "valid_to": "2027-01-03T22:59:00.000Z",
+    "info_url": null
+   },
+   {
+    "id": "2026-80062-44",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "report_type": "GENERAL",
+    "lines": [
+     "321"
+    ],
+    "modes": [
+     "bus"
+    ],
+    "stop_places": [],
+    "valid_from": "2026-12-23T23:00:00.000Z",
+    "valid_to": "2027-01-03T22:59:00.000Z",
+    "info_url": null
+   },
+   {
+    "id": "2026-80062-45",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "report_type": "GENERAL",
+    "lines": [
+     "366"
+    ],
+    "modes": [
+     "bus"
+    ],
+    "stop_places": [],
+    "valid_from": "2026-12-23T23:00:00.000Z",
+    "valid_to": "2027-01-03T22:59:00.000Z",
+    "info_url": null
+   },
+   {
+    "id": "2026-80062-46",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "report_type": "GENERAL",
+    "lines": [
+     "370A"
+    ],
+    "modes": [
+     "bus"
+    ],
+    "stop_places": [],
+    "valid_from": "2026-12-23T23:00:00.000Z",
+    "valid_to": "2027-01-03T22:59:00.000Z",
+    "info_url": null
+   },
+   {
+    "id": "2026-80062-47",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "report_type": "GENERAL",
+    "lines": [
+     "370B"
+    ],
+    "modes": [
+     "bus"
+    ],
+    "stop_places": [],
+    "valid_from": "2026-12-23T23:00:00.000Z",
+    "valid_to": "2027-01-03T22:59:00.000Z",
+    "info_url": null
+   },
+   {
+    "id": "2026-80062-48",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "report_type": "GENERAL",
+    "lines": [
+     "375"
+    ],
+    "modes": [
+     "bus"
+    ],
+    "stop_places": [],
+    "valid_from": "2026-12-23T23:00:00.000Z",
+    "valid_to": "2027-01-03T22:59:00.000Z",
+    "info_url": null
+   },
+   {
+    "id": "2026-80062-1",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "report_type": "GENERAL",
+    "lines": [
+     "20"
+    ],
+    "modes": [
+     "bus"
+    ],
+    "stop_places": [],
+    "valid_from": "2026-12-23T23:00:00.000Z",
+    "valid_to": "2027-01-03T22:59:00.000Z",
+    "info_url": null
+   },
+   {
+    "id": "2026-80062-5",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "report_type": "GENERAL",
+    "lines": [
+     "25"
+    ],
+    "modes": [
+     "bus"
+    ],
+    "stop_places": [],
+    "valid_from": "2026-12-23T23:00:00.000Z",
+    "valid_to": "2027-01-03T22:59:00.000Z",
+    "info_url": null
+   },
+   {
+    "id": "2026-80062-50",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "report_type": "GENERAL",
+    "lines": [
+     "400"
+    ],
+    "modes": [
+     "bus"
+    ],
+    "stop_places": [],
+    "valid_from": "2026-12-23T23:00:00.000Z",
+    "valid_to": "2027-01-03T22:59:00.000Z",
+    "info_url": null
+   },
+   {
+    "id": "2026-80062-51",
+    "summary": "Ruteendring i juleferien",
+    "description": "I juleferien fra og med 24. desember til og med 3. januar er det endrede avgangstider på enkelte linjer. Benytt reiseplanlegger for å se oppdaterte avgangstider.",
+    "report_type": "GENERAL",
+    "lines": [
+     "400E"
+    ],
+    "modes": [
+     "bus"
+    ],
+    "stop_places": [],
+    "valid_from": "2026-12-23T23:00:00.000Z",
+    "valid_to": "2027-01-03T22:59:00.000Z",
+    "info_url": null
+   },
+   {
+    "id": "2026-80105-1",
+    "summary": "Fra 25. desember: Buss 41 kjører via Wyllerløypa og får justering av avgangstid",
+    "description": "Sjekk reiseplanlegger for detaljer.",
+    "report_type": "GENERAL",
+    "lines": [
+     "41"
+    ],
+    "modes": [
+     "bus"
+    ],
+    "stop_places": [],
+    "valid_from": "2026-12-20T23:00:59.000Z",
+    "valid_to": "2027-04-11T21:59:00.000Z",
+    "info_url": null
+   },
+   {
+    "id": "2026-79517-1",
+    "summary": "Buss 80E får Hausmanns bru som start- og endeholdeplass",
+    "description": "Bussene stopper ikke på Jernbanetorget, men starter og stopper på Hausmanns bru i Nylandsveien.",
+    "report_type": "INCIDENT",
+    "lines": [
+     "80E"
+    ],
+    "modes": [
+     "bus"
+    ],
+    "stop_places": [
+     "Bjørvika",
+     "Hausmanns bru"
+    ],
+    "valid_from": "2026-12-15T23:00:00.000Z",
+    "valid_to": "2027-06-29T22:00:00.000Z",
+    "info_url": null
+   },
+   {
+    "id": "2026-79517-2",
+    "summary": "Buss 83 får Hausmanns bru som start- og endeholdeplass",
+    "description": "Bussene stopper ikke på Jernbanetorget, men starter og stopper på Hausmanns bru i Nylandsveien.",
+    "report_type": "INCIDENT",
+    "lines": [
+     "83"
+    ],
+    "modes": [
+     "bus"
+    ],
+    "stop_places": [
+     "Bjørvika",
+     "Hausmanns bru"
+    ],
+    "valid_from": "2026-12-15T23:00:00.000Z",
+    "valid_to": "2027-06-29T22:00:00.000Z",
+    "info_url": null
+   },
+   {
+    "id": "2026-77855-1",
+    "summary": "Ruteendring linje 460",
+    "description": "Linje 460 får ny endeholdeplass fra 04.01.2027. Ny endeholdeplass er Bjertnesgrenda. Herbergåsen vil ikke lenger betjenes av linje 460 fra denne datoen.",
+    "report_type": "GENERAL",
+    "lines": [
+     "460"
+    ],
+    "modes": [
+     "bus"
+    ],
+    "stop_places": [
+     "Funnefossvegen",
+     "Idrettsplassen",
+     "Herbergåsen"
+    ],
+    "valid_from": "2026-12-01T15:39:33.000Z",
+    "valid_to": "2027-01-03T22:59:00.000Z",
+    "info_url": null
+   },
+   {
+    "id": "2026-77115-3",
+    "summary": "Holdeplassene Tinghuset, Stortorvet og Ekebergparken egner seg ikke for rullestolbrukere.",
+    "description": "Benytt andre holdeplasser for av- og påstigning. Gjelder i begge retninger.",
+    "report_type": "GENERAL",
+    "lines": [
+     "19"
+    ],
+    "modes": [
+     "tram"
+    ],
+    "stop_places": [
+     "Stortorvet",
+     "Tinghuset",
+     "Ekebergparken"
+    ],
+    "valid_from": "2026-11-24T15:43:00.000Z",
+    "valid_to": "2027-04-29T22:00:00.000Z",
+    "info_url": null
+   },
+   {
+    "id": "2026-77115-1",
+    "summary": "Holdeplassene Tinghuset, Stortorvet, Lakkegata skole og Ekebergparken egner seg ikke for rullestolbrukere.",
+    "description": "Benytt andre holdeplasser for av- og påstigning. Gjelder i begge retninger.",
+    "report_type": "GENERAL",
+    "lines": [
+     "17"
+    ],
+    "modes": [
+     "tram"
+    ],
+    "stop_places": [
+     "Stortorvet",
+     "Tinghuset",
+     "Lakkegata skole"
+    ],
+    "valid_from": "2026-11-24T15:43:00.000Z",
+    "valid_to": "2027-04-29T22:00:00.000Z",
+    "info_url": null
+   },
+   {
+    "id": "2026-77115-2",
+    "summary": "Holdeplassene Tinghuset, Stortorvet, Lakkegata skole og Ekebergparken egner seg ikke for rullestolbrukere.",
+    "description": "Benytt andre holdeplasser for av- og påstigning. Gjelder i begge retninger.",
+    "report_type": "GENERAL",
+    "lines": [
+     "18"
+    ],
+    "modes": [
+     "tram"
+    ],
+    "stop_places": [
+     "Stortorvet",
+     "Tinghuset"
+    ],
+    "valid_from": "2026-11-24T15:43:00.000Z",
+    "valid_to": "2027-04-29T22:00:00.000Z",
+    "info_url": null
+   },
+   {
+    "id": "2026-77105-1",
+    "summary": "Omkjøring på linje 410",
+    "description": "Stopper ikke på holdeplass: Gamle Eltonveg, Gutugropa, Hagamoen, Haugerud, Korslund, Låvegghellinga og Slemdal.",
+    "report_type": "INCIDENT",
+    "lines": [
+     "410"
+    ],
+    "modes": [
+     "bus"
+    ],
+    "stop_places": [
+     "Korslund",
+     "Kringlertoppen",
+     "Kringler syd",
+     "Kringler gamle skole",
+     "Furuheim",
+     "Eskerud",
+     "Nordbykrysset",
+     "Kringler bru",
+     "Skjennum gård",
+     "Bjørke gård"
+    ],
+    "valid_from": "2026-11-24T15:24:00.000Z",
+    "valid_to": "2027-01-29T22:59:00.000Z",
+    "info_url": null
+   },
+   {
+    "id": "2026-77122-1",
+    "summary": "Toaletter på Nakkholmen stengt for vinteren",
+    "description": "Toalettene på Nakkholmen er nå stengt ned for vinteren og vil holdes permanent stengt frem til april. Passasjerer som planlegger et besøk på øya bør derfor være oppmerksomme på at det ikke er tilgjengelige toalettfasiliteter der i denne perioden.",
+    "report_type": "GENERAL",
+    "lines": [],
+    "modes": [],
+    "stop_places": [
+     "Nakkholmen"
+    ],
+    "valid_from": "2026-10-24T03:00:00.000Z",
+    "valid_to": "2027-03-31T21:59:00.000Z",
+    "info_url": null
+   },
+   {
+    "id": "2026-77101-1",
+    "summary": "Omkjøring på linje 3575",
+    "description": "Stopper ikke på holdeplass: Gamle Eltonveg, Gutugropa, Hagamoen, Haugerud, Korslund, Låvegghellinga og Slemdal.",
+    "report_type": "INCIDENT",
+    "lines": [
+     "3575"
+    ],
+    "modes": [
+     "bus"
+    ],
+    "stop_places": [
+     "Korslund",
+     "Gamle Eltonveg"
+    ],
+    "valid_from": "2026-10-11T22:00:00.000Z",
+    "valid_to": "2027-01-29T22:59:00.000Z",
+    "info_url": null
+   },
+   {
+    "id": "2026-77108-1",
+    "summary": "Omkjøring på linje 3837",
+    "description": "Følgende holdeplasser på linje 3837 til og fra Eltonåsen skole blir iveratatt med minibuss/ taxi: Brotno, Døhlen, Finstad sameie, Finstad skole Gutugropa, Hagamoen, Haugerud, Korslund og Låvegghellinga.",
+    "report_type": "INCIDENT",
+    "lines": [
+     "3837"
+    ],
+    "modes": [
+     "bus"
+    ],
+    "stop_places": [
+     "Eltonåsen",
+     "Eltonåsen skole",
+     "Irisvegen",
+     "Gulbrandsrud",
+     "Løken skole",
+     "Erpestad",
+     "Erpestadhellinga",
+     "Holterdalen",
+     "Holter kirke"
+    ],
+    "valid_from": "2026-10-11T22:00:00.000Z",
+    "valid_to": "2027-01-29T22:59:00.000Z",
+    "info_url": null
+   },
+   {
+    "id": "2026-77088-1",
+    "summary": "Tøyen: Linje 5 retning sentrum: Benytt fremre del av toget ved avstigning",
+    "description": "Dette skyldes bygging av ny inngang.",
+    "report_type": "GENERAL",
+    "lines": [
+     "5"
+    ],
+    "modes": [
+     "metro"
+    ],
+    "stop_places": [
+     "Tøyen"
+    ],
+    "valid_from": "2026-10-02T02:00:00.000Z",
+    "valid_to": "2026-12-31T22:59:00.000Z",
+    "info_url": null
+   },
+   {
+    "id": "2026-77084-1",
+    "summary": "Buss 21 har omkjøring mellom Bislett og Observatoriegata i retning mot Tjuvholmen",
+    "description": "Bussene kjører Pilestredet og Parkveien. Bussene stopper på holdeplass Welhavens gate og midlertidig holdeplass Riddervolds gate i Parkveien. På Solli stopper bussene på plattform B.",
+    "report_type": "INCIDENT",
+    "lines": [
+     "21"
+    ],
+    "modes": [
+     "bus"
+    ],
+    "stop_places": [
+     "Observatoriegata",
+     "Welhavens gate",
+     "Solli",
+     "Bislett",
+     "Riddervolds gate"
+    ],
+    "valid_from": "2026-08-17T01:00:00.000Z",
+    "valid_to": "2027-01-15T22:59:00.000Z",
+    "info_url": null
+   },
+   {
+    "id": "2026-77124-1",
+    "summary": "Avstigning med rullestol på Frognerseteren stasjon",
+    "description": "Ved ankomst Frognerseteren kan forflytningshemmede bli med toget videre når det kjører inn for å vende. Plattform mot sentrum er bedre egnet for avstigning med rullestol.",
+    "report_type": "INCIDENT",
+    "lines": [],
+    "modes": [],
+    "stop_places": [
+     "Frognerseteren"
+    ],
+    "valid_from": "2026-08-06T08:00:00.000Z",
+    "valid_to": "2026-12-31T22:59:00.000Z",
+    "info_url": null
+   },
+   {
+    "id": "2026-77138-1",
+    "summary": "Holdeplass Stabekk stasjon i retning mot Bekkestua er flyttet ca. 50 meter bakover.",
+    "description": "Dette skyldes anleggsarbeid i området.",
+    "report_type": "INCIDENT",
+    "lines": [
+     "145"
+    ],
+    "modes": [
+     "bus"
+    ],
+    "stop_places": [
+     "Stabekk stasjon"
+    ],
+    "valid_from": "2026-07-06T07:00:00.000Z",
+    "valid_to": "2028-04-30T21:59:00.000Z",
+    "info_url": null
+   },
+   {
+    "id": "2026-77138-2",
+    "summary": "Holdeplass Stabekk stasjon i retning mot Bekkestua er flyttet ca. 50 meter bakover",
+    "description": "Dette skyldes anleggsarbeid i området.",
+    "report_type": "INCIDENT",
+    "lines": [
+     "150"
+    ],
+    "modes": [
+     "bus"
+    ],
+    "stop_places": [
+     "Stabekk stasjon"
+    ],
+    "valid_from": "2026-07-06T07:00:00.000Z",
+    "valid_to": "2028-04-30T21:59:00.000Z",
+    "info_url": null
+   },
+   {
+    "id": "2026-77138-3",
+    "summary": "Holdeplass Stabekk stasjon i retning mot Bekkestua er flyttet ca. 50 meter bakover.",
+    "description": "Dette skyldes anleggsarbeid i området.",
+    "report_type": "INCIDENT",
+    "lines": [
+     "213"
+    ],
+    "modes": [
+     "bus"
+    ],
+    "stop_places": [
+     "Stabekk stasjon"
+    ],
+    "valid_from": "2026-07-06T07:00:00.000Z",
+    "valid_to": "2028-04-30T21:59:00.000Z",
+    "info_url": null
+   },
+   {
+    "id": "2026-77127-2",
+    "summary": "Holdeplass Haslevangen i retning mot Oslo sentrum er midlertidig lagt ned.",
+    "description": "Dette skyldes et større byggearbeid i området. Nærmeste holdeplass er Hasle.",
+    "report_type": "INCIDENT",
+    "lines": [
+     "28"
+    ],
+    "modes": [
+     "bus"
+    ],
+    "stop_places": [
+     "Hasle"
+    ],
+    "valid_from": "2026-06-29T02:00:00.000Z",
+    "valid_to": "2027-07-12T00:00:00.000Z",
+    "info_url": null
+   },
+   {
+    "id": "2026-77127-1",
+    "summary": "Holdeplass Haslevangen i retning mot Oslo sentrum er midlertidig lagt ned.",
+    "description": "Dette skyldes et større byggearbeid i området. Nærmeste holdeplass er Hasle.",
+    "report_type": "INCIDENT",
+    "lines": [
+     "5N"
+    ],
+    "modes": [
+     "bus"
+    ],
+    "stop_places": [
+     "Hasle"
+    ],
+    "valid_from": "2026-06-29T02:00:00.000Z",
+    "valid_to": "2027-07-12T00:00:00.000Z",
+    "info_url": null
+   },
+   {
+    "id": "2026-77127-3",
+    "summary": "Holdeplass Haslevangen i retning mot Oslo sentrum er midlertidig lagt ned.",
+    "description": "Dette skyldes et større byggearbeid i området. Nærmeste holdeplass er Hasle.",
+    "report_type": "INCIDENT",
+    "lines": [
+     "60"
+    ],
+    "modes": [
+     "bus"
+    ],
+    "stop_places": [
+     "Hasle"
+    ],
+    "valid_from": "2026-06-29T02:00:00.000Z",
+    "valid_to": "2027-07-12T00:00:00.000Z",
+    "info_url": null
+   },
+   {
+    "id": "2026-77082-1",
+    "summary": "Buss 21: Omkjøring mellom Riddervolds plass og Hegdehaugsveien i retning mot Helsfyr",
+    "description": "Bussene kjører via Holtegata. Under omkjøringen stopper bussene på holdeplass Rosenborg i Holtegata.",
+    "report_type": "INCIDENT",
+    "lines": [
+     "21"
+    ],
+    "modes": [
+     "bus"
+    ],
+    "stop_places": [
+     "Tjuvholmen",
+     "Solli",
+     "Observatoriegata",
+     "Rosenborg",
+     "Riddervolds plass"
+    ],
+    "valid_from": "2026-04-13T01:00:00.000Z",
+    "valid_to": "2027-11-05T17:00:00.000Z",
+    "info_url": null
+   },
+   {
+    "id": "2026-77123-2",
+    "summary": "Linje 455 har omkjøring",
+    "description": "Holdeplass Sandnesvegen flyttes midlertidig ut i Eidsvegen. Gangavstand ca. 100 meter. Holdeplass Auli senter i retning mot Årnes flyttes til motsatt side av veien utenfor Kiwi (Samme holdeplass som bussene benytter i retning mot Rånåsfoss).",
+    "report_type": "INCIDENT",
+    "lines": [
+     "455"
+    ],
+    "modes": [
+     "bus"
+    ],
+    "stop_places": [],
+    "valid_from": "2026-03-09T23:00:00.000Z",
+    "valid_to": "2027-02-28T22:59:00.000Z",
+    "info_url": null
+   },
+   {
+    "id": "2026-77123-1",
+    "summary": "Linje 453 har omkjøring",
+    "description": "Holdeplass Sandnesvegen flyttes midlertidig ut i Eidsvegen. Gangavstand ca. 100 meter. Holdeplass Auli senter i retning mot Årnes flyttes til motsatt side av veien utenfor Kiwi (Samme holdeplass som bussene benytter i retning mot Rånåsfoss).",
+    "report_type": "INCIDENT",
+    "lines": [
+     "453"
+    ],
+    "modes": [
+     "bus"
+    ],
+    "stop_places": [],
+    "valid_from": "2026-03-09T23:00:00.000Z",
+    "valid_to": "2027-02-28T22:59:00.000Z",
+    "info_url": null
+   }
+  ],
+  "planned_changes": 0,
+  "incident_count": 18,
+  "incidents_by_mode": {
+   "bus": 17,
+   "ukjent": 1
+  },
+  "serious_count": 0,
+  "serious": []
+ },
+ "signals": [
+  {
+   "category": "transport",
+   "level": 0,
+   "text": "Ruter: 18 avvik, 0 alvorlige",
+   "source": "ruter",
+   "url": "https://ruter.no/trafikkstatus",
+   "since": null,
+   "value": 0,
+   "level_name": "green"
+  }
+ ]
+}
