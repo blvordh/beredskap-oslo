@@ -1,0 +1,881 @@
+{
+ "id": "vegvesen",
+ "name": "Statens vegvesen trafikkmeldinger",
+ "url": "https://www.vegvesen.no/trafikk",
+ "category": "transport",
+ "ok": false,
+ "stale": true,
+ "fetched_at": "2027-01-02T15:44:57+00:00",
+ "last_success_at": "2027-01-02T08:30:00+00:00",
+ "error": "situasjoner: GET https://ogckart-sn1.atlas.vegvesen.no/datex_3_1/wfs feilet: HTTPSConnectionPool(host='ogckart-sn1.atlas.vegvesen.no', port=443): Max retries exceeded with url: /datex_3_1/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=datex_3_1%3ASituationSimple_v2&outputFormat=application%2Fjson&count=500&bbox=59.75%2C10.45%2C60.05%2C11.05%2Curn%3Aogc%3Adef%3Acrs%3AEPSG%3A%3A4326 (Ca…",
+ "license": "NLOD (Statens vegvesen)",
+ "data": {
+  "situations": {
+   "situations": [],
+   "count": 0,
+   "closures_main_roads": []
+  },
+  "traveltimes": {
+   "stretches": [
+    {
+     "stretch": "Asker - Heiakrysset (21)",
+     "expected_s": 228,
+     "actual_s": 244,
+     "delay_pct": 7.0,
+     "status": "freeFlow",
+     "trend": "stable",
+     "missing": false,
+     "valid_at": "2027-01-02T09:25:15+01:00"
+    },
+    {
+     "stretch": "Heiakrysset (21) - Asker",
+     "expected_s": 228,
+     "actual_s": 247,
+     "delay_pct": 8.0,
+     "status": "freeFlow",
+     "trend": "stable",
+     "missing": false,
+     "valid_at": "2027-01-02T09:25:15+01:00"
+    },
+    {
+     "stretch": "Holmen - Asker",
+     "expected_s": 163,
+     "actual_s": 165,
+     "delay_pct": 1.0,
+     "status": "freeFlow",
+     "trend": "stable",
+     "missing": false,
+     "valid_at": "2027-01-02T09:25:15+01:00"
+    },
+    {
+     "stretch": "Asker - Holmen",
+     "expected_s": 160,
+     "actual_s": 169,
+     "delay_pct": 6.0,
+     "status": "freeFlow",
+     "trend": "stable",
+     "missing": false,
+     "valid_at": "2027-01-02T09:25:15+01:00"
+    },
+    {
+     "stretch": "Vøyenenga - Holmen",
+     "expected_s": 480,
+     "actual_s": 351,
+     "delay_pct": -27.0,
+     "status": "freeFlow",
+     "trend": "stable",
+     "missing": false,
+     "valid_at": "2027-01-02T09:25:15+01:00"
+    },
+    {
+     "stretch": "Vøyenenga - Sandvika",
+     "expected_s": 258,
+     "actual_s": 245,
+     "delay_pct": -5.0,
+     "status": "freeFlow",
+     "trend": "stable",
+     "missing": false,
+     "valid_at": "2027-01-02T09:25:15+01:00"
+    },
+    {
+     "stretch": "Holmen - Vøyenenga",
+     "expected_s": 480,
+     "actual_s": 374,
+     "delay_pct": -22.0,
+     "status": "freeFlow",
+     "trend": "stable",
+     "missing": false,
+     "valid_at": "2027-01-02T09:25:15+01:00"
+    },
+    {
+     "stretch": "Sandvika - Vøyenenga",
+     "expected_s": 242,
+     "actual_s": 220,
+     "delay_pct": -9.0,
+     "status": "freeFlow",
+     "trend": "stable",
+     "missing": false,
+     "valid_at": "2027-01-02T09:25:15+01:00"
+    },
+    {
+     "stretch": "Sandvika - Holmen",
+     "expected_s": 216,
+     "actual_s": 208,
+     "delay_pct": -4.0,
+     "status": "freeFlow",
+     "trend": "stable",
+     "missing": false,
+     "valid_at": "2027-01-02T09:25:15+01:00"
+    },
+    {
+     "stretch": "Holmen - Sandvika",
+     "expected_s": 198,
+     "actual_s": 199,
+     "delay_pct": 1.0,
+     "status": "freeFlow",
+     "trend": "stable",
+     "missing": false,
+     "valid_at": "2027-01-02T09:25:15+01:00"
+    },
+    {
+     "stretch": "Strand - Sandvika",
+     "expected_s": 148,
+     "actual_s": 167,
+     "delay_pct": 13.0,
+     "status": "freeFlow",
+     "trend": "stable",
+     "missing": false,
+     "valid_at": "2027-01-02T09:25:15+01:00"
+    },
+    {
+     "stretch": "Sandvika - Strand",
+     "expected_s": 150,
+     "actual_s": 167,
+     "delay_pct": 11.0,
+     "status": "freeFlow",
+     "trend": "stable",
+     "missing": false,
+     "valid_at": "2027-01-02T09:25:15+01:00"
+    },
+    {
+     "stretch": "Sydhavna - Fiskevollbukta",
+     "expected_s": 388,
+     "actual_s": 435,
+     "delay_pct": 12.0,
+     "status": "freeFlow",
+     "trend": "stable",
+     "missing": false,
+     "valid_at": "2027-01-02T09:25:15+01:00"
+    },
+    {
+     "stretch": "Fiskevollbukta - Sydhavna",
+     "expected_s": 388,
+     "actual_s": 402,
+     "delay_pct": 4.0,
+     "status": "freeFlow",
+     "trend": "stable",
+     "missing": false,
+     "valid_at": "2027-01-02T09:25:15+01:00"
+    },
+    {
+     "stretch": "Fiskevollbukta - Tusenfryd",
+     "expected_s": 507,
+     "actual_s": 495,
+     "delay_pct": -2.0,
+     "status": "freeFlow",
+     "trend": "stable",
+     "missing": false,
+     "valid_at": "2027-01-02T09:25:15+01:00"
+    },
+    {
+     "stretch": "Tusenfryd - Fiskevollbukta",
+     "expected_s": 507,
+     "actual_s": 528,
+     "delay_pct": 4.0,
+     "status": "freeFlow",
+     "trend": "stable",
+     "missing": false,
+     "valid_at": "2027-01-02T09:25:15+01:00"
+    },
+    {
+     "stretch": "Ryen - Klemetsrud",
+     "expected_s": 274,
+     "actual_s": 257,
+     "delay_pct": -6.0,
+     "status": "freeFlow",
+     "trend": "stable",
+     "missing": false,
+     "valid_at": "2027-01-02T09:25:15+01:00"
+    },
+    {
+     "stretch": "Klemetsrud - Ryen",
+     "expected_s": 275,
+     "actual_s": 273,
+     "delay_pct": -1.0,
+     "status": "freeFlow",
+     "trend": "stable",
+     "missing": false,
+     "valid_at": "2027-01-02T09:25:15+01:00"
+    },
+    {
+     "stretch": "Taraldrud - Tusenfryd",
+     "expected_s": 248,
+     "actual_s": 260,
+     "delay_pct": 5.0,
+     "status": "freeFlow",
+     "trend": "stable",
+     "missing": false,
+     "valid_at": "2027-01-02T09:25:15+01:00"
+    },
+    {
+     "stretch": "Tusenfryd - Taraldrud",
+     "expected_s": 248,
+     "actual_s": 266,
+     "delay_pct": 7.0,
+     "status": "freeFlow",
+     "trend": "stable",
+     "missing": false,
+     "valid_at": "2027-01-02T09:25:15+01:00"
+    },
+    {
+     "stretch": "Klemetsrud - Taraldrud",
+     "expected_s": 234,
+     "actual_s": 243,
+     "delay_pct": 4.0,
+     "status": "freeFlow",
+     "trend": "stable",
+     "missing": false,
+     "valid_at": "2027-01-02T09:25:15+01:00"
+    },
+    {
+     "stretch": "Taraldrud - Klemetsrud",
+     "expected_s": 232,
+     "actual_s": 232,
+     "delay_pct": 0.0,
+     "status": "freeFlow",
+     "trend": "stable",
+     "missing": false,
+     "valid_at": "2027-01-02T09:25:15+01:00"
+    },
+    {
+     "stretch": "Karihaugen - Teisen",
+     "expected_s": 334,
+     "actual_s": 346,
+     "delay_pct": 4.0,
+     "status": "freeFlow",
+     "trend": "stable",
+     "missing": false,
+     "valid_at": "2027-01-02T09:25:15+01:00"
+    },
+    {
+     "stretch": "Karihaugen - Grefsen",
+     "expected_s": 408,
+     "actual_s": 411,
+     "delay_pct": 1.0,
+     "status": "freeFlow",
+     "trend": "stable",
+     "missing": false,
+     "valid_at": "2027-01-02T09:25:15+01:00"
+    },
+    {
+     "stretch": "Karihaugen - Helsfyr",
+     "expected_s": 326,
+     "actual_s": 298,
+     "delay_pct": -9.0,
+     "status": "freeFlow",
+     "trend": "stable",
+     "missing": false,
+     "valid_at": "2027-01-02T09:25:15+01:00"
+    },
+    {
+     "stretch": "Teisen - Karihaugen",
+     "expected_s": 324,
+     "actual_s": 323,
+     "delay_pct": 0.0,
+     "status": "freeFlow",
+     "trend": "stable",
+     "missing": false,
+     "valid_at": "2027-01-02T09:25:15+01:00"
+    },
+    {
+     "stretch": "Helsfyr - Karihaugen",
+     "expected_s": 326,
+     "actual_s": 328,
+     "delay_pct": 1.0,
+     "status": "freeFlow",
+     "trend": "stable",
+     "missing": false,
+     "valid_at": "2027-01-02T09:25:15+01:00"
+    },
+    {
+     "stretch": "Grefsen - Karihaugen",
+     "expected_s": 420,
+     "actual_s": 432,
+     "delay_pct": 3.0,
+     "status": "freeFlow",
+     "trend": "stable",
+     "missing": false,
+     "valid_at": "2027-01-02T09:25:15+01:00"
+    },
+    {
+     "stretch": "Ullevål - Strand",
+     "expected_s": 525,
+     "actual_s": 604,
+     "delay_pct": 15.0,
+     "status": "freeFlow",
+     "trend": "stable",
+     "missing": false,
+     "valid_at": "2027-01-02T09:25:15+01:00"
+    },
+    {
+     "stretch": "Strand - Ullevål",
+     "expected_s": 528,
+     "actual_s": 585,
+     "delay_pct": 11.0,
+     "status": "freeFlow",
+     "trend": "stable",
+     "missing": false,
+     "valid_at": "2027-01-02T09:25:15+01:00"
+    },
+    {
+     "stretch": "Bjerke - Teisen",
+     "expected_s": 237,
+     "actual_s": 281,
+     "delay_pct": 19.0,
+     "status": "freeFlow",
+     "trend": "stable",
+     "missing": false,
+     "valid_at": "2027-01-02T09:25:15+01:00"
+    },
+    {
+     "stretch": "Bjerke - Helsfyr",
+     "expected_s": 273,
+     "actual_s": 319,
+     "delay_pct": 17.0,
+     "status": "freeFlow",
+     "trend": "stable",
+     "missing": false,
+     "valid_at": "2027-01-02T09:25:15+01:00"
+    },
+    {
+     "stretch": "Bjerke - Grefsen",
+     "expected_s": 87,
+     "actual_s": 122,
+     "delay_pct": 40.0,
+     "status": "freeFlow",
+     "trend": "stable",
+     "missing": false,
+     "valid_at": "2027-01-02T09:25:15+01:00"
+    },
+    {
+     "stretch": "Grefsen - Bjerke",
+     "expected_s": 87,
+     "actual_s": 124,
+     "delay_pct": 43.0,
+     "status": "freeFlow",
+     "trend": "stable",
+     "missing": false,
+     "valid_at": "2027-01-02T09:25:15+01:00"
+    },
+    {
+     "stretch": "Helsfyr - Bjerke",
+     "expected_s": 273,
+     "actual_s": 325,
+     "delay_pct": 19.0,
+     "status": "freeFlow",
+     "trend": "stable",
+     "missing": false,
+     "valid_at": "2027-01-02T09:25:15+01:00"
+    },
+    {
+     "stretch": "Teisen - Bjerke",
+     "expected_s": 237,
+     "actual_s": 257,
+     "delay_pct": 8.0,
+     "status": "freeFlow",
+     "trend": "stable",
+     "missing": false,
+     "valid_at": "2027-01-02T09:25:15+01:00"
+    },
+    {
+     "stretch": "Teisen - Grefsen",
+     "expected_s": 191,
+     "actual_s": 199,
+     "delay_pct": 4.0,
+     "status": "freeFlow",
+     "trend": "stable",
+     "missing": false,
+     "valid_at": "2027-01-02T09:25:15+01:00"
+    },
+    {
+     "stretch": "Grefsen - Teisen",
+     "expected_s": 191,
+     "actual_s": 202,
+     "delay_pct": 6.0,
+     "status": "freeFlow",
+     "trend": "stable",
+     "missing": false,
+     "valid_at": "2027-01-02T09:25:15+01:00"
+    },
+    {
+     "stretch": "Ryen - Teisen",
+     "expected_s": 164,
+     "actual_s": 172,
+     "delay_pct": 5.0,
+     "status": "freeFlow",
+     "trend": "stable",
+     "missing": false,
+     "valid_at": "2027-01-02T09:25:15+01:00"
+    },
+    {
+     "stretch": "Teisen - Ryen",
+     "expected_s": 164,
+     "actual_s": 183,
+     "delay_pct": 12.0,
+     "status": "freeFlow",
+     "trend": "stable",
+     "missing": false,
+     "valid_at": "2027-01-02T09:25:15+01:00"
+    },
+    {
+     "stretch": "Sollihøgda - Vøyenenga",
+     "expected_s": 497,
+     "actual_s": 576,
+     "delay_pct": 16.0,
+     "status": "freeFlow",
+     "trend": "stable",
+     "missing": false,
+     "valid_at": "2027-01-02T09:25:15+01:00"
+    },
+    {
+     "stretch": "Vøyenenga - Sollihøgda",
+     "expected_s": 495,
+     "actual_s": 652,
+     "delay_pct": 32.0,
+     "status": "freeFlow",
+     "trend": "stable",
+     "missing": false,
+     "valid_at": "2027-01-02T09:25:15+01:00"
+    },
+    {
+     "stretch": "Helsfyr - Ryen",
+     "expected_s": 300,
+     "actual_s": 272,
+     "delay_pct": -9.0,
+     "status": "freeFlow",
+     "trend": "stable",
+     "missing": false,
+     "valid_at": "2027-01-02T09:25:15+01:00"
+    },
+    {
+     "stretch": "Helsfyr - Filipstad",
+     "expected_s": 318,
+     "actual_s": 338,
+     "delay_pct": 6.0,
+     "status": "freeFlow",
+     "trend": "stable",
+     "missing": false,
+     "valid_at": "2027-01-02T09:25:15+01:00"
+    },
+    {
+     "stretch": "Filipstad - Helsfyr",
+     "expected_s": 318,
+     "actual_s": 318,
+     "delay_pct": 0.0,
+     "status": "freeFlow",
+     "trend": "stable",
+     "missing": false,
+     "valid_at": "2027-01-02T09:25:15+01:00"
+    },
+    {
+     "stretch": "Ryen - Helsfyr",
+     "expected_s": 300,
+     "actual_s": 301,
+     "delay_pct": 0.0,
+     "status": "freeFlow",
+     "trend": "stable",
+     "missing": false,
+     "valid_at": "2027-01-02T09:25:15+01:00"
+    },
+    {
+     "stretch": "Filipstad - Skøyen",
+     "expected_s": 153,
+     "actual_s": 180,
+     "delay_pct": 18.0,
+     "status": "freeFlow",
+     "trend": "stable",
+     "missing": false,
+     "valid_at": "2027-01-02T09:25:15+01:00"
+    },
+    {
+     "stretch": "Skøyen - Filipstad",
+     "expected_s": 153,
+     "actual_s": 172,
+     "delay_pct": 12.0,
+     "status": "freeFlow",
+     "trend": "stable",
+     "missing": false,
+     "valid_at": "2027-01-02T09:25:15+01:00"
+    },
+    {
+     "stretch": "Sydhavna - Filipstad",
+     "expected_s": 256,
+     "actual_s": 273,
+     "delay_pct": 7.0,
+     "status": "freeFlow",
+     "trend": "stable",
+     "missing": false,
+     "valid_at": "2027-01-02T09:25:15+01:00"
+    },
+    {
+     "stretch": "Ryen - Filipstad",
+     "expected_s": 355,
+     "actual_s": 388,
+     "delay_pct": 9.0,
+     "status": "freeFlow",
+     "trend": "stable",
+     "missing": false,
+     "valid_at": "2027-01-02T09:25:15+01:00"
+    },
+    {
+     "stretch": "Filipstad - Ryen",
+     "expected_s": 355,
+     "actual_s": 360,
+     "delay_pct": 1.0,
+     "status": "freeFlow",
+     "trend": "stable",
+     "missing": false,
+     "valid_at": "2027-01-02T09:25:15+01:00"
+    },
+    {
+     "stretch": "Filipstad - Sydhavna",
+     "expected_s": 256,
+     "actual_s": 255,
+     "delay_pct": 0.0,
+     "status": "freeFlow",
+     "trend": "stable",
+     "missing": false,
+     "valid_at": "2027-01-02T09:25:15+01:00"
+    },
+    {
+     "stretch": "Skøyen - Strand",
+     "expected_s": 204,
+     "actual_s": 231,
+     "delay_pct": 13.0,
+     "status": "freeFlow",
+     "trend": "stable",
+     "missing": false,
+     "valid_at": "2027-01-02T09:25:15+01:00"
+    },
+    {
+     "stretch": "Strand - Skøyen",
+     "expected_s": 201,
+     "actual_s": 238,
+     "delay_pct": 18.0,
+     "status": "freeFlow",
+     "trend": "stable",
+     "missing": false,
+     "valid_at": "2027-01-02T09:25:15+01:00"
+    },
+    {
+     "stretch": "Skedsmovollen - Kløfta",
+     "expected_s": 339,
+     "actual_s": 356,
+     "delay_pct": 5.0,
+     "status": "freeFlow",
+     "trend": "stable",
+     "missing": false,
+     "valid_at": "2027-01-02T09:25:15+01:00"
+    },
+    {
+     "stretch": "Kløfta - Skedsmovollen",
+     "expected_s": 339,
+     "actual_s": 336,
+     "delay_pct": -1.0,
+     "status": "freeFlow",
+     "trend": "stable",
+     "missing": false,
+     "valid_at": "2027-01-02T09:25:15+01:00"
+    },
+    {
+     "stretch": "Skedsmovollen - Karihaugen",
+     "expected_s": 407,
+     "actual_s": 397,
+     "delay_pct": -2.0,
+     "status": "freeFlow",
+     "trend": "stable",
+     "missing": false,
+     "valid_at": "2027-01-02T09:25:15+01:00"
+    },
+    {
+     "stretch": "Karihaugen - Skedsmovollen",
+     "expected_s": 404,
+     "actual_s": 442,
+     "delay_pct": 9.0,
+     "status": "freeFlow",
+     "trend": "stable",
+     "missing": false,
+     "valid_at": "2027-01-02T09:25:15+01:00"
+    },
+    {
+     "stretch": "Lillestrømbrua - Blåkollen",
+     "expected_s": 162,
+     "actual_s": 160,
+     "delay_pct": -1.0,
+     "status": "freeFlow",
+     "trend": "stable",
+     "missing": false,
+     "valid_at": "2027-01-02T09:25:15+01:00"
+    },
+    {
+     "stretch": "Blåkollen - Lillestrømbrua",
+     "expected_s": 166,
+     "actual_s": 178,
+     "delay_pct": 7.0,
+     "status": "freeFlow",
+     "trend": "stable",
+     "missing": false,
+     "valid_at": "2027-01-02T09:25:15+01:00"
+    },
+    {
+     "stretch": "Ammerud - Bjerke",
+     "expected_s": 228,
+     "actual_s": 273,
+     "delay_pct": 20.0,
+     "status": "freeFlow",
+     "trend": "stable",
+     "missing": false,
+     "valid_at": "2027-01-02T09:25:15+01:00"
+    },
+    {
+     "stretch": "Bjerke - Ammerud",
+     "expected_s": 228,
+     "actual_s": 268,
+     "delay_pct": 18.0,
+     "status": "freeFlow",
+     "trend": "stable",
+     "missing": false,
+     "valid_at": "2027-01-02T09:25:15+01:00"
+    },
+    {
+     "stretch": "Blåkollen - Karihaugen",
+     "expected_s": 202,
+     "actual_s": 216,
+     "delay_pct": 7.0,
+     "status": "freeFlow",
+     "trend": "stable",
+     "missing": false,
+     "valid_at": "2027-01-02T09:25:15+01:00"
+    },
+    {
+     "stretch": "Karihaugen - Blåkollen",
+     "expected_s": 202,
+     "actual_s": 206,
+     "delay_pct": 2.0,
+     "status": "freeFlow",
+     "trend": "stable",
+     "missing": false,
+     "valid_at": "2027-01-02T09:25:15+01:00"
+    },
+    {
+     "stretch": "Grefsen - Ullevål",
+     "expected_s": 184,
+     "actual_s": 209,
+     "delay_pct": 14.0,
+     "status": "freeFlow",
+     "trend": "stable",
+     "missing": false,
+     "valid_at": "2027-01-02T09:25:15+01:00"
+    },
+    {
+     "stretch": "Ullevål - Grefsen",
+     "expected_s": 184,
+     "actual_s": 188,
+     "delay_pct": 2.0,
+     "status": "freeFlow",
+     "trend": "stable",
+     "missing": false,
+     "valid_at": "2027-01-02T09:25:15+01:00"
+    }
+   ],
+   "count": 66,
+   "with_data": 66
+  },
+  "cameras": [
+   {
+    "id": "0229017_1",
+    "road": "E18",
+    "name": "",
+    "image_url": "https://kamera.atlas.vegvesen.no/api/images/0229017_1",
+    "updated": "2027-01-02T09:29:22.625+01:00",
+    "geometry": {
+     "type": "Point",
+     "coordinates": [
+      10.770351,
+      59.775513
+     ]
+    }
+   },
+   {
+    "id": "3000084_1",
+    "road": "E6",
+    "name": "",
+    "image_url": "https://kamera.atlas.vegvesen.no/api/images/3000084_1",
+    "updated": "2027-01-02T09:29:22.375+01:00",
+    "geometry": {
+     "type": "Point",
+     "coordinates": [
+      10.832886,
+      59.772236
+     ]
+    }
+   },
+   {
+    "id": "3001091_1",
+    "road": "E16",
+    "name": "",
+    "image_url": "https://kamera.atlas.vegvesen.no/api/images/3001091_1",
+    "updated": "2027-01-02T09:29:23.322+01:00",
+    "geometry": {
+     "type": "Point",
+     "coordinates": [
+      10.425091,
+      59.939003
+     ]
+    }
+   },
+   {
+    "id": "0229009_1",
+    "road": "E18",
+    "name": "",
+    "image_url": "https://kamera.atlas.vegvesen.no/api/images/0229009_1",
+    "updated": "2027-01-02T09:29:22.954+01:00",
+    "geometry": {
+     "type": "Point",
+     "coordinates": [
+      10.539927,
+      59.89262
+     ]
+    }
+   },
+   {
+    "id": "0329002_1",
+    "road": "E18",
+    "name": "",
+    "image_url": "https://kamera.atlas.vegvesen.no/api/images/0329002_1",
+    "updated": "2027-01-02T09:29:22.966+01:00",
+    "geometry": {
+     "type": "Point",
+     "coordinates": [
+      10.7041645,
+      59.91114
+     ]
+    }
+   },
+   {
+    "id": "0329034_1",
+    "road": "RV150",
+    "name": "",
+    "image_url": "https://kamera.atlas.vegvesen.no/api/images/0329034_1",
+    "updated": "2027-01-02T09:29:22.929+01:00",
+    "geometry": {
+     "type": "Point",
+     "coordinates": [
+      10.726195,
+      59.94821
+     ]
+    }
+   },
+   {
+    "id": "0329007_1",
+    "road": "E18",
+    "name": "",
+    "image_url": "https://kamera.atlas.vegvesen.no/api/images/0329007_1",
+    "updated": "2027-01-02T09:29:21.924+01:00",
+    "geometry": {
+     "type": "Point",
+     "coordinates": [
+      10.77669,
+      59.841663
+     ]
+    }
+   },
+   {
+    "id": "0329031_1",
+    "road": "E6",
+    "name": "",
+    "image_url": "https://kamera.atlas.vegvesen.no/api/images/0329031_1",
+    "updated": "2027-01-02T09:29:22.760+01:00",
+    "geometry": {
+     "type": "Point",
+     "coordinates": [
+      10.807426,
+      59.887856
+     ]
+    }
+   },
+   {
+    "id": "0329003_1",
+    "road": "RV4",
+    "name": "",
+    "image_url": "https://kamera.atlas.vegvesen.no/api/images/0329003_1",
+    "updated": "2027-01-02T09:29:22.098+01:00",
+    "geometry": {
+     "type": "Point",
+     "coordinates": [
+      10.834632,
+      59.943844
+     ]
+    }
+   },
+   {
+    "id": "3000417_1",
+    "road": "E6",
+    "name": "",
+    "image_url": "https://kamera.atlas.vegvesen.no/api/images/3000417_1",
+    "updated": "2027-01-02T09:29:23.236+01:00",
+    "geometry": {
+     "type": "Point",
+     "coordinates": [
+      10.842923,
+      59.79944
+     ]
+    }
+   },
+   {
+    "id": "0329004_1",
+    "road": "E6",
+    "name": "",
+    "image_url": "https://kamera.atlas.vegvesen.no/api/images/0329004_1",
+    "updated": "2027-01-02T09:29:22.684+01:00",
+    "geometry": {
+     "type": "Point",
+     "coordinates": [
+      10.900307,
+      59.939404
+     ]
+    }
+   },
+   {
+    "id": "0229005_1",
+    "road": "RV4",
+    "name": "",
+    "image_url": "https://kamera.atlas.vegvesen.no/api/images/0229005_1",
+    "updated": "2027-01-02T09:29:21.724+01:00",
+    "geometry": {
+     "type": "Point",
+     "coordinates": [
+      10.929779,
+      59.98876
+     ]
+    }
+   },
+   {
+    "id": "0229018_1",
+    "road": "E6",
+    "name": "",
+    "image_url": "https://kamera.atlas.vegvesen.no/api/images/0229018_1",
+    "updated": "2027-01-02T09:29:21.620+01:00",
+    "geometry": {
+     "type": "Point",
+     "coordinates": [
+      10.97496,
+      59.96208
+     ]
+    }
+   }
+  ]
+ },
+ "signals": [
+  {
+   "category": "transport",
+   "level": -1,
+   "text": "Statens vegvesen trafikkmeldinger har ikke svart siden 2027-01-02T08:30:00+00:00",
+   "source": "vegvesen",
+   "url": "https://www.vegvesen.no/trafikk",
+   "since": null,
+   "value": null,
+   "level_name": "unknown"
+  }
+ ]
+}

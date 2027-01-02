@@ -1,0 +1,107 @@
+{
+ "id": "nve",
+ "name": "NVE varsom og magasinstatistikk",
+ "url": "https://varsom.no/",
+ "category": "vann",
+ "ok": true,
+ "stale": false,
+ "fetched_at": "2027-01-02T15:44:57+00:00",
+ "last_success_at": "2027-01-02T15:44:57+00:00",
+ "error": "",
+ "license": "NLOD. Varsler fra Flomvarslingen og Jordskredvarslingen i Norge, www.varsom.no",
+ "data": {
+  "flom": {
+   "warnings": [
+    {
+     "kind": "flom",
+     "activity_level": 1,
+     "main_text": "Grønt nivå",
+     "warning_text": "",
+     "valid_from": "2027-01-02T07:00:00",
+     "valid_to": "2027-01-03T06:59:59",
+     "publish_time": "2027-01-02T09:00:33.105271"
+    },
+    {
+     "kind": "flom",
+     "activity_level": 1,
+     "main_text": "Grønt nivå",
+     "warning_text": "",
+     "valid_from": "2027-01-03T07:00:00",
+     "valid_to": "2027-01-04T06:59:59",
+     "publish_time": "2027-01-02T09:00:33.105271"
+    },
+    {
+     "kind": "flom",
+     "activity_level": 1,
+     "main_text": "Grønt nivå",
+     "warning_text": "",
+     "valid_from": "2027-01-04T07:00:00",
+     "valid_to": "2027-01-05T06:59:59",
+     "publish_time": "2027-01-02T09:00:33.105271"
+    }
+   ],
+   "max_level": 1
+  },
+  "jordskred": {
+   "warnings": [
+    {
+     "kind": "jordskred",
+     "activity_level": 1,
+     "main_text": "Grønt nivå",
+     "warning_text": "",
+     "valid_from": "2027-01-02T07:00:00",
+     "valid_to": "2027-01-03T06:59:59",
+     "publish_time": "2027-01-02T08:16:32.5215057"
+    },
+    {
+     "kind": "jordskred",
+     "activity_level": 1,
+     "main_text": "Grønt nivå",
+     "warning_text": "",
+     "valid_from": "2027-01-03T07:00:00",
+     "valid_to": "2027-01-04T06:59:59",
+     "publish_time": "2027-01-02T08:16:32.5215057"
+    },
+    {
+     "kind": "jordskred",
+     "activity_level": 1,
+     "main_text": "Grønt nivå",
+     "warning_text": "",
+     "valid_from": "2027-01-04T07:00:00",
+     "valid_to": "2027-01-05T06:59:59",
+     "publish_time": "2027-01-02T08:16:32.5215057"
+    }
+   ],
+   "max_level": 1
+  },
+  "magasin_no1": {
+   "week": "2026-W52",
+   "fill_pct": 56.6,
+   "change_pct": -1.8,
+   "capacity_twh": 6.0032635,
+   "next_publish": "2027-01-06T13:00:00"
+  }
+ },
+ "signals": [
+  {
+   "category": "vann",
+   "level": 0,
+   "text": "NVE: flom- og jordskredvarsel for Oslo på grønt nivå",
+   "source": "nve",
+   "url": "https://varsom.no/",
+   "since": null,
+   "value": 1,
+   "level_name": "green"
+  },
+  {
+   "category": "strom",
+   "level": 0,
+   "text": "Magasinfylling NO1 uke 2026-W52: 56.6 %",
+   "source": "nve",
+   "url": "https://varsom.no/",
+   "since": null,
+   "value": 56.6,
+   "level_name": "green"
+  }
+ ]
+}
